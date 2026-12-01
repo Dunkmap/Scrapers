@@ -1,0 +1,68 @@
+{
+  "slug": "free-amazon-keyword-research",
+  "short": "Free Amazon keyword research",
+  "crumb": "Free Amazon keyword research",
+  "actor": "search",
+  "cover_class": "amazon",
+  "eyebrow": "Amazon SEO · Apify actor",
+  "seo_title": "Free Amazon Keyword Research Tool: Real SERP Data",
+  "title": "The Amazon keyword research your listing needs, for <em>about five dollars</em>",
+  "description": "Do Amazon keyword research from the real search results: organic rank, sponsored share, badges and monthly sales bands for any keyword, at $1 per 1,000 rows.",
+  "card_line": "$1 per 1,000 rows · 20 marketplaces",
+  "read_min": 7,
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "answer": "Amazon keyword research means finding the phrases shoppers type, and knowing whether you could realistically rank for them. Amazon Search Scraper reads the real search pages for any keyword on 20 marketplaces and returns every product with its organic rank, sponsored flag, badges, price, rating and an estimated monthly sales band. It costs <strong>$1 per 1,000 rows</strong>, so a full keyword study for one product runs to a few dollars, and Apify's free plan includes monthly credit to start with.",
+  "howto": {
+    "name": "How to do Amazon keyword research from search results",
+    "anchor": "how-to-run-the-research",
+    "time": "PT15M",
+    "steps": [
+      {"name": "Write down your seed keywords", "text": "List every phrase a shopper might use for your product, including the awkward ones. Twenty to sixty seeds is a normal study."},
+      {"name": "Run them through the scraper", "text": "Paste the keywords, pick the marketplace, set max pages to 5, and start the run. Each keyword is searched separately and every row says which keyword found it."},
+      {"name": "Read demand and competition per keyword", "text": "For each keyword look at the sales bands of the top products, how many of the top rows are sponsored, and how strong the ratings are."},
+      {"name": "Keep the keywords you can win", "text": "Favour keywords with real demand where the top of page one is weak: few sponsored slots, modest review counts, or products that do not match the search well."}
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-amazon-keywords-are-not-google-keywords",
+      "h2": "Why Amazon keyword research is not Google keyword research",
+      "html": "      <p>A Google keyword tool tells you how many people search a phrase. That number is almost useless on Amazon, because Amazon is not a library — it is a shop. The person typing <code>wireless earbuds for small ears</code> has a wallet open. The question is never just <em>how many</em>, it is <strong>can I show up, and is anyone buying</strong>.</p>\n      <p>Three things make Amazon different, and all three are visible on the search page itself:</p>\n      <ul class=\"fact-tiles reveal\"><li><b>Rank is per keyword</b><span>Your product does not have &ldquo;a rank&rdquo;. It has a different position for every phrase, and the gap between position 4 and position 20 is most of your sales.</span></li><li><b>Ads sit in the organic results</b><span>A page that looks competitive may just be heavily advertised. Separating sponsored rows from organic ones tells you whether the top is bought or earned.</span></li><li><b>Demand is written on the page</b><span>Amazon prints &ldquo;bought in past month&rdquo; on many listings. That is a real purchase signal, not an estimate from a third-party panel.</span></li></ul>\n      <p>Which is why the most honest keyword research on Amazon is simply <em>reading the search results properly</em>, at scale, for every phrase you care about.</p>"
+    },
+    {
+      "id": "what-five-dollars-buys",
+      "h2": "What five dollars of search data actually buys",
+      "html": "      <p>Amazon Search Scraper charges <strong>$1 per 1,000 rows</strong> on Apify's free plan, plus a tenth of a cent to start a run. A result page holds about 16 organic products, so five pages of one keyword is roughly 80 rows.</p>\n      <table>\n        <thead><tr><th>What you run</th><th>Rows</th><th>Cost</th></tr></thead>\n        <tbody>\n          <tr><td>One keyword, 5 pages</td><td>~80</td><td>$0.08</td></tr>\n          <tr><td>A 25-keyword study</td><td>~2,000</td><td>$2.00</td></tr>\n          <tr><td>A 60-keyword study</td><td>~4,800</td><td>$4.80</td></tr>\n          <tr><td>One keyword, tracked daily for a month</td><td>~2,400</td><td>$2.40</td></tr>\n        </tbody>\n      </table>\n      <p>So a complete keyword study for one product &mdash; every phrase you could plausibly target, five pages deep &mdash; lands under five dollars. Apify's free plan includes monthly platform credit and needs no credit card, so the first study may well cost you nothing at all. Check the credit on your own plan before you assume it.</p>\n      <div class=\"note reveal\"><b>Error rows are never charged.</b> If a page fails and returns nothing, it does not appear on your bill. You pay for rows you actually received.</div>"
+    },
+    {
+      "id": "how-to-run-the-research",
+      "h2": "How to run the research",
+      "html": "      <ol class=\"steps\"><li class=\"reveal\"><b>1</b><span>Write down every phrase a shopper might use, including the clumsy ones. Clumsy phrases are where the cheap rankings live.</span></li><li class=\"reveal\"><b>2</b><span>Paste them into <strong>Search keywords</strong>, choose the <strong>Marketplace</strong>, and set <strong>Max pages per keyword</strong> to 5.</span></li><li class=\"reveal\"><b>3</b><span>Start the run. Each keyword is searched on its own and every row carries a <code>searchQuery</code> field, so the export sorts itself.</span></li><li class=\"reveal\"><b>4</b><span>Export to Excel or CSV and group by keyword.</span></li></ol>\n      <p>If you sell in more than one country, run the same list again with a different marketplace. The keyword that is impossible on <code>amazon.com</code> is often wide open on <code>amazon.co.uk</code> or <code>amazon.ae</code>.</p>\n      <p>One setting earns its keep straight away: <strong>Delivery ZIP or postal code</strong>. Prices, delivery promises and sometimes availability change with the shipping address, and it costs nothing extra. If you are comparing prices across weeks, pin a postcode so you are comparing the same thing.</p>"
+    },
+    {
+      "id": "what-every-row-tells-you",
+      "h2": "What every row tells you",
+      "html": "      <p>One row is one product on one search page, for one keyword. It carries the things you need to judge a keyword:</p>\n      <ul class=\"fact-tiles reveal\"><li><b>Where it sits</b><span>Position on the page, overall position, and an organic-only rank that ignores the ads above it.</span></li><li><b>Whether it is paid</b><span>A sponsored flag and the ad format &mdash; sponsored product, video ad or brand banner.</span></li><li><b>What it costs</b><span>Price, list price and currency, plus coupon and promotion text when Amazon shows one.</span></li><li><b>How trusted it is</b><span>Star rating and review count, and the Prime, Amazon's Choice and Best Seller badges.</span></li><li><b>Whether it sells</b><span>&ldquo;Bought in past month&rdquo; purchase volume and an estimated monthly sales band.</span></li><li><b>Where and when</b><span>Marketplace, delivery text, the postcode applied, and a timestamp for the row.</span></li></ul>\n      <p>That last pair matters more than it sounds. A keyword study without timestamps is a snapshot you cannot defend three weeks later, when the page has moved and you are trying to work out whether your change did anything.</p>"
+    },
+    {
+      "id": "turning-rows-into-a-listing",
+      "h2": "Turning the rows into a listing that ranks",
+      "html": "      <p>Once the export is in front of you, the method is unglamorous and it works.</p>\n      <ol>\n        <li><strong>Throw away the keywords you cannot win.</strong> If the first page is wall-to-wall sponsored rows with four-figure review counts, that phrase is a budget, not a plan.</li>\n        <li><strong>Keep the keywords with demand and a soft top.</strong> Good sales bands, but page one has listings with thin reviews, or products that only half match the search. That gap is yours.</li>\n        <li><strong>Read the titles that already rank.</strong> The words Amazon is rewarding for that phrase are right there, repeated across the top ten. Use them in your own title and bullets, in your own voice.</li>\n        <li><strong>Watch the sponsored share.</strong> A keyword where most of the top is paid tells you organic effort will be slow and ads will be expensive. A keyword with few ads is cheap attention.</li>\n        <li><strong>Re-run the same list monthly.</strong> Keep the exports. The movement between them is the only honest measure of whether your listing work paid off.</li>\n      </ol>\n      <p>If you only want the rank movement rather than the whole page, the <a href=\"/blog/amazon-keyword-rank-tracker\">Amazon Keyword Rank Tracker</a> is built for exactly that and charges per ASIN rather than per row.</p>"
+    },
+    {
+      "id": "what-it-will-not-do",
+      "h2": "What it will not do",
+      "html": "      <ul>\n        <li><strong>It is not a search-volume tool.</strong> It reads what Amazon shows, so it gives you demand signals &mdash; sales bands, purchase counts, how hard the page is fought over &mdash; not a monthly search number. Those numbers are estimates everywhere; these signals are printed on the page.</li>\n        <li><strong>It reads search pages, not product pages.</strong> For the full 55-field product record with sellers, offers and review sentiment, use the <a href=\"/blog/amazon-product-scraper\">Amazon Product Scraper</a>.</li>\n        <li><strong>Amazon caps some searches.</strong> Plain keyword searches usually stop at about 20 pages, and a search ends early once a page has fewer than four organic results.</li>\n        <li><strong>It needs no Amazon account</strong>, and it will not give you anything a shopper could not see.</li>\n      </ul>"
+    }
+  ],
+  "faq": [
+    ["Is there a genuinely free Amazon keyword research tool?", "Apify's free plan includes monthly platform usage credit and needs no credit card, and this Actor charges $1 per 1,000 rows, so a first keyword study often costs nothing out of pocket. After that you pay for what you pull, with no subscription and no monthly minimum."],
+    ["How much does it cost to research 50 keywords?", "About $4 on the free plan. Fifty keywords at five pages each is roughly 4,000 rows at $1 per 1,000, plus a tenth of a cent for the run. Error rows are never charged."],
+    ["Does it show search volume for Amazon keywords?", "No, and no tool truly does &mdash; Amazon does not publish search volume. What you get instead are the demand signals Amazon prints itself: the \"bought in past month\" counts and an estimated monthly sales band for the products already ranking."],
+    ["Can I see which competitors are paying for a keyword?", "Yes. Every row is flagged as organic or sponsored, with the ad format. For a dedicated view of the ads alone, including brand banners and video ads, use the <a href=\"/blog/amazon-ads-scraper\">Amazon Ads Scraper</a>."],
+    ["Which Amazon marketplaces can I research?", "Twenty, from amazon.com and amazon.co.uk to amazon.de, amazon.co.jp, amazon.in, amazon.com.br and amazon.ae. Each keyword list can be run against any of them, and a keyword that is hopeless in one country is often open in another."],
+    ["Do I need an Amazon seller account or an API key?", "No. The Actor reads public search pages over plain HTTP with no login, no cookies and no Amazon API key. You only need an Apify account to run it."]
+  ],
+  "ext_card": { "page": "Amazon search", "tab": "E-commerce" }
+}
