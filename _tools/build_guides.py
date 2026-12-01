@@ -189,7 +189,14 @@ def json_ld(spec, url, img):
 def render(spec, every):
     name, slug_actor, logo = ACTORS[spec["actor"]]
     url = "%s/blog/%s" % (SITE, spec["slug"])
-    img = "%s/images/%s" % (SITE, logo)
+    # The rendered cover doubles as the Open Graph image, so a shared link
+    # shows the banner rather than a small square logo. Falls back to the
+    # Actor logo if build_banners.py has not run yet.
+    cover_rel = "/images/blog/%s-cover.webp" % spec["slug"]
+    has_cover = (ROOT / cover_rel.lstrip("/")).exists()
+    img = SITE + (cover_rel if has_cover else "/images/" + logo)
+    cover_html = ('      <img class="post-cover" src="%s" alt="%s" width="1200" height="630" fetchpriority="high" decoding="async">\n'
+                  % (cover_rel, esc(strip_tags(spec["title"])))) if has_cover else ""
     a_url = ref(actor_url(spec["actor"]))
 
     toc = "\n".join(
@@ -279,7 +286,7 @@ def render(spec, every):
           </a>
         </aside>
         <article class="cmp-body">
-      <section class="answer reveal" id="quick-answer" aria-label="Quick answer">
+{cover_html}      <section class="answer reveal" id="quick-answer" aria-label="Quick answer">
         <p class="kicker">Quick answer</p>
         <p>{spec['answer']}</p>
         <a class="btn big" href="{a_url}">Try {esc(name)} on Apify</a>
@@ -331,8 +338,16 @@ def update_index(specs):
     cards = []
     for spec in specs:
         name, _, logo = ACTORS[spec["actor"]]
+        title = esc(strip_tags(spec["title"]))
+        cover = "/images/blog/%s-cover.webp" % spec["slug"]
+        thumb = ''
+        if (ROOT / cover.lstrip("/")).exists():
+            thumb = ('            <a href="/blog/{slug}"><img class="post-thumb" src="{cover}"'
+                     ' alt="{title}" width="1200" height="630" loading="lazy"></a>\n'
+                     .format(slug=spec["slug"], cover=cover, title=title))
         cards.append(
             '          <article class="card reveal {cls}">\n'
+            '{thumb}'
             '            <div class="card-head">\n'
             '              <img class="logo" src="/images/{logo}" alt="{name} logo"'
             ' width="56" height="56" loading="lazy">\n'
@@ -344,7 +359,7 @@ def update_index(specs):
             '<a class="btn" href="/blog/{slug}">Read the guide</a></div>\n'
             '          </article>'.format(
                 cls=spec.get("cover_class", "jobs"), logo=logo, name=esc(name),
-                slug=spec["slug"], title=esc(strip_tags(spec["title"])),
+                slug=spec["slug"], title=title, thumb=thumb,
                 desc=esc(spec["description"])))
 
     block = ('<!-- guide-cards:start -->\n        <div class="grid ext" id="guide-cards">\n'
