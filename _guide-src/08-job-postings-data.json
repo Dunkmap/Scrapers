@@ -1,0 +1,101 @@
+{
+  "slug": "job-postings-data",
+  "short": "Job postings data",
+  "crumb": "Job postings data",
+  "actor": "jobs",
+  "cover_class": "jobs",
+  "eyebrow": "Labour market data · Apify actor",
+  "seo_title": "Job Postings Data: Build Your Own Labour Market Set",
+  "title": "Labour market data you can <em>actually check</em>",
+  "description": "Collect job postings data from LinkedIn and Glassdoor yourself: titles, salaries, skills, locations and companies, deduplicated across both sites.",
+  "card_line": "$0.40 per 1,000 jobs · no login",
+  "read_min": 7,
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "answer": "Job postings are the fastest-moving labour market indicator there is, and the commercial datasets built on them are expensive, licensed and opaque. LinkedIn Jobs Scraper + Glassdoor lets you build the set yourself: titles, companies, locations, salaries where published, skills, seniority and posted dates from both sites in one deduplicated schema, at <strong>$0.40 per 1,000 jobs</strong>. You keep the rows, you know exactly how they were collected, and you can re-run the same query next month.",
+  "howto": {
+    "name": "How to build a job postings dataset",
+    "anchor": "designing-a-collection-you-can-defend",
+    "time": "PT30M",
+    "steps": [
+      {
+        "name": "Fix the query before you collect anything",
+        "text": "Decide the titles, locations and date window and write them down. A dataset whose query drifted is not comparable with itself."
+      },
+      {
+        "name": "Collect with full details",
+        "text": "Run with full job details on so each row carries the description, skills, seniority and company data rather than a headline."
+      },
+      {
+        "name": "Keep the duplicates handled",
+        "text": "Cross-site deduplication is on by default, so a job posted to both LinkedIn and Glassdoor appears once."
+      },
+      {
+        "name": "Re-run on a schedule and keep every export",
+        "text": "Schedule the identical query monthly and append to one store. The comparison between runs is the actual research output."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-build-rather-than-buy",
+      "h2": "Why build the set rather than buy one",
+      "html": "      <p>Commercial job-postings datasets are genuinely useful and genuinely expensive, and they share a problem for anyone doing research: you cannot see how they were made. Which boards, which dedupe rule, which normalisation of &ldquo;Senior Software Engineer II&rdquo;, which handling of a reposted role. For a dashboard that is fine. For anything you have to defend &mdash; a paper, a board memo, a market sizing &mdash; it is a soft foundation.</p>\n      <p>Collecting it yourself changes three things:</p>\n      <ul class=\"fact-tiles reveal\"><li><b>The method is yours</b><span>You know the query, the window and the dedupe rule, because you set them. That is the difference between a figure you can publish and one you can only cite.</span></li><li><b>The raw rows are yours</b><span>Not a dashboard view that disappears when the contract ends. The export sits in your own store, forever.</span></li><li><b>It is cheap enough to iterate</b><span>At $0.40 per 1,000 jobs, running the wrong query and doing it again costs a coffee, so you can afford to be rigorous.</span></li></ul>"
+    },
+    {
+      "id": "what-a-row-contains",
+      "h2": "What a row contains",
+      "html": "      <p>One row is one job, from either site, in one schema. With full details on it carries:</p>\n      <ul>\n        <li><strong>The role</strong> &mdash; title, seniority, employment type, workplace type (remote, hybrid, on-site) and the full description text.</li>\n        <li><strong>The pay</strong> &mdash; salary range where the posting publishes one, with its source, plus the low, median and high figures Glassdoor shows.</li>\n        <li><strong>The skills</strong> &mdash; the requirements listed on the posting, and the pay figures found inside the description text on LinkedIn.</li>\n        <li><strong>The employer</strong> &mdash; company name, size, industry, website, address, and Glassdoor's company rating and sub-ratings.</li>\n        <li><strong>The timing</strong> &mdash; posted date and applicant count, which is how you measure how fast a market is moving.</li>\n        <li><strong>The source</strong> &mdash; which site the row came from, so you can report coverage honestly.</li>\n      </ul>\n      <div class=\"note reveal\"><b>Deduplication across sites is on by default.</b> A role advertised on both LinkedIn and Glassdoor appears once. For counting exercises that single setting is the difference between a number and a double-count.</div>"
+    },
+    {
+      "id": "designing-a-collection-you-can-defend",
+      "h2": "Designing a collection you can defend",
+      "html": "      <ol class=\"steps\"><li class=\"reveal\"><b>1</b><span>Write the query down first: exact titles, exact locations, exact posted-within window. Then do not change it.</span></li><li class=\"reveal\"><b>2</b><span>Run with <strong>Get full job details</strong> on. A headline-only row cannot answer a question about skills or pay.</span></li><li class=\"reveal\"><b>3</b><span>Leave <strong>Remove duplicates across sites</strong> on, and record that you did.</span></li><li class=\"reveal\"><b>4</b><span>Schedule the identical query monthly, appending to one store, and keep every export dated.</span></li></ol>\n      <p>Three things will bite you if nobody warns you about them:</p>\n      <ul>\n        <li><strong>Title matching is strict.</strong> &ldquo;Full Stack Developer&rdquo; and &ldquo;Full Stack Engineer&rdquo; are different searches. List the synonyms deliberately, and write down which ones you included.</li>\n        <li><strong>Coverage per query is bounded.</strong> LinkedIn returns roughly 850 to 1,000 jobs per keyword and location, so breadth comes from more title-location pairs, never from one search run deeper.</li>\n        <li><strong>Split very large keyword lists.</strong> Apify stops runs after an hour by default, so batches of about a hundred keywords keep a collection reproducible.</li>\n      </ul>"
+    },
+    {
+      "id": "what-the-data-answers",
+      "h2": "What the data actually answers well",
+      "html": "      <p>Postings data is excellent at some questions and poor at others. Being clear about which saves a lot of embarrassment later.</p>\n      <table>\n        <thead><tr><th>Good for</th><th>Weak for</th></tr></thead>\n        <tbody>\n          <tr><td>Which skills are rising or falling in demand</td><td>How many people actually got hired</td></tr>\n          <tr><td>Advertised pay by role, city and seniority</td><td>What people are really paid, bonuses included</td></tr>\n          <tr><td>Which companies are expanding which teams</td><td>Headcount, since postings are not employees</td></tr>\n          <tr><td>Remote and hybrid share of advertised roles</td><td>Actual working patterns once people are hired</td></tr>\n          <tr><td>How fast a market is moving, from posted dates</td><td>Anything about who applied</td></tr>\n        </tbody>\n      </table>\n      <p>The honest framing is that this measures <em>advertised demand</em>. That is a real, useful, fast-moving quantity, and it is not the same as employment. Research built on postings is strongest when it says so in the first paragraph.</p>"
+    },
+    {
+      "id": "what-it-costs",
+      "h2": "What a dataset costs to build",
+      "html": "      <p><strong>$0.40 per 1,000 jobs</strong>, or <strong>$0.60 per 1,000</strong> with the full description, skills and company data. Jobs removed by your filters are never charged.</p>\n      <table>\n        <thead><tr><th>Collection</th><th>Jobs</th><th>Cost</th></tr></thead>\n        <tbody>\n          <tr><td>One city, one role family, full details</td><td>~5,000</td><td>$3.00</td></tr>\n          <tr><td>Ten cities, five role families, full details</td><td>~50,000</td><td>$30</td></tr>\n          <tr><td>The same, repeated monthly for a year</td><td>~600,000</td><td>~$360</td></tr>\n        </tbody>\n      </table>\n      <p>A year of monthly labour-market collection across fifty title-city pairs costs less than a single seat of most commercial alternatives, and the rows stay yours when the year ends.</p>"
+    },
+    {
+      "id": "limits",
+      "h2": "Limits worth knowing",
+      "html": "      <ul>\n        <li><strong>Two sites, not every site.</strong> LinkedIn and Glassdoor. Broad, not exhaustive, and your write-up should say which sources you used.</li>\n        <li><strong>Advertised salary only.</strong> Many postings publish no pay at all, and those that do publish a range, not an outcome.</li>\n        <li><strong>Reposts look like new roles.</strong> Cross-site duplicates are removed, but a company re-advertising the same role next month is a genuinely new posting. Decide your rule and apply it consistently.</li>\n        <li><strong>No personal data.</strong> It collects job postings. It does not collect candidates, applicants or resumes.</li>\n        <li><strong>Use the results lawfully</strong> and follow the sites' terms and the rules that apply to your research.</li>\n      </ul>"
+    }
+  ],
+  "faq": [
+    [
+      "Where can I get job postings data?",
+      "You can license a commercial dataset, or collect it yourself from the sources. This Actor does the second: LinkedIn and Glassdoor postings in one deduplicated schema at $0.40 per 1,000, with the query and the method under your control."
+    ],
+    [
+      "Does it include salary data?",
+      "It includes advertised salary where the posting publishes it, including Glassdoor's low, median and high figures and pay found inside LinkedIn descriptions. Many postings publish nothing, so treat salary coverage as partial and report it that way."
+    ],
+    [
+      "How many jobs can I collect?",
+      "LinkedIn returns roughly 850 to 1,000 jobs per keyword and location, so scale comes from more title-location pairs rather than deeper runs on one search. Split very large keyword lists into batches of about a hundred, since Apify stops runs after an hour by default."
+    ],
+    [
+      "Are duplicates removed between LinkedIn and Glassdoor?",
+      "Yes, by default. A role advertised on both appears once, which matters for any counting exercise. A company re-advertising the same role later is a separate posting, so decide how you want to treat reposts."
+    ],
+    [
+      "Can I use this for academic or market research?",
+      "Yes, and the main advantage is that the method is yours to document: you set the query, the window and the dedupe rule. Be explicit that postings measure advertised demand rather than employment."
+    ],
+    [
+      "Does it collect data about candidates?",
+      "No. It reads publicly visible job postings only, and never candidate profiles, applicants or resumes."
+    ]
+  ],
+  "ext_card": {
+    "page": "LinkedIn or Glassdoor job search",
+    "tab": "Jobs"
+  }
+}

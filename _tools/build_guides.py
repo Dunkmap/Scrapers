@@ -319,6 +319,66 @@ def update_sitemap(specs):
     path.write_text(text, encoding="utf-8")
 
 
+def update_index(specs):
+    """Rewrite the guide cards on blog/index.html and keep its Blog list in step.
+
+    Only the #guide-cards block is touched, so the hand-maintained sections
+    around it stay exactly as they are.
+    """
+    path = OUT / "index.html"
+    text = path.read_text(encoding="utf-8")
+
+    cards = []
+    for spec in specs:
+        name, _, logo = ACTORS[spec["actor"]]
+        cards.append(
+            '          <article class="card reveal {cls}">\n'
+            '            <div class="card-head">\n'
+            '              <img class="logo" src="/images/{logo}" alt="{name} logo"'
+            ' width="56" height="56" loading="lazy">\n'
+            '              <h2 class="cmp-title">'
+            '<a class="title-link" href="/blog/{slug}">{title}</a></h2>\n'
+            '            </div>\n'
+            '            <p class="what">{desc}</p>\n'
+            '            <div class="links">'
+            '<a class="btn" href="/blog/{slug}">Read the guide</a></div>\n'
+            '          </article>'.format(
+                cls=spec.get("cover_class", "jobs"), logo=logo, name=esc(name),
+                slug=spec["slug"], title=esc(strip_tags(spec["title"])),
+                desc=esc(spec["description"])))
+
+    block = ('<!-- guide-cards:start -->\n        <div class="grid ext" id="guide-cards">\n'
+             + "\n".join(cards) + "\n        </div>\n        <!-- guide-cards:end -->")
+    # Delimited by comments on purpose: a non-greedy match on </div> stops at
+    # the first nested one and splices the block into the middle of a card.
+    pat = re.compile(r'<!-- guide-cards:start -->.*?<!-- guide-cards:end -->', re.S)
+    if not pat.search(text):
+        raise SystemExit("blog/index.html has no guide-cards markers to fill")
+    text = pat.sub(lambda _m: block, text, count=1)
+
+    m = re.search(r'(<script type="application/ld\+json">\s*)(\{.*?\})(\s*</script>)',
+                  text, re.S)
+    data = json.loads(m.group(2))
+    blog = data if data.get("@type") == "Blog" else next(
+        n for n in data["@graph"] if n.get("@type") == "Blog")
+    known = {p.get("url") for p in blog["blogPost"]}
+    for spec in reversed(specs):
+        u = "%s/blog/%s" % (SITE, spec["slug"])
+        if u in known:
+            continue
+        blog["blogPost"].insert(0, {
+            "@type": "BlogPosting",
+            "headline": strip_tags(spec["title"]),
+            "url": u,
+            "datePublished": spec["date"],
+            "inLanguage": "en",
+        })
+    dumped = json.dumps(data, indent=2, ensure_ascii=False)
+    dumped = "\n".join("  " + ln for ln in dumped.splitlines()).strip()
+    text = text[:m.start(2)] + dumped + text[m.end(2):]
+    path.write_text(text, encoding="utf-8")
+
+
 def main():
     specs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(SRC.glob("*.json"))]
     order = {s["slug"]: i for i, s in enumerate(specs)}
@@ -333,6 +393,7 @@ def main():
         target.write_text(page, encoding="utf-8")
         written.append(spec["slug"])
     update_sitemap(specs)
+    update_index(specs)
     print("built %d guides: %s" % (len(written), ", ".join(written)))
 
 

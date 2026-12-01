@@ -1,0 +1,68 @@
+{
+  "slug": "glassdoor-salary-data",
+  "short": "Glassdoor salary data",
+  "crumb": "Glassdoor salary data",
+  "actor": "glassdoor",
+  "cover_class": "jobs",
+  "eyebrow": "Compensation · Apify actor",
+  "seo_title": "Glassdoor Salary Data: Benchmark Pay From Live Postings",
+  "title": "Benchmark pay against what employers are <em>advertising today</em>",
+  "description": "Collect Glassdoor salary data at scale: advertised low, median and high pay by role and city, with company ratings, size and industry. $0.40 per 1,000 jobs.",
+  "card_line": "$0.40 per 1,000 jobs · every country site",
+  "read_min": 6,
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "answer": "Salary surveys are a year old by the time you read them. Live job postings are not. Glassdoor Jobs Scraper collects advertised pay &mdash; the low, median and high figures with their source &mdash; alongside company rating, size, industry and sub-ratings, from Glassdoor searches on every country site. At <strong>$0.40 per 1,000 jobs</strong>, a benchmarking exercise across a role and a dozen cities costs a few dollars and reflects this week's market rather than last year's.",
+  "howto": {
+    "name": "How to benchmark salaries from Glassdoor postings",
+    "anchor": "running-a-benchmark",
+    "time": "PT20M",
+    "steps": [
+      {"name": "Define the role and the comparison set", "text": "Pick the exact titles and the cities or countries you want to compare, and write them down before collecting."},
+      {"name": "Collect with full details", "text": "Run with details on so each row carries the salary figures, the company profile, size, industry and the sub-ratings."},
+      {"name": "Keep only rows with published pay", "text": "Filter the export to postings that actually state a salary, and record what share of the total that was."},
+      {"name": "Compare medians, not averages", "text": "Advertised ranges are skewed by a few outliers, so work with medians by title and city, and report the sample size."}
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-advertised-pay-beats-a-survey",
+      "h2": "Why advertised pay beats a year-old survey",
+      "html": "      <p>Compensation benchmarking usually runs on survey data: carefully collected, well structured, and describing a market that existed eight to eighteen months ago. In a steady market that is fine. In a moving one it is actively misleading, and you discover the gap when three candidates in a row turn down an offer built on it.</p>\n      <p>Advertised salary has the opposite profile. It is messier and more current:</p>\n      <ul class=\"fact-tiles reveal\"><li><b>It is dated to this week</b><span>Every posting carries a date, so the benchmark has a timestamp instead of a vintage.</span></li><li><b>It is what employers will say out loud</b><span>An advertised range is a public commitment, which makes it a floor you can quote back.</span></li><li><b>It carries its context</b><span>Company size, industry and rating sit on the same row, so you can compare like with like.</span></li><li><b>You can re-run it</b><span>The same query next quarter gives you a trend you collected yourself.</span></li></ul>\n      <p>The honest trade is coverage: not every posting publishes pay. The right answer is to use both &mdash; a survey for structure, advertised pay for what is happening now &mdash; and to report what share of your sample actually stated a number.</p>"
+    },
+    {
+      "id": "what-a-row-contains",
+      "h2": "What a row contains",
+      "html": "      <p>One row is one Glassdoor job. With details on it carries:</p>\n      <ul>\n        <li><strong>Pay</strong> &mdash; the low, median and high salary figures with the source Glassdoor attributes them to.</li>\n        <li><strong>The role</strong> &mdash; title, location and coordinates, Easy Apply flag, sponsored flag, and the full description.</li>\n        <li><strong>The employer</strong> &mdash; company name, size, revenue, industry, founded year and CEO.</li>\n        <li><strong>The reputation</strong> &mdash; the overall company rating plus the sub-ratings, which is where a pay premium usually turns out to be a culture discount.</li>\n        <li><strong>Awards and skills</strong> listed on the posting, and the apply link.</li>\n      </ul>\n      <div class=\"note reveal\"><b>The sub-ratings are the quiet find.</b> A company advertising above the market on work-life balance scores of 2.8 is not generous &mdash; it is pricing in a known problem. Benchmarking pay without the ratings beside it misses half the story.</div>"
+    },
+    {
+      "id": "running-a-benchmark",
+      "h2": "Running a benchmark",
+      "html": "      <ol class=\"steps\"><li class=\"reveal\"><b>1</b><span>Fix the exact titles and the cities or countries you want to compare, and write the query down.</span></li><li class=\"reveal\"><b>2</b><span>Run with <strong>full details</strong> on, so each row carries the salary figures and the company profile.</span></li><li class=\"reveal\"><b>3</b><span>Filter to rows that actually publish pay, and note what share of the sample that was.</span></li><li class=\"reveal\"><b>4</b><span>Compare medians by title and city, with the sample size beside every figure.</span></li></ol>\n      <p>Two cautions that will keep your numbers defensible. Title matching is strict, so list the variants you mean to include &mdash; &ldquo;Data Scientist&rdquo; and &ldquo;Data Science Engineer&rdquo; are different queries and arguably different roles. And use Glassdoor's own <strong>company rating</strong> and <strong>size</strong> filters at collection time rather than in the spreadsheet, because filters that run early cost nothing.</p>\n      <p>Full details costs more here than on the jobs side &mdash; <strong>$1.20 per 1,000</strong> rather than $0.40 &mdash; because it opens the company profile. For benchmarking it is worth it, because the company profile is what makes two salaries comparable.</p>"
+    },
+    {
+      "id": "what-it-costs",
+      "h2": "What a benchmark costs",
+      "html": "      <table>\n        <thead><tr><th>What you collect</th><th>Jobs</th><th>Basic</th><th>With company profile</th></tr></thead>\n        <tbody>\n          <tr><td>One role, one city</td><td>~500</td><td>$0.20</td><td>$0.60</td></tr>\n          <tr><td>One role, twelve cities</td><td>~6,000</td><td>$2.40</td><td>$7.20</td></tr>\n          <tr><td>Five roles, twelve cities</td><td>~30,000</td><td>$12</td><td>$36</td></tr>\n          <tr><td>Five roles, twelve cities, quarterly for a year</td><td>~120,000</td><td>$48</td><td>$144</td></tr>\n        </tbody>\n      </table>\n      <p>A year of quarterly compensation benchmarking across sixty role-city pairs, with the company context attached, costs less than a single seat of most commercial compensation products &mdash; and the rows remain yours.</p>"
+    },
+    {
+      "id": "reading-the-numbers-honestly",
+      "h2": "Reading the numbers honestly",
+      "html": "      <ol>\n        <li><strong>Report the coverage rate.</strong> &ldquo;Median $94k across 212 postings, of which 61% published pay&rdquo; is a defensible sentence. The median alone is not.</li>\n        <li><strong>Use medians.</strong> A handful of director-level postings caught by a loose title filter will wreck an average and barely move a median.</li>\n        <li><strong>Segment by company size.</strong> A fifty-person company and a fifty-thousand-person company are not the same market, and the size field is on every row.</li>\n        <li><strong>Treat the top of the range as marketing.</strong> The advertised high is what the best possible candidate might get. The low is closer to what the next hire will be offered.</li>\n        <li><strong>Put the ratings next to the pay.</strong> A premium on a poor culture score is not a benchmark you want to match; it is one you want to beat on something other than money.</li>\n        <li><strong>Re-run the same query.</strong> One quarter is a number. Four quarters is the thing you were actually asked for.</li>\n      </ol>"
+    },
+    {
+      "id": "limits",
+      "h2": "Limits worth knowing",
+      "html": "      <ul>\n        <li><strong>Advertised, not actual.</strong> This is what employers publish, not what people are paid. Bonuses, equity and the final negotiated number are all outside it.</li>\n        <li><strong>Partial coverage.</strong> Many postings state no salary. Always report the share that did.</li>\n        <li><strong>Glassdoor needs a location.</strong> Every search requires one; there is no global sweep.</li>\n        <li><strong>No personal data.</strong> It reads job postings and public company profiles. It does not collect employees, reviewers or candidates.</li>\n        <li><strong>Use the results lawfully</strong> and follow Glassdoor's terms and the employment and data rules where you operate.</li>\n      </ul>"
+    }
+  ],
+  "faq": [
+    ["Can I get Glassdoor salary data at scale?", "You can collect the advertised salary attached to Glassdoor job postings &mdash; the low, median and high figures with their source &mdash; at $0.40 per 1,000 jobs, or $1.20 with the full company profile. That is advertised pay from live postings, not Glassdoor's employee-submitted salary reports."],
+    ["How current is advertised salary data?", "As current as the postings. Every row carries a posted date, so a benchmark collected today reflects this week's market, where a salary survey typically describes a market eight to eighteen months old."],
+    ["What share of postings actually publish a salary?", "It varies a lot by role, country and employer size, and in several markets pay transparency rules have pushed it up sharply. Measure it in your own sample and report it alongside the median &mdash; a benchmark without its coverage rate is not defensible."],
+    ["Does it include company ratings?", "Yes. With full details on you get the overall company rating and the sub-ratings, plus size, revenue, industry, founded year and CEO. Pay without that context is hard to compare, and a premium often turns out to be priced against a poor culture score."],
+    ["Which countries does it cover?", "Every Glassdoor country site. Each search needs a location, so you run the same title list against each market you want to compare."],
+    ["Can I compare Glassdoor pay with LinkedIn?", "Yes. The <a href=\"/blog/linkedin-jobs-scraper-with-glassdoor\">LinkedIn Jobs Scraper + Glassdoor</a> Actor searches both sites in one run and returns them in one schema with cross-site duplicates removed, which is the cleaner route if you want both sources side by side."]
+  ],
+  "ext_card": { "page": "Glassdoor job search", "tab": "Jobs" }
+}

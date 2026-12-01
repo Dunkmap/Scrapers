@@ -1,0 +1,101 @@
+{
+  "slug": "linkedin-lead-generation-hiring-signals",
+  "short": "Lead generation from hiring signals",
+  "crumb": "LinkedIn lead generation",
+  "actor": "jobs",
+  "cover_class": "jobs",
+  "eyebrow": "B2B sales · Apify actor",
+  "seo_title": "LinkedIn Lead Generation From Hiring Signals",
+  "title": "A job ad is a company telling you <em>what it just decided to spend money on</em>",
+  "description": "Turn LinkedIn and Glassdoor job postings into a B2B lead list: companies hiring for the roles that signal your buyer, with the hiring contact.",
+  "card_line": "$0.40 per 1,000 jobs · no login",
+  "read_min": 7,
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "answer": "A job posting is the cleanest buying signal a company publishes. It is dated, public, specific about the team, and it means budget has already been approved. LinkedIn Jobs Scraper + Glassdoor turns a role-and-location search into a deduplicated list of companies hiring right now, with company size, industry, website and the hiring contact where LinkedIn shows one, at <strong>$0.40 per 1,000 jobs</strong>. Scheduled with &ldquo;only new jobs&rdquo;, it becomes a feed of fresh signals rather than a one-off list.",
+  "howto": {
+    "name": "How to build a lead list from job postings",
+    "anchor": "building-the-signal-list",
+    "time": "PT20M",
+    "steps": [
+      {
+        "name": "Work out which role predicts your buyer",
+        "text": "Pick the job titles a company hires when it is about to need what you sell, rather than the titles of the people you sell to."
+      },
+      {
+        "name": "Run the search with full details",
+        "text": "Search those titles and your locations with full job details on, so you get company size, industry, website and the job poster."
+      },
+      {
+        "name": "Filter to one job per company",
+        "text": "Turn on one job per company and exclude recruiting agencies, so your list is companies rather than duplicate postings."
+      },
+      {
+        "name": "Schedule it with only new jobs",
+        "text": "Save it as a task, schedule it daily and switch on only new jobs, so each morning brings signals from the last day and nothing you already have."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-hiring-is-the-best-public-signal",
+      "h2": "Why hiring is the best public buying signal",
+      "html": "      <p>Most B2B lead lists are built on firmographics: industry, headcount, revenue band. They tell you a company <em>looks</em> like your customer. They never tell you that this week is the week.</p>\n      <p>A job ad does. It is a company spending real money on a decision it has already made, and it names the decision:</p>\n      <ul class=\"fact-tiles reveal\"><li><b>It is dated</b><span>Posted two days ago means the decision is fresh and the budget is live, not something from last year's plan.</span></li><li><b>It is specific</b><span>&ldquo;Senior data engineer, dbt, Snowflake&rdquo; tells you the stack, the team and the problem far better than a firmographic field.</span></li><li><b>It implies budget</b><span>Nobody advertises a role they cannot pay for. Approval has already happened upstairs.</span></li><li><b>It names a human</b><span>LinkedIn often shows the job poster, who is usually the hiring manager &mdash; a warmer contact than a generic inbox.</span></li></ul>\n      <p>The trick is picking the right role. You are not looking for your buyer's title. You are looking for the hire a company makes <em>just before</em> it needs you.</p>"
+    },
+    {
+      "id": "which-role-predicts-your-buyer",
+      "h2": "Which role predicts your buyer",
+      "html": "      <p>This is the part most teams get wrong, so it is worth being concrete:</p>\n      <table>\n        <thead><tr><th>If you sell</th><th>Watch for companies hiring</th><th>Because</th></tr></thead>\n        <tbody>\n          <tr><td>Data tooling</td><td>Data engineers, analytics engineers</td><td>The first data hire is followed by a stack purchase within a quarter</td></tr>\n          <tr><td>Security software</td><td>First security engineer, compliance lead</td><td>Usually triggered by an audit, a customer requirement or a near miss</td></tr>\n          <tr><td>Recruiting services</td><td>Any role, repeatedly, in one team</td><td>Repeat postings mean they are failing to fill it themselves</td></tr>\n          <tr><td>Sales enablement</td><td>SDRs in volume</td><td>A team scaling headcount needs process before it needs more people</td></tr>\n          <tr><td>Localisation</td><td>Roles in a new country</td><td>A first hire abroad is a market entry, and market entry needs translation</td></tr>\n        </tbody>\n      </table>\n      <p>Notice that none of these is your buyer's job title. The signal is the hire that creates the need, which is why this list looks nothing like the one your competitors bought from a database.</p>"
+    },
+    {
+      "id": "building-the-signal-list",
+      "h2": "Building the signal list",
+      "html": "      <ol class=\"steps\"><li class=\"reveal\"><b>1</b><span>Enter the predictive job titles and your target locations. Always set a location &mdash; Glassdoor needs one, and without it only LinkedIn runs.</span></li><li class=\"reveal\"><b>2</b><span>Turn on <strong>Get full job details</strong> for company size, industry, website, and the job poster where LinkedIn shows one.</span></li><li class=\"reveal\"><b>3</b><span>Turn on <strong>One job per company</strong> and <strong>Exclude recruiting agencies</strong>, so the export is companies, not postings.</span></li><li class=\"reveal\"><b>4</b><span>Save as a task, schedule daily, and switch on <strong>Only new jobs</strong>.</span></li></ol>\n      <p>That last setting is what turns a list into a feed. The Actor remembers what it has already given you for sixty days, so each run returns only postings that are genuinely new &mdash; and you are not charged for the ones it filters out.</p>\n      <div class=\"note reveal\"><b>Add a minimum company size.</b> If you sell to companies above a threshold, the size filter removes the long tail before you pay for it, because filters that run early are never charged.</div>"
+    },
+    {
+      "id": "what-it-costs",
+      "h2": "What a lead feed costs",
+      "html": "      <p>Jobs are <strong>$0.40 per 1,000</strong> on Apify's free plan, or <strong>$0.60 per 1,000</strong> with full details &mdash; and full details is what makes a job posting into a lead, so budget for that one.</p>\n      <table>\n        <thead><tr><th>What you run</th><th>Jobs</th><th>Cost</th></tr></thead>\n        <tbody>\n          <tr><td>One-off list, 5,000 jobs with details</td><td>5,000</td><td>$3.00</td></tr>\n          <tr><td>Daily feed, ~200 new jobs a day</td><td>~6,200 a month</td><td>~$3.70 a month</td></tr>\n          <tr><td>Weekly feed, ~1,000 new jobs a week</td><td>~4,300 a month</td><td>~$2.60 a month</td></tr>\n        </tbody>\n      </table>\n      <p>For comparison, that is a rounding error against a seat of any intent-data product, and you own the export rather than renting a view of it.</p>"
+    },
+    {
+      "id": "turning-the-export-into-outreach",
+      "h2": "Turning the export into outreach that works",
+      "html": "      <ol>\n        <li><strong>Reference the posting, not the company.</strong> &ldquo;I saw you are hiring two analytics engineers in Berlin&rdquo; is specific, true, and obviously not a mail merge of a firmographic field.</li>\n        <li><strong>Move within days.</strong> The signal decays. A role posted three weeks ago has already been solved, badly, by someone.</li>\n        <li><strong>Use the description.</strong> Full details include the whole posting. The tools and problems named in it are the vocabulary your first line should use.</li>\n        <li><strong>Count repeats.</strong> The same role posted three times in two months is a company that cannot fill it. For anyone selling recruitment or contracting, that is the single best row in the sheet.</li>\n        <li><strong>Route by seniority.</strong> A first hire into a function is a different conversation from the fifth. The seniority field tells you which one you are looking at.</li>\n      </ol>\n      <p>One honest caveat about contacts: the job poster appears on a minority of postings, and emails written into a description are rarer still. Treat them as a bonus on top of a company-level list, never as the plan.</p>"
+    },
+    {
+      "id": "limits",
+      "h2": "Limits worth knowing",
+      "html": "      <ul>\n        <li><strong>It does not find email addresses.</strong> It reads what is published. The hiring contact comes through when LinkedIn shows one, and that is a minority of jobs.</li>\n        <li><strong>No candidate profiles.</strong> This Actor collects job postings only, and never candidate or applicant data.</li>\n        <li><strong>LinkedIn returns roughly 850 to 1,000 jobs per keyword and location.</strong> Go wider with more titles and more cities, not deeper on one search.</li>\n        <li><strong>Filters are stacked.</strong> With many of them on, most jobs are removed. The run log names the filter doing the most damage.</li>\n        <li><strong>Use the results lawfully</strong> and follow the sites' terms and your local marketing rules, including the ones about cold outreach where you operate.</li>\n      </ul>"
+    }
+  ],
+  "faq": [
+    [
+      "Why use job postings for lead generation?",
+      "Because a posting is dated, specific and backed by approved budget. Firmographic lists tell you a company resembles your customer; a job ad tells you what it decided to spend money on this week, and which team is doing it."
+    ],
+    [
+      "How much does a job-posting lead feed cost?",
+      "Jobs are $0.40 per 1,000 on Apify's free plan, or $0.60 with full details, which is the version worth paying for. A daily feed of around 200 new postings runs to roughly $3.70 a month."
+    ],
+    [
+      "Does it give me contact details?",
+      "It returns the job poster's name and profile link when LinkedIn shows one, and any email written into the posting itself. Both appear on a minority of jobs. It does not look up or guess email addresses."
+    ],
+    [
+      "Can I get only new postings each day?",
+      "Yes. Switch on \"only new jobs\" and schedule the run. The Actor remembers what it has already returned for sixty days, so each morning brings genuinely new signals, and filtered jobs are not charged."
+    ],
+    [
+      "Can I exclude recruitment agencies from the list?",
+      "Yes, and you should if you are selling to the employer. There is a filter for it, and it works exactly on LinkedIn with full details on; on Glassdoor it matches on company name, which catches most but not all."
+    ],
+    [
+      "Do I need a LinkedIn account?",
+      "No. The Actor reads public job listings over plain HTTP, with no login, no cookies and no browser, so nothing is tied to a personal account."
+    ]
+  ],
+  "ext_card": {
+    "page": "LinkedIn or Glassdoor job search",
+    "tab": "Jobs"
+  }
+}

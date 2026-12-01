@@ -1,0 +1,96 @@
+{
+  "slug": "find-companies-hiring",
+  "short": "Find companies that are hiring",
+  "crumb": "Find companies hiring",
+  "actor": "jobs",
+  "cover_class": "jobs",
+  "eyebrow": "Recruitment · Apify actor",
+  "seo_title": "Find Companies That Are Hiring, With the Role and Contact",
+  "title": "Find the companies that are <em>struggling to fill a role</em>",
+  "description": "Find companies hiring on LinkedIn and Glassdoor, with the role, salary, company size and hiring contact. Spot repeat postings that signal a stuck vacancy.",
+  "card_line": "$0.40 per 1,000 jobs · no login",
+  "read_min": 7,
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "answer": "For a recruitment agency, the best client is a company that has been advertising the same role for two months. LinkedIn Jobs Scraper + Glassdoor gives you every company hiring for your specialisms across both sites, deduplicated, with company size, industry, the advertised salary and the hiring contact where LinkedIn shows one, at <strong>$0.40 per 1,000 jobs</strong>. Run it weekly, keep the exports, and the repeat postings &mdash; your warmest leads &mdash; identify themselves.",
+  "howto": {
+    "name": "How to find companies that are hiring",
+    "anchor": "the-weekly-run",
+    "time": "PT20M",
+    "steps": [
+      {
+        "name": "Search your specialisms, not everything",
+        "text": "Use the exact job titles you actually place, across the cities you cover. A broad run is a worse list, not a bigger one."
+      },
+      {
+        "name": "Turn on full details and exclude agencies",
+        "text": "Full details gives company size, industry and the job poster. Excluding recruiting agencies removes your competitors from the list."
+      },
+      {
+        "name": "Keep one job per company",
+        "text": "For a client list you want companies, not postings. Switch it on so each employer appears once."
+      },
+      {
+        "name": "Run weekly and keep every export",
+        "text": "Schedule it, append to one sheet, and compare weeks. A role appearing again after a month is a vacancy they cannot fill."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-lead-is-the-repeat-posting",
+      "h2": "The lead is not the job. It is the repeat",
+      "html": "      <p>Every recruiter can see that a company is hiring. The job board tells everybody at once, which is exactly why a fresh posting is a cold lead: the internal team has just started, they are optimistic, and they are not yet ready to pay a fee.</p>\n      <p>The warm lead is the same role, advertised again, six weeks later. That company has now tried and failed in public. They are behind, the hiring manager is frustrated, and the conversation you want to have has become easy.</p>\n      <p>You cannot see that in a snapshot. It only exists in a history, which is the whole argument for collecting postings yourself rather than browsing them:</p>\n      <ul class=\"fact-tiles reveal\"><li><b>First posting</b><span>Cold. They have just begun and believe they will fill it internally.</span></li><li><b>Still live after six weeks</b><span>Warming. The applicant count tells you whether the market responded at all.</span></li><li><b>Reposted</b><span>Hot. A public admission that the first attempt failed.</span></li><li><b>Several roles in one team</b><span>A build-out, which is a retainer conversation rather than a single placement.</span></li></ul>"
+    },
+    {
+      "id": "the-weekly-run",
+      "h2": "The weekly run",
+      "html": "      <ol class=\"steps\"><li class=\"reveal\"><b>1</b><span>Enter the exact titles you place and the cities you cover. Always set a location &mdash; Glassdoor requires one.</span></li><li class=\"reveal\"><b>2</b><span>Turn on <strong>Get full job details</strong> for company size, industry, website and the job poster.</span></li><li class=\"reveal\"><b>3</b><span>Turn on <strong>Exclude recruiting agencies</strong> and <strong>One job per company</strong>.</span></li><li class=\"reveal\"><b>4</b><span>Schedule it weekly and append to one sheet, dated. Never overwrite &mdash; the history is the product.</span></li></ol>\n      <p>Add a <strong>minimum company size</strong> if you only work with employers above a threshold; it runs before the expensive steps, so filtered jobs cost nothing. And remember that title matching is strict: if you place &ldquo;Financial Controller&rdquo; you will miss &ldquo;Finance Controller&rdquo; unless you list both.</p>\n      <div class=\"note reveal\"><b>Do not turn on &ldquo;only new jobs&rdquo; for this.</b> It is the right setting for a sales feed and the wrong one here, because you specifically want to see the roles that keep coming back. Collect everything weekly and compare.</div>"
+    },
+    {
+      "id": "what-it-costs",
+      "h2": "What it costs to run",
+      "html": "      <p><strong>$0.40 per 1,000 jobs</strong> on Apify's free plan, or <strong>$0.60 per 1,000</strong> with full details, which is the version you want. Jobs your filters remove are never charged.</p>\n      <table>\n        <thead><tr><th>Coverage</th><th>Jobs a week</th><th>Cost a month</th></tr></thead>\n        <tbody>\n          <tr><td>One specialism, three cities</td><td>~1,500</td><td>~$3.60</td></tr>\n          <tr><td>Three specialisms, ten cities</td><td>~8,000</td><td>~$19</td></tr>\n          <tr><td>A single placement fee</td><td>&mdash;</td><td>Several thousand</td></tr>\n        </tbody>\n      </table>\n      <p>The last row is the point. If a year of market coverage costs less than two hundred dollars and produces one placement, the arithmetic stops being interesting.</p>"
+    },
+    {
+      "id": "how-to-work-the-list",
+      "h2": "How to work the list",
+      "html": "      <ol>\n        <li><strong>Sort by repeat count first.</strong> Companies advertising the same title more than once in your history go to the top. Nothing else in the sheet is as warm.</li>\n        <li><strong>Read the applicant count.</strong> A role live for weeks with very few applicants is a role the market has rejected &mdash; wrong salary, wrong location, wrong title. That is a consultative opening, not a pitch.</li>\n        <li><strong>Compare their salary to the market.</strong> You have advertised salaries across every comparable posting in the export. If they are paying under the band, you already know why they cannot fill it.</li>\n        <li><strong>Spot the build-outs.</strong> Three roles in one function at one company is a team being built. Approach it as a project, not a vacancy.</li>\n        <li><strong>Use the hiring contact where it exists.</strong> The job poster is often the hiring manager rather than HR, which is a materially better first conversation. It appears on a minority of postings.</li>\n      </ol>\n      <p>For the salary benchmarking side of that third point, the company and pay data on <a href=\"/blog/glassdoor-salary-data\">Glassdoor</a> makes the comparison sharper.</p>"
+    },
+    {
+      "id": "limits",
+      "h2": "Limits worth knowing",
+      "html": "      <ul>\n        <li><strong>It finds employers, not candidates.</strong> This Actor collects job postings. It never collects candidate profiles, applicants or resumes.</li>\n        <li><strong>No email lookup.</strong> The job poster's name and profile link come through when LinkedIn shows them. Emails are not searched for or guessed.</li>\n        <li><strong>Agency filtering is good, not perfect.</strong> It is exact on LinkedIn with full details on; on Glassdoor it matches on company name, which catches most agencies and not all.</li>\n        <li><strong>Coverage is bounded per search.</strong> Roughly 850 to 1,000 jobs per keyword and location, so widen with more titles and cities.</li>\n        <li><strong>Follow the rules where you operate</strong> &mdash; the sites' terms, and the marketing and data laws that apply to your outreach.</li>\n      </ul>"
+    }
+  ],
+  "faq": [
+    [
+      "How do I find companies that are hiring right now?",
+      "Search the job titles you place across the locations you cover on LinkedIn and Glassdoor, with one job per company switched on so the export is a list of employers. At $0.40 per 1,000 jobs a weekly sweep of a specialism costs a few dollars a month."
+    ],
+    [
+      "How can I tell which companies are struggling to fill a role?",
+      "Collect weekly and keep every export. A role that appears again after several weeks is a vacancy the internal team failed to fill, and the applicant count tells you whether the market responded at all. That pattern only exists in a history, never in a single search."
+    ],
+    [
+      "Does it give me the hiring manager's contact?",
+      "It returns the job poster's name and LinkedIn profile link where LinkedIn shows one, which is often the hiring manager rather than HR. This appears on a minority of postings, and no email addresses are looked up or guessed."
+    ],
+    [
+      "Can I filter out other recruitment agencies?",
+      "Yes. The filter is exact on LinkedIn with full job details on. On Glassdoor it matches against the company name, so it catches most agencies but not every one."
+    ],
+    [
+      "Does it collect candidate data?",
+      "No. It reads publicly visible job postings only. It does not collect candidates, applicants or resumes of any kind."
+    ],
+    [
+      "Should I use the \"only new jobs\" setting?",
+      "Not for this. That setting suits a sales feed, where repeats are noise. Here the repeats are the whole signal, so collect everything on a weekly schedule and compare the exports."
+    ]
+  ],
+  "ext_card": {
+    "page": "LinkedIn or Glassdoor job search",
+    "tab": "Jobs"
+  }
+}
