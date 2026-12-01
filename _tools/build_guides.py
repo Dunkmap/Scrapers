@@ -31,6 +31,11 @@ ACTORS = {
     "product":   ("Amazon Product Scraper",           "amazon-product-scraper",           "amazon-product-scraper.webp"),
     "jobs":      ("LinkedIn Jobs Scraper + Glassdoor", "linkedin-glassdoor-jobs-scraper",  "linkedin-glassdoor-jobs-scraper.webp"),
     "glassdoor": ("Glassdoor Jobs Scraper",           "glassdoor-jobs-scraper",           "glassdoor-jobs-scraper.webp"),
+    # Not ours: Krishna Dubey's Actor. The referral is account-level, so it
+    # still applies, but the post credits the developer rather than implying
+    # we wrote it.
+    "keyword":   ("Long Tail Keyword Clustering, Questions & FAQ Schema Generator",
+                  "keyword-demand-scraper", "keyword-demand-scraper.webp", "bhole_krishna"),
 }
 
 HEAD_TAGS = """  <link rel="icon" href="/favicon.ico" sizes="any">
@@ -104,13 +109,22 @@ def strip_tags(s):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s)).strip()
 
 
+def actor_owner(key):
+    row = ACTORS[key]
+    return row[3] if len(row) > 3 else "molded_mountainpass"
+
+
 def actor_url(key):
-    return "https://apify.com/molded_mountainpass/" + ACTORS[key][1]
+    return "https://apify.com/%s/%s" % (actor_owner(key), ACTORS[key][1])
 
 
 def ref(url):
-    """Add the Apify referral to our own Actor links only."""
-    if "apify.com/molded_mountainpass" not in url or REFERRAL in url:
+    """Add the Apify referral to any apify.com link.
+
+    It is an account referral, so it applies to another developer's Actor
+    page just as it does to ours.
+    """
+    if "apify.com/" not in url or REFERRAL in url:
         return url
     return url + ("&" if "?" in url else "?") + REFERRAL
 
@@ -187,7 +201,7 @@ def json_ld(spec, url, img):
 
 
 def render(spec, every):
-    name, slug_actor, logo = ACTORS[spec["actor"]]
+    name, slug_actor, logo = ACTORS[spec["actor"]][:3]
     url = "%s/blog/%s" % (SITE, spec["slug"])
     # The rendered cover doubles as the Open Graph image, so a shared link
     # shows the banner rather than a small square logo. Falls back to the
@@ -337,7 +351,7 @@ def update_index(specs):
 
     cards = []
     for spec in specs:
-        name, _, logo = ACTORS[spec["actor"]]
+        name, _, logo = ACTORS[spec["actor"]][:3]
         title = esc(strip_tags(spec["title"]))
         cover = "/images/blog/%s-cover.webp" % spec["slug"]
         thumb = ''
@@ -394,6 +408,23 @@ def update_index(specs):
     path.write_text(text, encoding="utf-8")
 
 
+def add_referral(page):
+    """Put the referral on every apify.com href in the finished page.
+
+    Links written by hand inside a spec's HTML would otherwise be missed, and
+    the check in main() would stop the build. Only hrefs are touched, so
+    JSON-LD urls stay clean.
+    """
+    def sub(m):
+        url = m.group(1)
+        if REFERRAL in url:
+            return m.group(0)
+        base, _, frag = url.partition("#")
+        base += ("&" if "?" in base else "?") + REFERRAL
+        return 'href="%s#%s"' % (base, frag) if frag else 'href="%s"' % base
+    return re.sub(r'href="(https://apify\.com/[^"]*)"', sub, page)
+
+
 def main():
     specs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(SRC.glob("*.json"))]
     order = {s["slug"]: i for i, s in enumerate(specs)}
@@ -402,8 +433,8 @@ def main():
         target = OUT / (spec["slug"] + ".html")
         if target.exists() and MARKER not in target.read_text(encoding="utf-8"):
             raise SystemExit("refusing to overwrite hand-written post: %s" % target.name)
-        page = render(spec, specs)
-        for u in re.findall(r'href="(https://apify\.com/molded_mountainpass[^"]*)"', page):
+        page = add_referral(render(spec, specs))
+        for u in re.findall(r'href="(https://apify\.com/[^"]*)"', page):
             assert REFERRAL in u, "missing referral on " + u
         target.write_text(page, encoding="utf-8")
         written.append(spec["slug"])

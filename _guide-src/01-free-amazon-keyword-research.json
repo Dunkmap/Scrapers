@@ -1,12 +1,12 @@
 {
   "slug": "free-amazon-keyword-research",
-  "short": "Free Amazon keyword research",
-  "crumb": "Free Amazon keyword research",
+  "short": "Free SEO for an Amazon listing",
+  "crumb": "Free SEO for an Amazon listing",
   "actor": "search",
   "cover_class": "amazon",
   "eyebrow": "Amazon SEO · Apify actor",
-  "seo_title": "Free Amazon Keyword Research Tool: Real SERP Data",
-  "title": "The Amazon keyword research your listing needs, for <em>about five dollars</em>",
+  "seo_title": "Free Amazon Keyword Research Tool: SEO for Listings",
+  "title": "Free SEO for your product listing on <em>Amazon</em>",
   "description": "Do Amazon keyword research from the real search results: organic rank, sponsored share, badges and monthly sales bands for any keyword, at $1 per 1,000 rows.",
   "card_line": "$1 per 1,000 rows · 20 marketplaces",
   "read_min": 7,
@@ -45,7 +45,7 @@
     {
       "id": "what-five-dollars-buys",
       "h2": "What five dollars of search data actually buys",
-      "html": "      <p>Amazon Search Scraper charges <strong>$1 per 1,000 rows</strong> on Apify's free plan, plus a tenth of a cent to start a run. A result page holds about 16 organic products, so five pages of one keyword is roughly 80 rows.</p>\n      <table>\n        <thead><tr><th>What you run</th><th>Rows</th><th>Cost</th></tr></thead>\n        <tbody>\n          <tr><td>One keyword, 5 pages</td><td>~80</td><td>$0.08</td></tr>\n          <tr><td>A 25-keyword study</td><td>~2,000</td><td>$2.00</td></tr>\n          <tr><td>A 60-keyword study</td><td>~4,800</td><td>$4.80</td></tr>\n          <tr><td>One keyword, tracked daily for a month</td><td>~2,400</td><td>$2.40</td></tr>\n        </tbody>\n      </table>\n      <p>So a complete keyword study for one product &mdash; every phrase you could plausibly target, five pages deep &mdash; lands under five dollars. That will be from our side. Apify's free plan includes monthly platform credit and needs no credit card, so the first study may well cost you nothing at all. Check the credit on your own plan before you assume it.</p>\n      <div class=\"note reveal\"><b>Error rows are never charged.</b> If a page fails and returns nothing, it does not appear on your bill. You pay for rows you actually received.</div>"
+      "html": "      <p>Amazon Search Scraper charges <strong>$1 per 1,000 rows</strong> on Apify's free plan, plus a tenth of a cent to start a run. A result page holds about 16 organic products, so five pages of one keyword is roughly 80 rows.</p>\n      <table>\n        <thead><tr><th>What you run</th><th>Rows</th><th>Cost</th></tr></thead>\n        <tbody>\n          <tr><td>One keyword, 5 pages</td><td>~80</td><td>$0.08</td></tr>\n          <tr><td>A 25-keyword study</td><td>~2,000</td><td>$2.00</td></tr>\n          <tr><td>A 60-keyword study</td><td>~4,800</td><td>$4.80</td></tr>\n          <tr><td>One keyword, tracked daily for a month</td><td>~2,400</td><td>$2.40</td></tr>\n        </tbody>\n      </table>\n      <p>So a complete keyword study for one product &mdash; every phrase you could plausibly target, five pages deep &mdash; lands under five dollars. That will be from our side.</p>\n      <p>And here is the part worth reading twice: <strong>Apify's free plan gives you $5 of usage every month, with no credit card.</strong> It renews each billing cycle. So that five-dollar keyword study is, in the most literal sense available, free &mdash; you are spending credit you were given, not money you put in. Treat it as a standing monthly trial rather than a one-off that expires: enough to research a new product every month, forever, without ever entering a card.</p>\n      <div class=\"note reveal\"><b>Error rows are never charged.</b> If a page fails and returns nothing, it does not appear on your bill. You pay for rows you actually received.</div>\n      <div class=\"note reveal\"><b>Two honest caveats.</b> The $5 does not roll over &mdash; unused credit expires at the end of the cycle, so there is nothing to save up. And if you spend it all on the free plan, runs pause until the next cycle rather than quietly billing you.</div>"
     },
     {
       "id": "how-to-run-the-research",
@@ -71,7 +71,7 @@
   "faq": [
     [
       "Is there a genuinely free Amazon keyword research tool?",
-      "Apify's free plan includes monthly platform usage credit and needs no credit card, and this Actor charges $1 per 1,000 rows, so a first keyword study often costs nothing out of pocket. After that you pay for what you pull, with no subscription and no monthly minimum."
+      "Close to it. Apify's free plan gives you $5 of usage every month with no credit card, and this Actor charges $1 per 1,000 rows, so a full keyword study for one product costs well under that allowance. The credit renews monthly but does not roll over, and runs pause rather than billing you if you spend it."
     ],
     [
       "How much does it cost to research 50 keywords?",

@@ -42,6 +42,7 @@ ACCENTS = {
     "product":   ("#f3dfa2", "#f7e9bd", "amazon-product-scraper.webp"),
     "jobs":      ("#bcd9ee", "#d3e7f4", "linkedin-glassdoor-jobs-scraper.webp"),
     "glassdoor": ("#d2c6f1", "#e2daf7", "glassdoor-jobs-scraper.webp"),
+    "keyword":   ("#bfdcc8", "#d4e8da", "keyword-demand-scraper.webp"),
 }
 
 TEMPLATE = """<!doctype html>
