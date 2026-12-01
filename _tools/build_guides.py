@@ -221,7 +221,7 @@ def render(spec, every):
 
     others = [o for o in every if o["slug"] != spec["slug"]]
     more = " &middot; ".join('<a href="/blog/%s">%s</a>' % (o["slug"], esc(o["short"])) for o in others)
-    more_html = '      <p class="more-posts">More guides: %s</p>\n' % more if more else ""
+    more_html = '      <p class="more-posts">More articles: %s</p>\n' % more if more else ""
 
     return f"""<!doctype html>
 <html lang="en">
@@ -356,7 +356,7 @@ def update_index(specs):
             '            </div>\n'
             '            <p class="what">{desc}</p>\n'
             '            <div class="links">'
-            '<a class="btn" href="/blog/{slug}">Read the guide</a></div>\n'
+            '<a class="btn" href="/blog/{slug}">Read the article</a></div>\n'
             '          </article>'.format(
                 cls=spec.get("cover_class", "jobs"), logo=logo, name=esc(name),
                 slug=spec["slug"], title=title, thumb=thumb,
