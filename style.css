@@ -298,7 +298,13 @@ main.cmp h2 { font: 500 clamp(1.5rem, 3vw, 2rem)/1.2 var(--serif); margin: 48px 
 .cmp-body code { font: .88em var(--mono); background: var(--bg); padding: 2px 6px; border-radius: 6px; }
 .cmp-body pre { background: #2a2433; color: #f3ede4; padding: 16px 18px; border-radius: 16px; overflow-x: auto; line-height: 1.55; }
 .cmp-body pre code { background: none; padding: 0; color: inherit; font-size: .86rem; }
-.cmp-body .steps { grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
+/* Article steps are sentences, not labels. Side by side they squeeze down to
+   three words a line with the number stranded in the middle, so inside an
+   article they stack: number on the left, text across the full measure. */
+main.cmp .cmp-body .steps { grid-template-columns: 1fr; gap: 10px; margin: 24px 0 0; }
+main.cmp .cmp-body .steps li { align-items: flex-start; gap: 18px; padding: 18px 22px; border-radius: 20px; }
+main.cmp .cmp-body .steps li b { width: 36px; height: 36px; font-size: 1.05rem; margin-top: -1px; }
+main.cmp .cmp-body .steps li span { flex: 1; min-width: 0; line-height: 1.6; }
 .cmp-body .fact-tiles li:nth-child(6n+6) { background: var(--bg); }
 .cmp-body > ul, .cmp-body > .tabpanel > ul { padding-left: 1.3em; }
 .cmp-body > ul li, .cmp-body > .tabpanel > ul li { margin: 6px 0; }
@@ -339,7 +345,8 @@ main.cmp h2 { font: 500 clamp(1.5rem, 3vw, 2rem)/1.2 var(--serif); margin: 48px 
   .cmp-cover img { width: 72px; height: 72px; }
   .bars .lbl, .bars .val { font-size: 16px; }
 }
-main.cmp .steps { grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); }
+/* Overridden below by the stacked article layout; kept out of the way here
+   so there is one place that decides how steps look inside an article. */
 @media (max-width: 640px) { .chart { overflow-x: auto; } .bars { min-width: 640px; } }
 
 /* ---- Article / How-to-use-it tab bar (cmp posts) ---- */
