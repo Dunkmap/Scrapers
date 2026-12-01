@@ -18,10 +18,22 @@
     "anchor": "how-to-run-the-research",
     "time": "PT15M",
     "steps": [
-      {"name": "Write down your seed keywords", "text": "List every phrase a shopper might use for your product, including the awkward ones. Twenty to sixty seeds is a normal study."},
-      {"name": "Run them through the scraper", "text": "Paste the keywords, pick the marketplace, set max pages to 5, and start the run. Each keyword is searched separately and every row says which keyword found it."},
-      {"name": "Read demand and competition per keyword", "text": "For each keyword look at the sales bands of the top products, how many of the top rows are sponsored, and how strong the ratings are."},
-      {"name": "Keep the keywords you can win", "text": "Favour keywords with real demand where the top of page one is weak: few sponsored slots, modest review counts, or products that do not match the search well."}
+      {
+        "name": "Write down your seed keywords",
+        "text": "List every phrase a shopper might use for your product, including the awkward ones. Twenty to sixty seeds is a normal study."
+      },
+      {
+        "name": "Run them through the scraper",
+        "text": "Paste the keywords, pick the marketplace, set max pages to 5, and start the run. Each keyword is searched separately and every row says which keyword found it."
+      },
+      {
+        "name": "Read demand and competition per keyword",
+        "text": "For each keyword look at the sales bands of the top products, how many of the top rows are sponsored, and how strong the ratings are."
+      },
+      {
+        "name": "Keep the keywords you can win",
+        "text": "Favour keywords with real demand where the top of page one is weak: few sponsored slots, modest review counts, or products that do not match the search well."
+      }
     ]
   },
   "sections": [
@@ -33,7 +45,7 @@
     {
       "id": "what-five-dollars-buys",
       "h2": "What five dollars of search data actually buys",
-      "html": "      <p>Amazon Search Scraper charges <strong>$1 per 1,000 rows</strong> on Apify's free plan, plus a tenth of a cent to start a run. A result page holds about 16 organic products, so five pages of one keyword is roughly 80 rows.</p>\n      <table>\n        <thead><tr><th>What you run</th><th>Rows</th><th>Cost</th></tr></thead>\n        <tbody>\n          <tr><td>One keyword, 5 pages</td><td>~80</td><td>$0.08</td></tr>\n          <tr><td>A 25-keyword study</td><td>~2,000</td><td>$2.00</td></tr>\n          <tr><td>A 60-keyword study</td><td>~4,800</td><td>$4.80</td></tr>\n          <tr><td>One keyword, tracked daily for a month</td><td>~2,400</td><td>$2.40</td></tr>\n        </tbody>\n      </table>\n      <p>So a complete keyword study for one product &mdash; every phrase you could plausibly target, five pages deep &mdash; lands under five dollars. Apify's free plan includes monthly platform credit and needs no credit card, so the first study may well cost you nothing at all. Check the credit on your own plan before you assume it.</p>\n      <div class=\"note reveal\"><b>Error rows are never charged.</b> If a page fails and returns nothing, it does not appear on your bill. You pay for rows you actually received.</div>"
+      "html": "      <p>Amazon Search Scraper charges <strong>$1 per 1,000 rows</strong> on Apify's free plan, plus a tenth of a cent to start a run. A result page holds about 16 organic products, so five pages of one keyword is roughly 80 rows.</p>\n      <table>\n        <thead><tr><th>What you run</th><th>Rows</th><th>Cost</th></tr></thead>\n        <tbody>\n          <tr><td>One keyword, 5 pages</td><td>~80</td><td>$0.08</td></tr>\n          <tr><td>A 25-keyword study</td><td>~2,000</td><td>$2.00</td></tr>\n          <tr><td>A 60-keyword study</td><td>~4,800</td><td>$4.80</td></tr>\n          <tr><td>One keyword, tracked daily for a month</td><td>~2,400</td><td>$2.40</td></tr>\n        </tbody>\n      </table>\n      <p>So a complete keyword study for one product &mdash; every phrase you could plausibly target, five pages deep &mdash; lands under five dollars. That will be from our side. Apify's free plan includes monthly platform credit and needs no credit card, so the first study may well cost you nothing at all. Check the credit on your own plan before you assume it.</p>\n      <div class=\"note reveal\"><b>Error rows are never charged.</b> If a page fails and returns nothing, it does not appear on your bill. You pay for rows you actually received.</div>"
     },
     {
       "id": "how-to-run-the-research",
@@ -57,12 +69,33 @@
     }
   ],
   "faq": [
-    ["Is there a genuinely free Amazon keyword research tool?", "Apify's free plan includes monthly platform usage credit and needs no credit card, and this Actor charges $1 per 1,000 rows, so a first keyword study often costs nothing out of pocket. After that you pay for what you pull, with no subscription and no monthly minimum."],
-    ["How much does it cost to research 50 keywords?", "About $4 on the free plan. Fifty keywords at five pages each is roughly 4,000 rows at $1 per 1,000, plus a tenth of a cent for the run. Error rows are never charged."],
-    ["Does it show search volume for Amazon keywords?", "No, and no tool truly does &mdash; Amazon does not publish search volume. What you get instead are the demand signals Amazon prints itself: the \"bought in past month\" counts and an estimated monthly sales band for the products already ranking."],
-    ["Can I see which competitors are paying for a keyword?", "Yes. Every row is flagged as organic or sponsored, with the ad format. For a dedicated view of the ads alone, including brand banners and video ads, use the <a href=\"/blog/amazon-ads-scraper\">Amazon Ads Scraper</a>."],
-    ["Which Amazon marketplaces can I research?", "Twenty, from amazon.com and amazon.co.uk to amazon.de, amazon.co.jp, amazon.in, amazon.com.br and amazon.ae. Each keyword list can be run against any of them, and a keyword that is hopeless in one country is often open in another."],
-    ["Do I need an Amazon seller account or an API key?", "No. The Actor reads public search pages over plain HTTP with no login, no cookies and no Amazon API key. You only need an Apify account to run it."]
+    [
+      "Is there a genuinely free Amazon keyword research tool?",
+      "Apify's free plan includes monthly platform usage credit and needs no credit card, and this Actor charges $1 per 1,000 rows, so a first keyword study often costs nothing out of pocket. After that you pay for what you pull, with no subscription and no monthly minimum."
+    ],
+    [
+      "How much does it cost to research 50 keywords?",
+      "About $4 on the free plan. Fifty keywords at five pages each is roughly 4,000 rows at $1 per 1,000, plus a tenth of a cent for the run. Error rows are never charged."
+    ],
+    [
+      "Does it show search volume for Amazon keywords?",
+      "No, and no tool truly does &mdash; Amazon does not publish search volume. What you get instead are the demand signals Amazon prints itself: the \"bought in past month\" counts and an estimated monthly sales band for the products already ranking."
+    ],
+    [
+      "Can I see which competitors are paying for a keyword?",
+      "Yes. Every row is flagged as organic or sponsored, with the ad format. For a dedicated view of the ads alone, including brand banners and video ads, use the <a href=\"/blog/amazon-ads-scraper\">Amazon Ads Scraper</a>."
+    ],
+    [
+      "Which Amazon marketplaces can I research?",
+      "Twenty, from amazon.com and amazon.co.uk to amazon.de, amazon.co.jp, amazon.in, amazon.com.br and amazon.ae. Each keyword list can be run against any of them, and a keyword that is hopeless in one country is often open in another."
+    ],
+    [
+      "Do I need an Amazon seller account or an API key?",
+      "No. The Actor reads public search pages over plain HTTP with no login, no cookies and no Amazon API key. You only need an Apify account to run it."
+    ]
   ],
-  "ext_card": { "page": "Amazon search", "tab": "E-commerce" }
+  "ext_card": {
+    "page": "Amazon search",
+    "tab": "E-commerce"
+  }
 }

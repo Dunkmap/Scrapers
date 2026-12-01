@@ -1,0 +1,96 @@
+{
+  "slug": "amazon-competitor-analysis-tool",
+  "short": "Amazon competitor analysis",
+  "crumb": "Amazon competitor analysis",
+  "actor": "product",
+  "cover_class": "amazon",
+  "eyebrow": "Amazon research · Apify actor",
+  "seo_title": "Amazon Competitor Analysis Tool: Watch Any Seller",
+  "title": "Watch a competitor's Amazon listing <em>like they watch yours</em>",
+  "description": "Build an Amazon competitor analysis from public data: their prices, ranks, badges, sellers, variants and what their one-star reviews keep saying.",
+  "card_line": "55 fields · 24 marketplaces",
+  "read_min": 7,
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "answer": "Everything you need to analyse an Amazon competitor is on their own listing and the search pages they rank on. Two Actors cover it: the search scraper gives you where they rank and what they pay to rank, and the product scraper gives you their prices, bestseller ranks, variants, sellers and Amazon's own summary of what their reviewers complain about. Set them on a schedule and you have a competitor feed for a few dollars a month, with <strong>no account and nothing they can see</strong>.",
+  "howto": {
+    "name": "How to run an Amazon competitor analysis",
+    "anchor": "building-the-watch-list",
+    "time": "PT20M",
+    "steps": [
+      {
+        "name": "Name the competitors",
+        "text": "Collect the ASINs that outrank you on your main keywords, rather than the brands you assume are rivals."
+      },
+      {
+        "name": "Pull their full records",
+        "text": "Run the product scraper on those ASINs with details, offers and sellers on, to get prices, ranks, variants and seller identities."
+      },
+      {
+        "name": "Pull the pages they win",
+        "text": "Run the search scraper on your shared keywords to see their position, their badges, and whether the placement is organic or paid."
+      },
+      {
+        "name": "Schedule both weekly",
+        "text": "Save each as a task, schedule it, and append to a sheet. The value is in the differences between runs, not in any single export."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-a-competitor-leaks-in-public",
+      "h2": "What a competitor leaks in public",
+      "html": "      <p>Amazon is an unusually transparent market. A seller cannot hide their price, their rank, their review count, their bestseller position or who legally owns the business behind the listing. All of it is on pages any shopper can open. The only thing stopping most sellers using it is that reading a hundred listings by hand is miserable.</p>\n      <p>Collected properly, a rival's public footprint answers questions they would never tell you:</p>\n      <ul class=\"fact-tiles reveal\"><li><b>What they charge, and when they blink</b><span>Price and list price over time, with coupons. Discount patterns show you their soft months.</span></li><li><b>Where they win</b><span>Organic rank per keyword, so you can see which phrases they own rather than guessing.</span></li><li><b>What they buy</b><span>Sponsored flags on the same keywords, separating rented visibility from earned.</span></li><li><b>Who they are</b><span>The seller's registered business name and address, which tells a brand owner from a reseller from an agency.</span></li><li><b>What their customers hate</b><span>Amazon's own review sentiment, with the complaint, its frequency and the quotes.</span></li><li><b>How wide their range is</b><span>Every variant with its own price, which is where hidden margin usually lives.</span></li></ul>"
+    },
+    {
+      "id": "building-the-watch-list",
+      "h2": "Building the watch list",
+      "html": "      <p>Start from reality rather than from the brands you think about. Your competitors are the ASINs sitting above you on the keywords you want.</p>\n      <ol class=\"steps\"><li class=\"reveal\"><b>1</b><span>Run <a href=\"/blog/free-amazon-keyword-research\">a keyword study</a> on your main phrases and take the ASINs that outrank you.</span></li><li class=\"reveal\"><b>2</b><span>Feed those ASINs to the product scraper with <strong>details</strong>, <strong>offers</strong> and <strong>sellers</strong> switched on.</span></li><li class=\"reveal\"><b>3</b><span>Keep the shared keyword list running weekly so you see their rank movements, not just a snapshot.</span></li><li class=\"reveal\"><b>4</b><span>Append everything to one sheet, dated. The analysis lives in the differences between weeks.</span></li></ol>\n      <p>Ten competitor ASINs pulled weekly with the full record costs about five cents a week. The keyword side, twenty keywords five pages deep, is about $1.60 a week. Call it seven dollars a month for a standing competitor feed.</p>"
+    },
+    {
+      "id": "five-things-to-look-for",
+      "h2": "Five things worth looking for",
+      "html": "      <ol>\n        <li><strong>A price that keeps moving.</strong> Steady prices mean a confident seller. A price that walks down week after week means inventory pressure, and a competitor under pressure is a competitor you can take keywords from.</li>\n        <li><strong>Rank climbing while reviews stay flat.</strong> That is usually ad spend or an external traffic push, not a better listing. It will stop when the budget does.</li>\n        <li><strong>A badge appearing.</strong> Amazon's Choice or Best Seller arriving on a rival's listing changes their click-through sharply. Knowing the week it happened explains your own dip.</li>\n        <li><strong>The complaint in their reviews.</strong> If the sentiment summary says buyers keep mentioning a flaw, that is your product difference and your bullet points, written by their customers.</li>\n        <li><strong>A crowded offers panel.</strong> Many sellers on one listing means the brand has lost control of it. That is either a warning or an opening, depending on which side you are on.</li>\n      </ol>"
+    },
+    {
+      "id": "staying-on-the-right-side-of-it",
+      "h2": "Staying on the right side of it",
+      "html": "      <p>This is competitor research, not espionage, and the line is worth stating plainly.</p>\n      <ul>\n        <li>Everything collected here is <strong>publicly visible to any shopper</strong>. No login, no account, no Seller Central access, nothing behind a password.</li>\n        <li>It collects <strong>no personal data about shoppers</strong>. Seller business details are the registered trading information Amazon publishes on the seller page.</li>\n        <li>It leaves <strong>no trace for the competitor</strong>. You are reading their listing the way a customer would, not touching their account.</li>\n        <li>As with any data collection, use the results lawfully and follow Amazon's terms and your local laws.</li>\n      </ul>"
+    },
+    {
+      "id": "limits",
+      "h2": "Limits worth knowing",
+      "html": "      <ul>\n        <li><strong>No unit sales.</strong> Nobody outside Amazon has them. You get bestseller ranks and purchase counts, which is what every estimate on the market is built from anyway.</li>\n        <li><strong>No ad spend figures.</strong> You can see that a rival is advertising on a keyword, and how often, but not what they pay for it.</li>\n        <li><strong>A snapshot is nearly useless.</strong> One export tells you where things stand. The method only works once you have several weeks to compare.</li>\n        <li><strong>Pin the postcode and marketplace</strong>, or you will read your own inconsistency as competitor movement.</li>\n      </ul>"
+    }
+  ],
+  "faq": [
+    [
+      "Is there a free Amazon competitor analysis tool?",
+      "Apify's free plan includes monthly platform credit with no credit card, which covers a first competitor study. After that you pay per product and per search row rather than per month, so watching ten rival ASINs weekly runs to a few dollars a month."
+    ],
+    [
+      "Can competitors tell that I am tracking them?",
+      "No. The Actors read the same public pages a shopper sees, without logging in and without touching the seller's account. There is nothing in Seller Central that shows a listing was read."
+    ],
+    [
+      "What can I actually find out about a competitor?",
+      "Their price and list price over time, coupons, organic rank per keyword, whether that placement is paid, bestseller ranks, star breakdown, Amazon's own summary of what reviewers praise and complain about, every variant with its price, the sellers on the listing and each seller's registered business details."
+    ],
+    [
+      "Can I see a competitor's sales numbers?",
+      "Not exactly, and no tool can. Amazon does not publish unit sales. You get bestseller ranks in every category the product sits in and the \"bought in past month\" counts, which are the signals every sales estimator on the market infers from."
+    ],
+    [
+      "Can I see which keywords a competitor advertises on?",
+      "Yes. Run your keyword list through the search scraper and each row is flagged organic or sponsored. For ads alone, including brand banners and video placements, the <a href=\"/blog/amazon-ads-scraper\">Amazon Ads Scraper</a> is the dedicated tool."
+    ],
+    [
+      "Is Amazon competitor research legal?",
+      "Reading publicly visible product pages is ordinary market research and collects no personal data. As with any data collection, use what you gather lawfully and follow Amazon's terms and the laws that apply where you are."
+    ]
+  ],
+  "ext_card": {
+    "page": "Amazon product page",
+    "tab": "E-commerce"
+  }
+}

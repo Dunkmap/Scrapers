@@ -1,0 +1,63 @@
+{
+  "slug": "free-amazon-product-research-tools",
+  "short": "Free Amazon product research",
+  "crumb": "Free Amazon product research",
+  "actor": "product",
+  "cover_class": "amazon",
+  "eyebrow": "Amazon FBA · Apify actor",
+  "seo_title": "Free Amazon Product Research Tools: The Raw Data Way",
+  "title": "Amazon product research without a <em>subscription</em>",
+  "description": "Do Amazon product research from the raw listings instead of a monthly tool: 55 fields per product, bestseller ranks, sellers, offers and real purchase counts.",
+  "card_line": "55 fields · 24 marketplaces",
+  "read_min": 7,
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "answer": "Most Amazon product research tools are a monthly subscription wrapped around numbers Amazon already prints. Amazon Product Scraper gives you the numbers directly: <strong>about 55 fields per product</strong> across 24 marketplaces, including price and list price, bestseller ranks, star breakdown, seller business details, offers, per-variant prices and Amazon's own review sentiment. You pay per product you pull rather than per month, so a research session costs what it costs and then stops.",
+  "howto": {
+    "name": "How to research Amazon products from the raw listings",
+    "anchor": "a-research-session-start-to-finish",
+    "time": "PT30M",
+    "steps": [
+      {"name": "Start from a category, not a guess", "text": "Paste a category URL rather than a search term. Amazon caps plain searches at about seven pages; categories go deeper."},
+      {"name": "Do a cheap first pass", "text": "Turn product details off. You get the search-grid fields at a tenth of the price, which is enough to shortlist."},
+      {"name": "Pull the full record for the shortlist", "text": "Re-run with details on for the ASINs that survived, so you spend the higher per-product price only on candidates."},
+      {"name": "Add sellers and offers for the finalists", "text": "Switch on the offers panel and seller profiles to see who else sells the same product and who actually owns the buy box."}
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-the-subscription-tools-are-selling-you",
+      "h2": "What the subscription tools are actually selling you",
+      "html": "      <p>Open any Amazon product research tool and look at the numbers it shows: price, bestseller rank, review count, star distribution, how many sold last month, who the seller is. Every one of those is printed on Amazon's own pages. The subscription is not buying you secret data. It is buying you <em>collection</em> &mdash; somebody else doing the reading, and a dashboard on top.</p>\n      <p>That is a fair thing to pay for if you research constantly. It is a poor deal if you research in bursts: a month of work, then nothing for a quarter, while the subscription keeps billing.</p>\n      <p>Pulling the listings yourself flips the arrangement. You pay for the products you look at, you keep the raw export forever, and you can slice it in a spreadsheet in ways no dashboard allows.</p>"
+    },
+    {
+      "id": "the-fifty-five-fields",
+      "h2": "The fields a full record carries",
+      "html": "      <p>One product is one row. With details switched on, that row holds roughly 55 fields:</p>\n      <ul class=\"fact-tiles reveal\"><li><b>Money</b><span>Price, list price, currency, coupons and promotions, and availability tied to a delivery address.</span></li><li><b>Demand</b><span>Bestseller ranks in every category the product sits in, purchase counts and rating volume.</span></li><li><b>Trust</b><span>Star rating with the full star breakdown, not just the average that hides a bimodal product.</span></li><li><b>Review sentiment</b><span>Amazon's own aspect-level summary: what customers praise or complain about, how many mentioned it, and the quoted reviews behind it.</span></li><li><b>The seller</b><span>Registered business name, address and rating history &mdash; the fastest way to spot a brand owner versus a reseller.</span></li><li><b>Variants</b><span>Every variation, with a real price for each one from its own page rather than the parent's headline price.</span></li></ul>\n      <p>The star breakdown and the review sentiment are the two most under-used. An average of 4.3 can be a steady product or a war between five-star and one-star buyers, and those are completely different opportunities. The sentiment summary tells you, in Amazon's own words, what the one-star reviewers keep saying &mdash; which is a product brief handed to you for free.</p>"
+    },
+    {
+      "id": "a-research-session-start-to-finish",
+      "h2": "A research session, start to finish",
+      "html": "      <p>The cheap way to do this is in two passes, and it matters, because a full record costs nine times what a listing row costs.</p>\n      <ol class=\"steps\"><li class=\"reveal\"><b>1</b><span>Paste a <strong>category URL</strong>, not a search term. Amazon caps plain searches at roughly seven pages; a category goes deeper.</span></li><li class=\"reveal\"><b>2</b><span>Turn <strong>Scrape product details off</strong> for the first pass. You get title, ASIN, price and rating at $0.50 per 1,000 instead of $4.50.</span></li><li class=\"reveal\"><b>3</b><span>Shortlist in a spreadsheet, then re-run with <strong>details on</strong> for only those ASINs.</span></li><li class=\"reveal\"><b>4</b><span>For the final few, switch on <strong>offers</strong> and <strong>sellers</strong> to see who you would really be competing with.</span></li></ol>\n      <table>\n        <thead><tr><th>Pass</th><th>What it gives</th><th>Price per 1,000</th></tr></thead>\n        <tbody>\n          <tr><td>Wide, details off</td><td>Title, ASIN, price, rating, position</td><td>$0.50</td></tr>\n          <tr><td>Deep, details on</td><td>All ~55 fields</td><td>$4.50</td></tr>\n          <tr><td>Offers panel</td><td>Every seller on one product</td><td>$2.00</td></tr>\n          <tr><td>Seller profile</td><td>Business name, address, ratings</td><td>$2.00</td></tr>\n        </tbody>\n      </table>\n      <p>Scan 2,000 products for a dollar, then take the best fifty deep for about twenty-three cents. That is a complete category study for well under five dollars, and there is no bill next month.</p>"
+    },
+    {
+      "id": "what-to-actually-look-for",
+      "h2": "What to actually look for",
+      "html": "      <p>The export will not tell you what to sell. It will answer the questions that decide it:</p>\n      <ol>\n        <li><strong>Is anyone buying?</strong> Bestseller ranks and purchase counts across the category, not one hero product. A category with one bestseller and a long dead tail is a category with one winner.</li>\n        <li><strong>Is the incumbent beatable?</strong> Look for high demand sitting on mediocre ratings. A product selling well at 3.9 stars is a queue of unhappy customers waiting for a better version.</li>\n        <li><strong>What is wrong with it?</strong> The review sentiment names the complaint. If every one-star review says the strap breaks, you have found both your product spec and your marketing line.</li>\n        <li><strong>Who owns the buy box?</strong> The offers panel shows whether one brand controls the listing or a dozen resellers fight over it. Those are two very different markets to enter.</li>\n        <li><strong>Does the price hold?</strong> List price against actual price, plus coupons, tells you whether the category sells on discount. Margins built on an undiscounted price are a fantasy there.</li>\n      </ol>"
+    },
+    {
+      "id": "limits",
+      "h2": "Limits worth knowing",
+      "html": "      <ul>\n        <li><strong>It is data, not a verdict.</strong> There is no opportunity score. You get the fields and you do the judging, which is slower on day one and better by week three.</li>\n        <li><strong>It is not free forever.</strong> Apify's free plan includes monthly credit and no card is needed, but a heavy research month will cost real money. The point is that it stops when you stop.</li>\n        <li><strong>Deep searches need categories.</strong> Amazon limits plain keyword searches; combine a category with a search term to go past the cap.</li>\n        <li><strong>Prices follow the delivery address.</strong> Set a postcode before you compare anything across runs.</li>\n      </ul>"
+    }
+  ],
+  "faq": [
+    ["Are there genuinely free Amazon product research tools?", "Free tiers are usually a handful of lookups a day. This takes a different route: Apify's free plan includes monthly platform credit with no credit card, and you pay per product after that, so a short burst of research can cost nothing and a heavy month costs what it costs, with no subscription either way."],
+    ["How much does it cost to research a whole category?", "A wide pass over 2,000 listings is about $1 with product details switched off, and taking the best fifty deep at the full 55 fields is about $0.23. Most category studies land under five dollars."],
+    ["Does it show how many units a product sells?", "It returns the purchase signals Amazon prints itself, including bestseller ranks in every category the product sits in and the \"bought in past month\" count where Amazon shows one. No tool has Amazon's real unit sales; everything else on the market is an estimate built on these same signals."],
+    ["Can I see who else sells the same product?", "Yes. Switch on the offers panel to list every seller on a listing, and seller profiles to get each one's registered business name, address and rating history. That is how you tell a brand-owned listing from a reseller scrum."],
+    ["Does it work for FBA product research?", "Yes. The fields FBA sourcing turns on &mdash; bestseller rank, price and list price, review volume and star breakdown, seller count, variant prices &mdash; are all in the record. You export them and apply your own criteria rather than someone else's scoring."],
+    ["How is this different from the Amazon Search Scraper?", "The search scraper reads result pages, which is right for keyword and rank work. This one opens the product pages themselves, which is right when you need the full record, the sellers, the offers and the review sentiment. Many sellers use the search scraper to shortlist and this one to dig in."]
+  ],
+  "ext_card": { "page": "Amazon product page", "tab": "E-commerce" }
+}

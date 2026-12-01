@@ -1,0 +1,68 @@
+{
+  "slug": "amazon-rank-tracker",
+  "short": "Amazon rank tracker",
+  "crumb": "Amazon rank tracker",
+  "actor": "rank",
+  "cover_class": "amazon",
+  "eyebrow": "Amazon SEO · Apify actor",
+  "seo_title": "Amazon Rank Tracker: Track ASIN Keyword Rank Daily",
+  "title": "Know where your ASIN really ranks, <em>every morning</em>",
+  "description": "Track where your ASINs rank for every keyword on 20 Amazon marketplaces, organic and sponsored, with the change since the last run. $0.01 per ranked ASIN.",
+  "card_line": "$0.01 per ranked ASIN · 20 marketplaces",
+  "read_min": 6,
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "answer": "An Amazon rank tracker tells you which position your ASIN holds for each keyword, and whether that moved. Amazon Keyword Rank Tracker checks your ASINs against your keyword list on 20 marketplaces and returns the organic rank, the page, any sponsored position, and the change since the last run. You pay <strong>$0.01 for each ASIN it finds</strong>, so an ASIN tracked on ten keywords costs ten cents a day &mdash; and nothing for the keywords where it did not appear.",
+  "howto": {
+    "name": "How to track Amazon keyword rank for an ASIN",
+    "anchor": "how-to-set-it-up",
+    "time": "PT10M",
+    "steps": [
+      {"name": "List the ASINs and keywords", "text": "Put in the ASINs you sell and the keywords you want to own. Every ASIN is checked against every keyword."},
+      {"name": "Choose how deep to look", "text": "Three pages covers roughly the top 48 organic results, which is where the sales are. Deeper costs more and matters less."},
+      {"name": "Turn on rank changes", "text": "Pick 'Every tracked ASIN, with change since the last run', and the Actor remembers the last ranks for you."},
+      {"name": "Schedule it", "text": "Save the run as a task and give it a daily schedule, then send the output to Google Sheets so the history builds itself."}
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-rank-is-the-only-number-that-moves-sales",
+      "h2": "Why rank is the number that moves sales",
+      "html": "      <p>Amazon sellers track a lot of numbers that do not change anything: sessions, impressions, a conversion rate that drifts with the season. Rank is different, because rank is the thing standing between a shopper and your product.</p>\n      <p>Most clicks on an Amazon search go to the first page, and most of the first page's clicks go to the first few rows. A product at position 4 and the same product at position 20 are two different businesses. So the useful question each morning is small and specific: <strong>for the keywords I care about, did I move?</strong></p>\n      <ul class=\"fact-tiles reveal\"><li><b>Rank is per keyword</b><span>One ASIN has as many ranks as it has keywords. An average across them hides the only ones that matter.</span></li><li><b>Rank moves daily</b><span>Competitors change prices, run ads, win badges and lose stock. A monthly check tells you what happened, not what is happening.</span></li><li><b>Organic and paid are separate</b><span>Position 3 bought with ads is not position 3 earned. Reading them as one number flatters you.</span></li></ul>"
+    },
+    {
+      "id": "what-you-get-back",
+      "h2": "What you get back",
+      "html": "      <p>One row is one ASIN found for one keyword. It carries:</p>\n      <ul>\n        <li><strong>Organic rank</strong> &mdash; the position ignoring the ads above it, which is the number you can actually influence with listing work.</li>\n        <li><strong>Page</strong> &mdash; because &ldquo;page two&rdquo; is a different problem from &ldquo;position 19&rdquo;.</li>\n        <li><strong>Sponsored position</strong>, when the ASIN also shows as an ad for that keyword.</li>\n        <li><strong>Rank change</strong> since the previous run, with how many places it moved.</li>\n        <li><strong>The keyword and marketplace</strong> that produced the row, so a multi-country export sorts itself.</li>\n      </ul>\n      <div class=\"note reveal\"><b>Keywords where your ASIN does not appear are not charged.</b> You pay $0.01 for a rank the Actor actually found. A keyword you are nowhere on costs you nothing &mdash; which is the right way round, because that is the keyword you most need to know about.</div>"
+    },
+    {
+      "id": "how-to-set-it-up",
+      "h2": "How to set it up",
+      "html": "      <ol class=\"steps\"><li class=\"reveal\"><b>1</b><span>Add your ASINs and the keywords you want to own.</span></li><li class=\"reveal\"><b>2</b><span>Set how deep to look. Three pages is about the top 48 organic results.</span></li><li class=\"reveal\"><b>3</b><span>Choose <strong>Every tracked ASIN, with change since the last run</strong> so each row carries its movement.</span></li><li class=\"reveal\"><b>4</b><span>Save it as a task, schedule it daily, and append the output to a Google Sheet.</span></li></ol>\n      <p>Two settings are worth a moment. <strong>Rank change that counts</strong> decides how many places a rank must move before it is reported as a change &mdash; set it to 1 while you are learning the pattern, higher once you know the daily noise. <strong>Include sponsored positions</strong> adds a second row when your ASIN also appears as an ad, which is how you tell bought placement from earned.</p>\n      <p>And set a <strong>delivery postcode</strong> if you sell somewhere with regional availability. Amazon reshuffles results by what it can ship to the shopper, so an unpinned postcode makes your history noisier than your listing work.</p>"
+    },
+    {
+      "id": "what-it-costs-to-track",
+      "h2": "What it costs to track",
+      "html": "      <p>You pay <strong>$0.01 per rank row</strong> on Apify's free plan, plus half a cent to start the run. Rows only exist where your ASIN was actually found.</p>\n      <table>\n        <thead><tr><th>What you track</th><th>Rows per day</th><th>Per day</th><th>Per month</th></tr></thead>\n        <tbody>\n          <tr><td>1 ASIN, 10 keywords</td><td>up to 10</td><td>$0.10</td><td>~$3.15</td></tr>\n          <tr><td>5 ASINs, 20 keywords</td><td>up to 100</td><td>$1.00</td><td>~$30</td></tr>\n          <tr><td>1 ASIN, 10 keywords, weekly</td><td>up to 10</td><td>&mdash;</td><td>~$0.42</td></tr>\n        </tbody>\n      </table>\n      <p>Those are ceilings, not bills. If your ASIN ranks for six of the ten keywords, you pay for six. Subscription rank trackers charge the same whether you rank or not.</p>"
+    },
+    {
+      "id": "reading-the-history",
+      "h2": "Reading the history once you have one",
+      "html": "      <p>A single day's ranks are trivia. Three weeks of them is a map. Once the sheet fills up:</p>\n      <ol>\n        <li><strong>Separate drift from damage.</strong> Ranks wobble a few places daily. A fall of fifteen that holds for three days is an event &mdash; a price change, a stock-out, a competitor's new ad budget.</li>\n        <li><strong>Date your own changes.</strong> Write down when you edited a title, changed a price or started a campaign. The only way to know whether listing work paid is to see rank before and after it.</li>\n        <li><strong>Watch keywords you are losing, not the ones you own.</strong> Position 2 to 3 is noise. Page one to page two is money.</li>\n        <li><strong>Check the sponsored column.</strong> If your organic rank is sliding while your ad position holds, your visibility is being rented, not built.</li>\n      </ol>\n      <p>If you also want to see <em>who</em> is beating you and what their listing looks like, pair this with <a href=\"/blog/free-amazon-keyword-research\">a keyword study from the search pages</a>, which returns every competitor on the page rather than only your own ASINs.</p>"
+    },
+    {
+      "id": "limits",
+      "h2": "Limits worth knowing",
+      "html": "      <ul>\n        <li><strong>It tracks ASINs you name.</strong> It is a rank checker, not a discovery tool. To find which keywords to track in the first place, start from the search results.</li>\n        <li><strong>Depth is a choice.</strong> Looking twenty pages deep for an ASIN that ranks on page one is wasted time; looking three pages deep for one that ranks on page five returns nothing.</li>\n        <li><strong>Rank is local.</strong> Marketplace and delivery address both change results. Keep them fixed or your history compares different pages.</li>\n        <li><strong>No Amazon account needed.</strong> It reads public search pages, with no login and no Seller Central access.</li>\n      </ul>"
+    }
+  ],
+  "faq": [
+    ["Is there a free Amazon rank tracker?", "Apify's free plan includes monthly platform credit with no credit card, and this Actor charges $0.01 only for ranks it actually finds, so tracking one ASIN on ten keywords costs about ten cents a day. There is no subscription and no minimum."],
+    ["How often should I check Amazon keyword rank?", "Daily if you are actively changing a listing or running ads, weekly once a product is settled. Daily tracking of one ASIN on ten keywords is roughly $3 a month, so the cost is rarely the deciding factor."],
+    ["Does it show organic rank separately from ads?", "Yes. Each row carries the organic rank with ads excluded, and a separate sponsored position when your ASIN also appears as an ad for that keyword. That distinction is the point: paid placement is rented and organic rank is earned."],
+    ["What happens for keywords where my product does not rank?", "Nothing is returned and nothing is charged. You only pay for ranks found, which means the keywords you are losing cost you nothing to monitor."],
+    ["Can I track competitors' ASINs too?", "Yes. The Actor tracks whatever ASINs you give it, so you can watch a rival's product on the same keyword list and see your positions side by side in one sheet."],
+    ["Which marketplaces does it cover?", "Twenty, including amazon.com, amazon.co.uk, amazon.de, amazon.co.jp, amazon.in and amazon.ae. Run the same ASIN and keyword list against each marketplace you sell in."]
+  ],
+  "ext_card": { "page": "Amazon search", "tab": "E-commerce" }
+}

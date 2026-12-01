@@ -1,0 +1,63 @@
+{
+  "slug": "amazon-price-monitoring",
+  "short": "Amazon price monitoring",
+  "crumb": "Amazon price monitoring",
+  "actor": "product",
+  "cover_class": "amazon",
+  "eyebrow": "Amazon pricing · Apify actor",
+  "seo_title": "Amazon Price Monitoring: Track Competitor Prices Daily",
+  "title": "Track what your competitors charge, <em>every single day</em>",
+  "description": "Set up Amazon price monitoring that records competitor prices, coupons, buy-box sellers and stock daily, on 24 marketplaces, with no monthly subscription.",
+  "card_line": "55 fields · 24 marketplaces",
+  "read_min": 6,
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "answer": "Amazon price monitoring means recording what a set of products cost, every day, so you can see the pattern rather than today's number. Amazon Product Scraper pulls price, list price, coupons, availability, the buy-box seller and every variant's own price across 24 marketplaces. Scheduled daily, a watch list of fifty products costs around <strong>$7 a month</strong> and leaves you owning the history, in your own sheet, with nothing to cancel.",
+  "howto": {
+    "name": "How to monitor Amazon prices daily",
+    "anchor": "setting-up-the-daily-run",
+    "time": "PT15M",
+    "steps": [
+      {"name": "Build the watch list", "text": "Collect the product URLs you want to follow: your own listings, direct substitutes, and the category leaders."},
+      {"name": "Pin a delivery postcode", "text": "Amazon prices and availability move with the shipping address, so fix one or your history records your own inconsistency."},
+      {"name": "Schedule a daily run", "text": "Save the run as an Apify task and give it a daily schedule, early enough to catch overnight changes."},
+      {"name": "Append to a sheet", "text": "Add the Google Sheets integration in Append mode so every day's prices land in one growing table."}
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-a-single-price-tells-you-nothing",
+      "h2": "Why today's price tells you nothing",
+      "html": "      <p>Checking a competitor's price once is like checking the weather once and calling it a climate. Amazon prices move constantly: promotions, coupons, buy-box changes, algorithmic repricers nudging a figure every few hours. The number you see this afternoon is a frame from a film.</p>\n      <p>What actually helps you price is the shape over weeks:</p>\n      <ul class=\"fact-tiles reveal\"><li><b>The floor</b><span>How low a competitor has actually gone, as opposed to how low you fear they might.</span></li><li><b>The rhythm</b><span>Whether discounts land on paydays, weekends or the end of a quarter.</span></li><li><b>The response</b><span>Whether they follow you down when you cut, and how fast.</span></li><li><b>The real price</b><span>List price against what is charged, plus coupons, which is the number the shopper actually pays.</span></li></ul>\n      <p>None of that is visible in a snapshot, and all of it is obvious in a month of rows.</p>"
+    },
+    {
+      "id": "setting-up-the-daily-run",
+      "h2": "Setting up the daily run",
+      "html": "      <ol class=\"steps\"><li class=\"reveal\"><b>1</b><span>Collect the product URLs you care about: yours, the direct substitutes, and the category leaders.</span></li><li class=\"reveal\"><b>2</b><span>Set a <strong>Zip code</strong> and country. Prices, delivery dates and sometimes availability follow the shipping address.</span></li><li class=\"reveal\"><b>3</b><span>Save the run as a task and schedule it daily.</span></li><li class=\"reveal\"><b>4</b><span>Add the Google Sheets integration in <strong>Append</strong> mode, so each day's rows stack into one history.</span></li></ol>\n      <p>If you sell variants, switch on <strong>Scrape product variant prices</strong>. The parent listing often shows the cheapest variant's price, which quietly flatters a competitor and misleads you; the variant pass fetches each one's real price from its own page.</p>\n      <p>And if the buy box matters to you, turn on <strong>offers</strong>. The headline price is whoever currently holds the buy box, and knowing it changed hands is often more useful than knowing the price moved a dollar.</p>"
+    },
+    {
+      "id": "what-it-costs-to-run-daily",
+      "h2": "What it costs to run daily",
+      "html": "      <p>A full product record is <strong>$4.50 per 1,000</strong> on Apify's free plan, plus a fraction of a cent to start the run. Daily monitoring is simply that, thirty times a month.</p>\n      <table>\n        <thead><tr><th>Watch list</th><th>Records a month</th><th>Cost a month</th></tr></thead>\n        <tbody>\n          <tr><td>10 products, daily</td><td>~310</td><td>~$1.40</td></tr>\n          <tr><td>50 products, daily</td><td>~1,550</td><td>~$7.00</td></tr>\n          <tr><td>200 products, daily</td><td>~6,200</td><td>~$28</td></tr>\n          <tr><td>50 products, weekly</td><td>~215</td><td>~$1.00</td></tr>\n        </tbody>\n      </table>\n      <p>Add the offers panel at $2.00 per 1,000 if you want the buy-box seller each day too. Higher Apify plans bring the full record down to $3.75 and then $2.75 per 1,000, which starts to matter at a few hundred products.</p>\n      <div class=\"note reveal\"><b>Think about how often you really need it.</b> Weekly is a seventh of the cost and enough for most categories. Daily earns its money when you are in a live price war or watching a launch.</div>"
+    },
+    {
+      "id": "reading-the-history",
+      "h2": "Reading the history",
+      "html": "      <ol>\n        <li><strong>Chart list price against actual price.</strong> A widening gap means the category is sliding into permanent discount, and margins modelled on the headline price are fiction.</li>\n        <li><strong>Mark the stock-outs.</strong> Availability flipping to unavailable is a competitor's worst week and your best one. It is also when their rank falls, which is when a keyword is cheapest to take.</li>\n        <li><strong>Track buy-box changes.</strong> If the seller behind a listing keeps changing, that listing is contested and the price will stay unstable.</li>\n        <li><strong>Watch coupons, not just price.</strong> Many sellers hold the price and discount with a coupon instead, so a price-only history will show a flat line through an aggressive promotion.</li>\n        <li><strong>Keep your own changes dated.</strong> Your price history is only decision-grade when you can see what your competitors did in the days after you moved.</li>\n      </ol>"
+    },
+    {
+      "id": "limits",
+      "h2": "Limits worth knowing",
+      "html": "      <ul>\n        <li><strong>It records; it does not reprice.</strong> This builds the history and the alerts you drive from it. It does not change your prices in Seller Central.</li>\n        <li><strong>Hourly is the wrong tool.</strong> For very fast repricing you want Amazon's own feeds. Daily and weekly monitoring is where this is cheap and reliable.</li>\n        <li><strong>Location changes the number.</strong> Unpinned postcodes are the most common reason a price history looks noisy.</li>\n        <li><strong>Parent prices mislead.</strong> If variants matter in your category, turn the variant pricing on or you are comparing the cheapest option to your full range.</li>\n      </ul>"
+    }
+  ],
+  "faq": [
+    ["How much does Amazon price monitoring cost?", "About $1.40 a month for ten products checked daily, around $7 for fifty, and roughly $28 for two hundred, at $4.50 per 1,000 full product records on Apify's free plan. Weekly monitoring is about a seventh of those figures."],
+    ["Can I track a competitor's price without an Amazon account?", "Yes. The Actor reads public product pages with no login, no cookies and no Amazon API key. Only an Apify account is needed to run it."],
+    ["Does it capture coupons and discounts?", "Yes. Price, list price, currency and coupon or promotion text all come through, which matters because many sellers hold their price and discount with a coupon instead, something a price-only tracker misses entirely."],
+    ["Can I see who holds the buy box?", "Yes, with the offers panel switched on at $2.00 per 1,000. You get the sellers on the listing, and with seller profiles on, each one's registered business name and rating history."],
+    ["How often should I run it?", "Daily during a price war, a launch or a peak season; weekly the rest of the time. Weekly costs a seventh as much and is enough to see the pattern in most categories."],
+    ["Will it reprice my listings automatically?", "No. It collects the history and feeds your alerts or your spreadsheet. Changing your own prices still happens in Seller Central or through a repricer."]
+  ],
+  "ext_card": { "page": "Amazon product page", "tab": "E-commerce" }
+}

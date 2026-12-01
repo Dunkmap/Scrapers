@@ -1,0 +1,96 @@
+{
+  "slug": "amazon-ppc-competitor-research",
+  "short": "Who advertises on your keywords",
+  "crumb": "Amazon PPC competitor research",
+  "actor": "ads",
+  "cover_class": "amazon",
+  "eyebrow": "Amazon PPC · Apify actor",
+  "seo_title": "Amazon PPC Competitor Research: See Every Ad, Free",
+  "title": "See every brand bidding on <em>your keywords</em>",
+  "description": "Find out who advertises on your Amazon keywords: sponsored products, video ads and brand banners with their featured ASINs, on 20 marketplaces.",
+  "card_line": "No per-result fee · 20 marketplaces",
+  "read_min": 6,
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "answer": "Amazon shows you your own ad spend and nothing about anyone else's. Amazon Ads Scraper reads the sponsored placements on any search page &mdash; sponsored products, sponsored video rows and headline brand banners with their featured ASINs &mdash; across 20 marketplaces, with the keyword, page and placement for each one. It has <strong>no per-result fee</strong>: you pay only for the Apify platform time a run uses, which for a keyword list is cents.",
+  "howto": {
+    "name": "How to research Amazon PPC competitors",
+    "anchor": "how-to-run-it",
+    "time": "PT10M",
+    "steps": [
+      {
+        "name": "Take your campaign keywords",
+        "text": "Export the keyword list you already bid on, plus the ones you have been considering."
+      },
+      {
+        "name": "Run them in ads mode",
+        "text": "Set the scraper to sponsored ads only, pick the marketplace and three to five pages, and start."
+      },
+      {
+        "name": "Count the advertisers per keyword",
+        "text": "Group the export by keyword and see how many distinct brands and ASINs occupy the paid slots."
+      },
+      {
+        "name": "Repeat on a schedule",
+        "text": "Save it as a task and run it weekly, so you see who enters and leaves each keyword rather than one snapshot."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-half-of-ppc-amazon-hides",
+      "h2": "The half of PPC that Amazon hides from you",
+      "html": "      <p>Seller Central is generous about your own campaigns and silent about everyone else's. You can see your impressions, your ACoS, your spend. You cannot see who you were bidding against, how many of them there were, or whether a keyword got crowded last Tuesday.</p>\n      <p>So sellers end up reasoning backwards: cost per click went up, therefore <em>something</em> happened. The search page itself answers the question directly. Every sponsored slot on it is a competitor telling you, publicly, that this keyword is worth money to them.</p>\n      <ul class=\"fact-tiles reveal\"><li><b>How contested a keyword is</b><span>The number of distinct brands holding paid slots is a better competition signal than any difficulty score.</span></li><li><b>Who is defending</b><span>Brands that appear on their own name are protecting a position. Brands on a generic term are hunting.</span></li><li><b>What format they trust</b><span>A headline brand banner is a different budget from a single sponsored product, and it tells you how serious they are.</span></li><li><b>Which ASINs they push</b><span>Brand banners name their featured ASINs, so you learn which products a competitor is actually betting on.</span></li></ul>"
+    },
+    {
+      "id": "what-a-row-contains",
+      "h2": "What a row contains",
+      "html": "      <p>One row is one advertisement on one search page. It carries the keyword and marketplace that produced it, the page, the placement type, and the product behind the ad:</p>\n      <ul>\n        <li><strong>Placement</strong> &mdash; headline brand banner, sponsored video row, or inline sponsored product.</li>\n        <li><strong>ASIN or brand storefront</strong>, including the featured ASINs listed on a brand banner.</li>\n        <li><strong>Ad headline or video label</strong>, which is the competitor's own positioning in their own words.</li>\n        <li><strong>Displayed price, rating and review count</strong> for the advertised product.</li>\n        <li><strong>Keyword, marketplace, page and timestamp</strong>, so a multi-keyword export sorts itself and a weekly history is comparable.</li>\n      </ul>\n      <div class=\"note reveal\"><b>The headline is the useful part most people skip.</b> A rival's ad copy is the one message they have paid to put in front of your shopper. If three competitors all lead on &ldquo;30-day battery&rdquo;, that is the category's buying argument, and your listing should answer it.</div>"
+    },
+    {
+      "id": "how-to-run-it",
+      "h2": "How to run it",
+      "html": "      <ol class=\"steps\"><li class=\"reveal\"><b>1</b><span>Paste the keywords you bid on, plus the ones you are considering.</span></li><li class=\"reveal\"><b>2</b><span>Choose the marketplace and set three to five pages per keyword. Ads thin out quickly after that.</span></li><li class=\"reveal\"><b>3</b><span>Run it and export to Excel or CSV.</span></li><li class=\"reveal\"><b>4</b><span>Save it as a task with a weekly schedule, appending to one sheet.</span></li></ol>\n      <p>Two notes from experience. Ad slots vary more between loads than organic results do, so a single run under-counts; a weekly history is far more honest than one snapshot. And use <strong>residential proxies</strong> &mdash; Amazon is aggressive with datacentre IPs, and ad detection is the first thing that degrades when a page comes back reduced.</p>\n      <p>This Actor has no per-result charge. You pay Apify for the platform time a run uses, which for a few dozen keywords is cents rather than dollars.</p>"
+    },
+    {
+      "id": "what-to-do-with-it",
+      "h2": "What to do with the export",
+      "html": "      <ol>\n        <li><strong>Rank your keywords by advertiser count.</strong> Keywords with eight distinct brands in the paid slots will stay expensive whatever you bid. Keywords with two are where a modest budget still buys position.</li>\n        <li><strong>Find the gaps.</strong> Keywords with real demand and almost no ads are the cheapest attention on Amazon, and they are usually the clumsy long phrases nobody has thought to bid on.</li>\n        <li><strong>Watch for arrivals.</strong> A new brand appearing across several of your keywords in one week is a campaign launch. That is the explanation for your cost per click, and you have it the week it happens.</li>\n        <li><strong>Read the copy.</strong> Collect the ad headlines and look for the repeated claim. That is the category's objection, and answering it in your bullets is free conversion.</li>\n        <li><strong>Check whether you are being defended against.</strong> If a rival advertises on your brand name, you are losing traffic you earned. That is worth a defensive campaign.</li>\n      </ol>\n      <p>For the organic side of the same pages &mdash; who ranks without paying, and what the demand looks like &mdash; pair this with <a href=\"/blog/free-amazon-keyword-research\">a keyword study from the search results</a>.</p>"
+    },
+    {
+      "id": "limits",
+      "h2": "Limits worth knowing",
+      "html": "      <ul>\n        <li><strong>No bids and no spend.</strong> You see who advertises and how often, never what they pay. Nobody outside Amazon has that.</li>\n        <li><strong>Ads rotate.</strong> Two runs an hour apart will differ. Treat any single run as a sample and build the picture weekly.</li>\n        <li><strong>It reads search pages only.</strong> Ads shown on product detail pages are a different placement and are not collected here.</li>\n        <li><strong>Use residential proxies.</strong> The default works but can return pages with ads stripped out, which looks like an empty keyword and is not.</li>\n      </ul>"
+    }
+  ],
+  "faq": [
+    [
+      "Can I see which keywords my competitors advertise on?",
+      "Yes, from the other direction: you give the keywords and the Actor returns every sponsored placement on them, with the advertised ASIN and brand. Run a broad keyword list and group by brand to see each competitor's paid footprint."
+    ],
+    [
+      "Does it cost anything per ad?",
+      "No. This Actor has no per-result fee. You pay Apify only for the platform time a run uses, so a keyword list costs cents rather than dollars."
+    ],
+    [
+      "Can I see a competitor's Amazon ad spend or bids?",
+      "No, and no tool can &mdash; Amazon publishes neither. What you can see is presence and frequency: which brands hold paid slots on which keywords, in which formats, and how that changes week to week."
+    ],
+    [
+      "What ad formats does it pick up?",
+      "Headline brand banners with their featured ASINs, sponsored video rows, and inline sponsored products, each labelled with its placement type, keyword and page."
+    ],
+    [
+      "How often should I run it?",
+      "Weekly. Ad slots rotate between page loads, so a single run under-counts a keyword. The useful signal is which brands appear consistently, and who arrives or disappears."
+    ],
+    [
+      "Do I need an Amazon advertising account?",
+      "No. It reads public search pages with no login and no Seller Central access, so you can research a category before you ever run a campaign in it."
+    ]
+  ],
+  "ext_card": {
+    "page": "Amazon search",
+    "tab": "E-commerce"
+  }
+}
