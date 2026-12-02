@@ -1,0 +1,44 @@
+# Divya Raj
+
+> Data analyst from Mumbai, India, who builds Apify web scrapers (LinkedIn, Glassdoor, Amazon, Zhihu, Bilibili, China trending topics) and Chrome extensions, providing enterprise-level outputs from scrapers.
+
+## Pages
+- [Web Scrapers & Chrome Extensions: Jobs, Amazon, China Social](https://scrapers.practicemysql.com/): Find Apify web scrapers for LinkedIn & Glassdoor jobs, Amazon data, Bilibili, Zhihu and China trending topics, plus Chrome extensions for one-click scraping.
+- [Apify Scraper Guides & Price Comparisons | Blog](https://scrapers.practicemysql.com/blog): Compare Apify scraper prices and features for LinkedIn, Glassdoor, Amazon, Zhihu, Bilibili and Chinese hot lists, with real prices side by side.
+- [Zhihu Scraper (知乎): Hot List, Answers & API, $2 per 1,000](https://scrapers.practicemysql.com/blog/zhihu-scraper): Scrape Zhihu (知乎) hot lists, search, answers, comments, and profiles with no login. Flat $2 per 1,000 results with trend alerts and Markdown for AI.
+- [Export LinkedIn Jobs to Excel, CSV & JSON | Chrome Extension](https://scrapers.practicemysql.com/linkedin-jobs-exporter): Chrome extension that exports LinkedIn and Glassdoor job searches to Excel, CSV or JSON, with salary, skills match, company info and hiring team. Free trial.
+- [Amazon Ads Scraper: Sponsored, Video & Brand Ads, No Result Fee](https://scrapers.practicemysql.com/blog/amazon-ads-scraper): Scrape Amazon brand banners, video ads, and sponsored products on 20 marketplaces with no per-result fee. Pay only for Apify platform usage of each run.
+- [Amazon Search Scraper: Ranks, Ads & Sales, $1 per 1,000](https://scrapers.practicemysql.com/blog/amazon-search-scraper): Scrape Amazon keywords across 20 marketplaces for organic ranks, ads and monthly sales estimates. $1 per 1,000 results, and error rows are never charged.
+- [Glassdoor Jobs Scraper: Salaries & Ratings, $0.40 per 1,000](https://scrapers.practicemysql.com/blog/glassdoor-jobs-scraper): Extract Glassdoor jobs with salary ranges, company ratings and profile data on every country site. $0.40 per 1,000 jobs, exported to JSON, CSV or Excel.
+- [China Trending Topics API: Baidu & Douyin Hot Search, 7 Sites](https://scrapers.practicemysql.com/blog/china-trending-topics-api): Get live trending topics from Baidu, Douyin, Zhihu, and 4 more Chinese sites in one dataset with rank changes and keyword alerts. Costs $2 per 1,000 topics.
+- [Amazon Keyword Rank Tracker: ASIN Rank on 20 Marketplaces](https://scrapers.practicemysql.com/blog/amazon-keyword-rank-tracker): Track ASIN ranks across 20 Amazon marketplaces with organic rank, ad positions, and rank changes. Pay $0.01 per ASIN found with no subscription required.
+- [LinkedIn Jobs Scraper + Glassdoor: $0.40 per 1,000 Jobs](https://scrapers.practicemysql.com/blog/linkedin-jobs-scraper-with-glassdoor): Scrape LinkedIn and Glassdoor jobs in one deduplicated dataset for $0.40 per 1,000 jobs. Includes full details, salaries, ratings, and requires no login.
+- [Ultimate Scraper: Run Apify Scrapers From Your Browser](https://scrapers.practicemysql.com/ultimate-scraper): How to use Ultimate Scraper, the free Chrome extension that runs Apify scrapers on the Amazon, LinkedIn, Glassdoor or Bilibili page you already have open.
+
+## More articles
+- [Best Bilibili Scraper on Apify (2026): 8 Compared](https://scrapers.practicemysql.com/blog/best-bilibili-scraper-apify): An honest comparison of 8 Bilibili scrapers on the Apify Store: price per 1,000 comments and danmaku, reply threads, UP主 profiles, subtitles and open source.
+- [Bilibili API in 2026: Official API? 5 Ways to Get Data](https://scrapers.practicemysql.com/blog/bilibili-api): Bilibili has no official public API for comments, danmaku or video stats. Learn what -352 and -412 mean, how w_rid signing works, and 5 ways to get Bilibili data.
+- [Scrape Bilibili Comments, Danmaku & UP主 Data in Python (2026)](https://scrapers.practicemysql.com/blog/scrape-bilibili-comments-python): Download Bilibili comments with replies, danmaku bullet comments, video stats and UP主 creator profiles to Excel, CSV or JSON without a login. Python or no code.
+- [What Is Danmaku? Download Bilibili Bullet Comments (弹幕)](https://scrapers.practicemysql.com/blog/what-is-danmaku): Danmaku (弹幕) are Bilibili's bullet comments, pinned to a playback second. What they mean, how to download them without a login, and how to find a video's peak.
+- [2026 B站评论爬虫：无需登录采集评论、弹幕、UP主数据](https://scrapers.practicemysql.com/blog/bilibili-comments-scraper-zh): 2026 最新 B站评论爬虫，自动处理 w_rid 签名和风控，无需登录采集 B站评论、弹幕、UP主 数据，一键导出 Excel / CSV / JSON。开源 Python + 免代码两种用法。
+- [Amazon Product Scraper on Apify: 55 Fields, 24 Marketplaces](https://scrapers.practicemysql.com/blog/amazon-product-scraper): An Apify Actor for Amazon product data without the Amazon API: 55 fields per product, with sellers, offers, variants and review insight on 24 marketplaces.
+- [Free Amazon Keyword Research Tool: SEO for Listings](https://scrapers.practicemysql.com/blog/free-amazon-keyword-research): Do Amazon keyword research from the real search results: organic rank, sponsored share, badges and monthly sales bands for any keyword, at $1 per 1,000 rows.
+- [Amazon Rank Tracker: Track ASIN Keyword Rank Daily](https://scrapers.practicemysql.com/blog/amazon-rank-tracker): Track where your ASINs rank for every keyword on 20 Amazon marketplaces, organic and sponsored, with the change since the last run. $0.01 per ranked ASIN.
+- [Free Amazon Product Research Tools: The Raw Data Way](https://scrapers.practicemysql.com/blog/free-amazon-product-research-tools): Do Amazon product research from the raw listings instead of a monthly tool: 55 fields per product, bestseller ranks, sellers, offers and real purchase counts.
+- [Amazon Competitor Analysis Tool: Watch Any Seller](https://scrapers.practicemysql.com/blog/amazon-competitor-analysis-tool): Build an Amazon competitor analysis from public data: their prices, ranks, badges, sellers, variants and what their one-star reviews keep saying.
+- [Amazon PPC Competitor Research: See Every Ad, Free](https://scrapers.practicemysql.com/blog/amazon-ppc-competitor-research): Find out who advertises on your Amazon keywords: sponsored products, video ads and brand banners with their featured ASINs, on 20 marketplaces.
+- [Amazon Price Monitoring: Track Competitor Prices Daily](https://scrapers.practicemysql.com/blog/amazon-price-monitoring): Set up Amazon price monitoring that records competitor prices, coupons, buy-box sellers and stock daily, on 24 marketplaces, with no monthly subscription.
+- [LinkedIn Lead Generation From Hiring Signals](https://scrapers.practicemysql.com/blog/linkedin-lead-generation-hiring-signals): Turn LinkedIn and Glassdoor job postings into a B2B lead list: companies hiring for the roles that signal your buyer, with the hiring contact.
+- [Job Postings Data: Build Your Own Labour Market Set](https://scrapers.practicemysql.com/blog/job-postings-data): Collect job postings data from LinkedIn and Glassdoor yourself: titles, salaries, skills, locations and companies, deduplicated across both sites.
+- [Find Companies That Are Hiring, With the Role and Contact](https://scrapers.practicemysql.com/blog/find-companies-hiring): Find companies hiring on LinkedIn and Glassdoor, with the role, salary, company size and hiring contact. Spot repeat postings that signal a stuck vacancy.
+- [Glassdoor Salary Data: Benchmark Pay From Live Postings](https://scrapers.practicemysql.com/blog/glassdoor-salary-data): Collect Glassdoor salary data at scale: advertised low, median and high pay by role and city, with company ratings, size and industry. $0.40 per 1,000 jobs.
+- [Free SEO: Long Tail Keyword & FAQ Schema Generator](https://scrapers.practicemysql.com/blog/free-seo-keyword-research): Type one word, get the phrases people really type, with search intent, topic clusters and FAQ schema. $1 per 1,000 keywords, $5 free monthly.
+
+## Profiles
+- [Apify Store: all scrapers by molded_mountainpass](https://apify.com/molded_mountainpass)
+- [GitHub](https://github.com/Dunkmap)
+- [Main site: practicemysql.com](https://practicemysql.com)
+
+## Contact
+- Email: divyaraj@practicemysql.com
+- Location: Mumbai, Maharashtra, IN
