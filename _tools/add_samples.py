@@ -58,21 +58,45 @@ def cell(col, v):
     return f'<td{cls}{title}>{short}</td>'
 
 
+TEXT = {
+    'en': {
+        'kicker': 'Real output',
+        'h': 'Sample output: {n} rows from a real {title} run',
+        'meta': 'Exported from a run on {date}. Input: {input}. Column names are the exact field names in the dataset.',
+        'rows': '{n} rows', 'fields': '{shown} of {total} fields shown', 'formats': 'JSON, CSV or Excel',
+        'region': 'Sample output table, scrolls sideways',
+        'btn': 'Try it here',
+        'foot': "Like this output? Run {title} on your own input and download every field. Apify's free plan includes monthly usage credit.",
+    },
+    'zh': {
+        'kicker': '真实输出 · Real output',
+        'h': '输出示例：{title} 真实运行的 {n} 条数据',
+        'meta': '导出自 {date} 的一次运行。输入：{input}。表头即数据集中的真实字段名。',
+        'rows': '{n} 条数据', 'fields': '显示 {shown} / {total} 个字段', 'formats': 'JSON、CSV 或 Excel',
+        'region': '输出示例表格，可左右滑动',
+        'btn': '立即试用 · Try it here',
+        'foot': '觉得数据不错？用你自己的视频或关键词运行 {title}，下载全部字段。Apify 免费套餐每月附赠使用额度。',
+    },
+}
+
+
 def block(d):
     n, cols = len(d['rows']), d['columns']
+    t = TEXT[d.get('lang', 'en')]
     head = '<th scope="col">#</th>' + ''.join(f'<th scope="col">{html.escape(c)}</th>' for c in cols)
     body = '\n'.join('<tr><td>' + str(i) + '</td>' + ''.join(cell(c, v) for c, v in zip(cols, r)) + '</tr>'
                      for i, r in enumerate(d['rows'], 1))
-    date = d['runDate']
     title = html.escape(d['actorTitle'])
+    v = {'n': n, 'title': title, 'date': d['runDate'], 'input': html.escape(d['input']),
+         'shown': len(cols), 'total': d['fieldsTotal']}
     return f"""{START}
 {CSS}
 <section class="so" id="sample-output" aria-labelledby="sample-output-h">
-  <p class="so-k">Real output</p>
-  <h2 class="so-h" id="sample-output-h">Sample output: {n} rows from a real {title} run</h2>
-  <p class="so-meta">Exported from a run on {date}. Input: {html.escape(d['input'])}. Column names are the exact field names in the dataset.</p>
-  <ul class="so-chips"><li>{n} rows</li><li>{len(cols)} of {d['fieldsTotal']} fields shown</li><li>JSON, CSV or Excel</li></ul>
-  <div class="so-scroll" tabindex="0" role="region" aria-label="Sample output table, scrolls sideways">
+  <p class="so-k">{t['kicker']}</p>
+  <h2 class="so-h" id="sample-output-h">{t['h'].format(**v)}</h2>
+  <p class="so-meta">{t['meta'].format(**v)}</p>
+  <ul class="so-chips"><li>{t['rows'].format(**v)}</li><li>{t['fields'].format(**v)}</li><li>{t['formats']}</li></ul>
+  <div class="so-scroll" tabindex="0" role="region" aria-label="{t['region']}">
     <table>
       <thead><tr>{head}</tr></thead>
       <tbody>
@@ -81,8 +105,8 @@ def block(d):
     </table>
   </div>
   <div class="so-foot">
-    <a class="btn big" href="{html.escape(d['url'])}">Try it here</a>
-    <p>Like this output? Run {title} on your own input and download every field. Apify's free plan includes monthly usage credit.</p>
+    <a class="btn big" href="{html.escape(d['url'])}">{t['btn']}</a>
+    <p>{t['foot'].format(**v)}</p>
   </div>
 </section>
 {END}"""

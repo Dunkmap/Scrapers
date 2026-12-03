@@ -2,6 +2,7 @@
 "actor": "amazon-ads-scraper",
 "actorTitle": "Amazon Ads Scraper",
 "url": "https://apify.com/molded_mountainpass/amazon-ads-scraper?fpr=2untzw",
+"lang": "en",
 "runDate": "2026-12-03",
 "input": "6 keywords (earbuds, protein powder, yoga mat, coffee maker, phone case, running shoes) on amazon.com, 2 pages each",
 "fieldsTotal": 10,

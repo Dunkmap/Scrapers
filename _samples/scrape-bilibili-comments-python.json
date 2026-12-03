@@ -2,6 +2,7 @@
 "actor": "bilibili-scraper",
 "actorTitle": "Bilibili Scraper",
 "url": "https://apify.com/molded_mountainpass/bilibili-scraper?fpr=2untzw",
+"lang": "en",
 "runDate": "2026-12-03",
 "input": "mode videos, Bilibili popular feed (comments and danmaku modes give their own rows)",
 "fieldsTotal": 23,

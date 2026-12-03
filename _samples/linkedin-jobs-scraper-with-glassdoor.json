@@ -2,6 +2,7 @@
 "actor": "linkedin-glassdoor-jobs-scraper",
 "actorTitle": "LinkedIn Jobs Scraper + Glassdoor",
 "url": "https://apify.com/molded_mountainpass/linkedin-glassdoor-jobs-scraper?fpr=2untzw",
+"lang": "en",
 "runDate": "2026-12-03",
 "input": "keyword \"data analyst\", New York, both sites, full details on",
 "fieldsTotal": 42,
