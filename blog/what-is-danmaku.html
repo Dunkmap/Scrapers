@@ -203,6 +203,102 @@
         <article class="post">
           <img class="post-cover" src="/images/blog/bilibili-danmaku.webp" alt="Find any Bilibili video&#x27;s highlight with danmaku density" width="1000" height="420">
           <div class="takeaways"><p class="takeaways-h">⚡ Key takeaways</p><ul><li><strong>Danmaku (弹幕)</strong> are comments that fly across a Bilibili video at the exact second they were posted.</li><li>Because every danmaku has a timestamp, a spike in danmaku = the video's <strong>highlight</strong>.</li><li>Download them <strong>without a login</strong> for <strong>$0.05 per 1,000</strong> with the Bilibili Scraper.</li><li>Need a keyword filter and free per-video highlight summaries? Use the <strong>Bilibili Danmaku Scraper</strong>.</li></ul></div>
+<!-- sample-output:start -->
+<style>
+.so{margin:30px 0 34px;padding:22px 22px 20px;border-radius:26px;background:#fbf7f1;color:#2a2433;
+  box-shadow:10px 10px 24px rgba(58,47,72,.14),-8px -8px 20px rgba(255,255,255,.9),inset 1px 1px 0 rgba(255,255,255,.7)}
+.so-k{margin:0 0 4px;font:700 11px/1.3 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#6250d6}
+.so h2.so-h{margin:0 0 8px;font-size:1.35rem;line-height:1.25}
+.so-meta{margin:0 0 12px;font-size:.9rem;line-height:1.5;color:#5a5163}
+.so-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.so-chips li{padding:4px 10px;border-radius:999px;background:#ece8fb;color:#3a2f48;font:600 12px/1.4 'Plus Jakarta Sans',system-ui,sans-serif}
+.so-scroll{max-height:460px;overflow:auto;border-radius:16px;border:1px solid #e4dccf;background:#fff;-webkit-overflow-scrolling:touch}
+.so-scroll:focus{outline:2px solid #6250d6;outline-offset:2px}
+.so table{border-collapse:separate;border-spacing:0;min-width:100%;font:13px/1.45 'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+.so th{position:sticky;top:0;z-index:2;background:#3a2f48;color:#fbf7f1;text-align:left;white-space:nowrap;padding:9px 12px;
+  font:600 12px/1.3 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.so td{padding:8px 12px;border-bottom:1px solid #f0e9de;white-space:nowrap;max-width:340px;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
+.so tbody tr:nth-child(even) td{background:#fbf8f3}
+.so tbody tr:hover td{background:#f3effd}
+.so th:first-child,.so td:first-child{position:sticky;left:0;z-index:1;text-align:right;color:#8a8297;background:#f6f1ea;min-width:28px}
+.so th:first-child{z-index:3;background:#2a2433;color:#cfc6dc}
+.so td.n{text-align:right;font-variant-numeric:tabular-nums}
+.so td.e{color:#b7aec2}
+.so td a{color:#6250d6;text-decoration:none;font-weight:600}
+.so td a:hover{text-decoration:underline}
+.so-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:16px}
+.so-foot p{margin:0;flex:1 1 260px;font-size:.9rem;line-height:1.5;color:#5a5163}
+.so-foot .btn{flex:0 0 auto}
+@media (max-width:640px){.so{padding:16px 14px;border-radius:20px}.so-scroll{max-height:400px}.so td{max-width:220px}}
+</style>
+<section class="so" id="sample-output" aria-labelledby="sample-output-h">
+  <p class="so-k">Real output</p>
+  <h2 class="so-h" id="sample-output-h">Sample output: 50 rows from a real Bilibili Danmaku Scraper run</h2>
+  <p class="so-meta">Exported from a run on 2026-12-03. Input: first video of the Bilibili popular feed, 50 danmaku. Column names are the exact field names in the dataset.</p>
+  <ul class="so-chips"><li>50 rows</li><li>8 of 16 fields shown</li><li>JSON, CSV or Excel</li></ul>
+  <div class="so-scroll" tabindex="0" role="region" aria-label="Sample output table, scrolls sideways">
+    <table>
+      <thead><tr><th scope="col">#</th><th scope="col">bvid</th><th scope="col">time</th><th scope="col">content</th><th scope="col">mode</th><th scope="col">fontsize</th><th scope="col">color</th><th scope="col">ctime</th><th scope="col">weight</th></tr></thead>
+      <tbody>
+<tr><td>1</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>“今年我不祝你成功”，摆完那些没成的事反而都挺好</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">9</td></tr>
+<tr><td>2</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>想要的全没得到还过得很好 这话实在</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">9</td></tr>
+<tr><td>3</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>啥意思？</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">11</td></tr>
+<tr><td>4</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>谢谢老师</td><td class="n">5</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">11</td></tr>
+<tr><td>5</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">11</td></tr>
+<tr><td>6</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>考研加油！</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">11</td></tr>
+<tr><td>7</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>想要的一个都没得到 却还过得开开心心 听着有点戳我汪</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">6</td></tr>
+<tr><td>8</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>想要的一个都没得到，反倒觉得现在挺好，这话实在</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-01</td><td class="n">9</td></tr>
+<tr><td>9</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>走偏了好像也没什么大不了的</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">8</td></tr>
+<tr><td>10</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>被安慰到，也有一点不好受</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">8</td></tr>
+<tr><td>11</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>想的路全没走成，可她活得比谁都开心</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">8</td></tr>
+<tr><td>12</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#84c0cb</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>13</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>以防你不知道这位师德败坏BV1Jq4y1p7g9</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>14</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>以防你不知道这位师德败坏BV1Jq4y1p7g9</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>15</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>以防你不知道这位师德败坏BV1Jq4y1p7g9</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>16</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>以防你不知道这位师德败坏BV1Jq4y1p7g9</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>17</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>依旧开幕索吻</td><td class="n">5</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>18</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>想要的一个没得到 却过得这么开心 比祝成功管用</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>19</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>全都没得到还说开心，这段听着真挺扛的</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>20</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>坦然是从成功里长出来的，这话听着扎但确实准</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>21</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>能说出这话的人，多半已经过去了</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>22</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>23</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>我考上了，祝你们也如愿</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">11</td></tr>
+<tr><td>24</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">11</td></tr>
+<tr><td>25</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>注意:本视频强烈推荐给经常悔恨的人</td><td class="n">5</td><td class="n">25</td><td>#e70013</td><td>2026-12-01</td><td class="n">10</td></tr>
+<tr><td>26</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>NB</td><td class="n">1</td><td class="n">25</td><td>#f36e2d7</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>27</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>什么狱中视角</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">9</td></tr>
+<tr><td>28</td><td>BV1uT1QzbEmM</td><td>0:00</td><td>我不想成功，只想长寿</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">6</td></tr>
+<tr><td>29</td><td>BV1uT1QzbEmM</td><td>0:01</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>30</td><td>BV1uT1QzbEmM</td><td>0:01</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>31</td><td>BV1uT1QzbEmM</td><td>0:01</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>32</td><td>BV1uT1QzbEmM</td><td>0:01</td><td>尽一切恶得须陀洹，然后布施远离诸苦，受苦众生令得解脱，怖畏众生令得远离。南无药师琉璃光如来。南无观世音菩萨。南无地藏王菩萨。南无阿弥陀佛。</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">6</td></tr>
+<tr><td>33</td><td>BV1uT1QzbEmM</td><td>0:02</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>34</td><td>BV1uT1QzbEmM</td><td>0:02</td><td>全互联网最悲惨之人：她老公</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>35</td><td>BV1uT1QzbEmM</td><td>0:02</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>36</td><td>BV1uT1QzbEmM</td><td>0:03</td><td>没关系 平庸的也是我仅有一次的人生</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">8</td></tr>
+<tr><td>37</td><td>BV1uT1QzbEmM</td><td>0:03</td><td>谢谢老师</td><td class="n">5</td><td class="n">25</td><td>#e70012</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>38</td><td>BV1uT1QzbEmM</td><td>0:03</td><td>满是真心的独白，建议看下去</td><td class="n">5</td><td class="n">25</td><td>#fef102</td><td>2026-12-02</td><td class="n">10</td></tr>
+<tr><td>39</td><td>BV1uT1QzbEmM</td><td>0:03</td><td>Faker！</td><td class="n">1</td><td class="n">25</td><td>#fef102</td><td>2026-12-03</td><td class="n">4</td></tr>
+<tr><td>40</td><td>BV1uT1QzbEmM</td><td>0:03</td><td>回去吧孩子</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>41</td><td>BV1uT1QzbEmM</td><td>0:04</td><td>棒棒的</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">7</td></tr>
+<tr><td>42</td><td>BV1uT1QzbEmM</td><td>0:04</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>43</td><td>BV1uT1QzbEmM</td><td>0:06</td><td>万般皆无奈，半点不由人</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">9</td></tr>
+<tr><td>44</td><td>BV1uT1QzbEmM</td><td>0:07</td><td class="n">1</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">10</td></tr>
+<tr><td>45</td><td>BV1uT1QzbEmM</td><td>0:08</td><td>第一次露面，先冒个泡</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">6</td></tr>
+<tr><td>46</td><td>BV1uT1QzbEmM</td><td>0:08</td><td>谢谢老师</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">5</td></tr>
+<tr><td>47</td><td>BV1uT1QzbEmM</td><td>0:08</td><td>先等我考上大学你先别着急</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">6</td></tr>
+<tr><td>48</td><td>BV1uT1QzbEmM</td><td>0:09</td><td>画质正确</td><td class="n">5</td><td class="n">25</td><td>#ffffff</td><td>2026-12-02</td><td class="n">10</td></tr>
+<tr><td>49</td><td>BV1uT1QzbEmM</td><td>0:09</td><td>所以人生并不存在绝对意义上的失败吗</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">8</td></tr>
+<tr><td>50</td><td>BV1uT1QzbEmM</td><td>0:10</td><td>支持UP主</td><td class="n">1</td><td class="n">25</td><td>#ffffff</td><td>2026-12-03</td><td class="n">11</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="so-foot">
+    <a class="btn big" href="https://apify.com/molded_mountainpass/bilibili-danmaku-scraper?fpr=2untzw">Try it here</a>
+    <p>Like this output? Run Bilibili Danmaku Scraper on your own input and download every field. Apify's free plan includes monthly usage credit.</p>
+  </div>
+</section>
+<!-- sample-output:end -->
           <figure class="shortvid reveal">
             <button class="shortvid-play" type="button" data-yt="mUK5Tn8sU5o" aria-label="See it in action">
               <img src="/images/blog/bilibili-short-poster.webp" alt="Bilibili comment count demo video"
