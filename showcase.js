@@ -39,8 +39,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const card = e.target.closest('.sc-card'); if (!card) return;
     const i = cards.indexOf(card), s = state[i], qs = ACTORS[i].qty || QTY;
     const chip = e.target.closest('.sc-chip'), step = e.target.closest('.sc-stepper button');
-    if (chip) { s.chip = +chip.dataset.j; refresh(i); }
-    if (step) { s.q = Math.max(0, Math.min(qs.length - 1, s.q + +step.dataset.d)); refresh(i); }
+    if (chip) { s.chip = +chip.dataset.j; refresh(i); return; }
+    if (step) { s.q = Math.max(0, Math.min(qs.length - 1, s.q + +step.dataset.d)); refresh(i); return; }
+    // anywhere else on the card (not a control, link or selected text) opens its article;
+    // clicking the title link keeps the click tracking in script.js
+    if (e.target.closest('a, button, .sc-ctrl') || String(getSelection())) return;
+    card.querySelector('.sc-title').click();
   });
   list.addEventListener('keydown', e => {
     const chip = e.target.closest('.sc-chip'); if (!chip) return;
@@ -55,6 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const tile = document.getElementById('sc-tile'), logo = document.getElementById('sc-logo');
   const mini = document.getElementById('sc-mini'), dots = document.getElementById('sc-dots');
   dots.innerHTML = ACTORS.map(() => '<span></span>').join('');
+  tile.addEventListener('click', () => cards[active].querySelector('.sc-title').click());
   function paint(swap) {
     const a = ACTORS[active], s = state[active];
     tile.style.setProperty('--t', `var(--${a.tint})`);

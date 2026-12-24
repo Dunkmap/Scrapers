@@ -110,7 +110,7 @@ def card(a, i):
             </div>
             <div class="sc-body">
               <p class="sc-eyebrow"><b>Live</b>{e(a['eyebrow'])}</p>
-              <h3>{e(a['title'])}</h3>
+              <h3><a class="sc-title" href="/blog/{ARTICLES[a['id']]}">{e(a['title'])}</a></h3>
               <p class="sc-rate"><strong data-k="rate">{money(p*1000)}</strong> / 1,000 {e(a['unit'])}</p>
               <p class="sc-desc">{e(a['desc'])}</p>
               <div class="sc-ctrl">
@@ -133,6 +133,7 @@ def card(a, i):
 
 for a in ACTORS:
     a["url"] = A + a["id"] + "?fpr=2untzw"
+    a["article"] = "/blog/" + ARTICLES[a["id"]]
 
 data = json.dumps([{k: v for k, v in a.items() if k not in ("desc", "eyebrow", "url")} for a in ACTORS],
                   ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

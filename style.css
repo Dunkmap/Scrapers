@@ -458,3 +458,68 @@ main.cmp .wrap.post-layout,
   main.cmp .wrap.post-layout,
   .cmp-hero .wrap { max-width: 1080px; }
 }
+
+/* ---- Dark theme ----
+   script.js sets html[data-theme] from the visitor's saved choice or their system
+   setting, and the round button in the nav switches it. The pastel tiles turn into
+   deep tints and --plum turns light, so plum text stays readable on them. Charts
+   and the sample-output tables stay light "paper" panels, because their SVG and
+   table colours are fixed. */
+.theme-toggle {
+  flex: none; width: 40px; height: 40px; border: 0; border-radius: 50%; cursor: pointer; display: grid; place-items: center;
+  background: var(--bg); color: var(--ink); box-shadow: var(--clay-sm); transition: transform .2s;
+}
+.theme-toggle:hover { transform: rotate(-12deg); }
+.theme-toggle:focus-visible { outline: 3px solid #7a5bb5; outline-offset: 3px; }
+.theme-toggle svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.theme-toggle .sun, html[data-theme="dark"] .theme-toggle .moon { display: none; }
+html[data-theme="dark"] .theme-toggle .sun { display: block; }
+nav .wrap > ul { margin-left: auto; }
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1c1822; --surface: #27212e; --ink: #f1ebe3; --muted: #b5acbf; --line: rgba(255,255,255,.09);
+  --sky: #2b4152; --butter: #4a4027; --peach: #51392f; --lilac: #3b3456; --sage: #2c4536;
+  --plum: #e6dcfb;
+  --clay: 14px 16px 32px rgba(0,0,0,.45), inset -6px -8px 14px rgba(0,0,0,.28), inset 6px 8px 14px rgba(255,255,255,.05);
+  --clay-sm: 8px 10px 20px rgba(0,0,0,.4), inset -4px -5px 9px rgba(0,0,0,.25), inset 4px 5px 9px rgba(255,255,255,.05);
+  --clay-press: inset 6px 8px 14px rgba(0,0,0,.45), inset -6px -8px 14px rgba(255,255,255,.04);
+}
+html[data-theme="dark"] a { text-decoration-color: rgba(230,220,251,.35); }
+html[data-theme="dark"] nav .wrap { background: rgba(39,33,46,.85); }
+html[data-theme="dark"] .hero::before, html[data-theme="dark"] .hero::after { box-shadow: none; opacity: .5; }
+html[data-theme="dark"] .hero h1 em, html[data-theme="dark"] .kicker, html[data-theme="dark"] .faq summary::after,
+html[data-theme="dark"] .post-toc summary, html[data-theme="dark"] .cmp-cover h1 em { color: #c4b3f2; }
+html[data-theme="dark"] .eyebrow { color: #c6e6d0; }
+html[data-theme="dark"] .stats span, html[data-theme="dark"] .plan .amount small,
+html[data-theme="dark"] .plan p, html[data-theme="dark"] .fact-tiles span { color: var(--muted); }
+html[data-theme="dark"] .term { background: #120e17; box-shadow: 18px 22px 40px rgba(0,0,0,.5), inset -6px -8px 16px rgba(0,0,0,.3), inset 6px 8px 16px rgba(255,255,255,.06); }
+html[data-theme="dark"] .term .k { color: #d2c6f1; } html[data-theme="dark"] .term .s { color: #bfdcc8; }
+html[data-theme="dark"] .term .n { color: #f3dfa2; } html[data-theme="dark"] .term .p { color: #bcd9ee; }
+html[data-theme="dark"] .term-bar .dot { background: #f4c3ad; } html[data-theme="dark"] .term-bar .dot:nth-child(2) { background: #f3dfa2; }
+html[data-theme="dark"] .term-bar .dot:nth-child(3) { background: #bfdcc8; } html[data-theme="dark"] .cursor { background: #f4c3ad; }
+html[data-theme="dark"] .btn.big { background: #e6dcfb; color: #1c1822; box-shadow: 10px 12px 24px rgba(0,0,0,.45), inset -4px -5px 9px rgba(120,96,160,.25), inset 4px 5px 9px rgba(255,255,255,.5); }
+html[data-theme="dark"] .card:hover { box-shadow: 18px 24px 40px rgba(0,0,0,.5), inset -6px -8px 14px rgba(0,0,0,.28), inset 6px 8px 14px rgba(255,255,255,.05); }
+html[data-theme="dark"] .card li::before { box-shadow: none; }
+html[data-theme="dark"] .avatar { background: radial-gradient(circle at 30% 25%, #5a4f80, var(--lilac) 60%); }
+html[data-theme="dark"] .cmp-cover::after { box-shadow: none; }
+html[data-theme="dark"] .post pre, html[data-theme="dark"] .cmp-body pre { background: #120e17; }
+html[data-theme="dark"] .shortvid-btn { background: #e6dcfb; }
+html[data-theme="dark"] .shortvid-btn::before { border-left-color: #1c1822; }
+html[data-theme="dark"] .post-toc li a.active, html[data-theme="dark"] .post-toc li a.active::before { color: #f1ebe3; }
+html[data-theme="dark"] .grid.row-scroll::-webkit-scrollbar-thumb:hover { background: #5a4f80; background-clip: padding-box; }
+/* light panels: charts keep the light palette so their fixed SVG colours stay readable */
+html[data-theme="dark"] .chart {
+  --bg: #f3ede4; --surface: #fbf7f1; --ink: #2a2433; --muted: #6e6676; --line: rgba(42,36,51,.08);
+  --sky: #bcd9ee; --butter: #f3dfa2; --peach: #f4c3ad; --lilac: #d2c6f1; --sage: #bfdcc8; --plum: #3a2f48;
+  background: #fbf7f1; color: #2a2433;
+}
+html[data-theme="dark"] .so { --plum: #3a2f48; box-shadow: 10px 12px 26px rgba(0,0,0,.45); }
+html[data-theme="dark"] .so h2.so-h { color: #2a2433; }
+html[data-theme="dark"] .so-foot .btn.big { background: #3a2f48; color: #fbf7f1; }
+@media (max-width: 560px) {
+  nav .wrap { gap: 8px; }
+  nav ul { min-width: 0; overflow-x: auto; scrollbar-width: none; }
+  nav ul::-webkit-scrollbar { display: none; }
+  .theme-toggle { width: 36px; height: 36px; }
+}

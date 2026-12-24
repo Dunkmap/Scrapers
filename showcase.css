@@ -44,6 +44,11 @@
 .sc-eyebrow { font: 500 .76rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .sc-eyebrow b { background: var(--accent); color: #fff; font-weight: 500; border-radius: 999px; padding: 3px 9px; letter-spacing: .1em; }
 .sc-card h3 { font: 600 clamp(2rem, 4.2vw, 3.1rem)/1.05 var(--serif); margin: .3em 0 .25em; letter-spacing: -.01em; }
+.sc-card { cursor: pointer; }
+.sc-ctrl { cursor: auto; }
+.sc-title { color: inherit; text-decoration: none; }
+.sc-title:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.sc-stage .sc-tile { cursor: pointer; }
 .sc-rate { margin: 0; font-size: 1.05rem; color: var(--muted); }
 .sc-rate strong { font: 600 1.7rem var(--serif); color: var(--ink); margin-right: 4px; }
 .sc-desc { color: var(--muted); margin: .9em 0 1.4em; max-width: 42ch; }
@@ -78,3 +83,9 @@
   .sc-logo, .sc-tile, .sc-mini tbody, .sc-card, .sc-body, .sc-dots span, .sc-chip, .sc-cta { animation: none !important; transition: none !important; }
   .js .sc-card { opacity: 1 !important; transform: none !important; }
 }
+
+/* dark theme */
+html[data-theme="dark"] #shop { --accent: #b3a6ff; }
+html[data-theme="dark"] .sc-eyebrow b { color: #1c1822; }
+html[data-theme="dark"] .sc-cta { background: #e6dcfb; color: #1c1822; box-shadow: 12px 14px 28px rgba(0,0,0,.45), inset -4px -6px 12px rgba(120,96,160,.25), inset 4px 6px 12px rgba(255,255,255,.5); }
+html[data-theme="dark"] .sc-cta:hover { color: #1c1822; }
