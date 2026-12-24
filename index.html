@@ -62,7 +62,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=20261201">
-  <script src="script.js?v=20261201"></script>
+  <script src="script.js?v=20261224"></script>
+  <link rel="stylesheet" href="showcase.css?v=20261224">
+  <script src="showcase.js?v=20261224" defer></script>
 
 </head>
 <body>
@@ -74,6 +76,7 @@
     <div class="wrap">
       <a class="brand" href="#top"><i>DR</i><span>Divya Raj · Scrapers</span></a>
       <ul>
+        <li><a href="#shop">Pick data</a></li>
         <li><a href="#scrapers">Scrapers</a></li>
         <li><a href="#extensions">Extensions</a></li>
         <li><a href="/blog/">Blog</a></li>
@@ -124,6 +127,309 @@
   </header>
 
   <main>
+    <!-- showcase:start (made by _tools/build_showcase.py; edit there) -->
+    <section id="shop">
+      <div class="wrap">
+        <div class="sc-head">
+          <p class="kicker">Pick your data</p>
+          <h2>See the data and the price before you run</h2>
+          <p class="lead">Choose an option, set how many rows you need and see what a run costs. Each table is real output from a December 2026 run.</p>
+        </div>
+        <div class="sc-show">
+          <div class="sc-stage-wrap" aria-hidden="true">
+            <div class="sc-stage">
+              <div class="sc-tile" id="sc-tile">
+                <div class="sc-pill" id="sc-pill"></div>
+                <div class="sc-count" id="sc-count"></div>
+                <img class="sc-logo" id="sc-logo" alt="" width="180" height="180">
+                <div class="sc-dots" id="sc-dots"></div>
+              </div>
+              <div class="sc-mini" id="sc-mini"><p>Real output <span id="sc-tag"></span></p><table><thead></thead><tbody></tbody></table></div>
+            </div>
+          </div>
+          <div id="sc-cards">
+          <article class="sc-card" id="shop-linkedin-glassdoor-jobs-scraper">
+            <div class="sc-visual">
+              <div class="sc-tile" style="--t:var(--sky)"><img class="sc-logo" src="images/linkedin-glassdoor-jobs-scraper.webp" alt="LinkedIn + Glassdoor Jobs logo" width="116" height="116" loading="lazy"></div>
+              <div class="sc-mini"><p>Real output <span>01</span></p><table><thead><tr><th>source</th><th>title</th><th>salary</th></tr></thead><tbody><tr><td title="glassdoor">glassdoor</td><td title="Product Analyst">Product Analyst</td><td title="USD 81,120-135,120 / year">USD 81,120-135,120 / year</td></tr><tr><td title="linkedin">linkedin</td><td title="Senior Data Analyst">Senior Data Analyst</td><td title="USD 175,000-210,000 / year">USD 175,000-210,000 / year</td></tr><tr><td title="glassdoor">glassdoor</td><td title="Energy Analyst, Data Center Portfolio">Energy Analyst, Data Center Portfolio</td><td title="USD 132,000-188,000 / year">USD 132,000-188,000 / year</td></tr></tbody></table></div>
+            </div>
+            <div class="sc-body">
+              <p class="sc-eyebrow"><b>Live</b>Jobs · LinkedIn + Glassdoor</p>
+              <h3>LinkedIn + Glassdoor Jobs</h3>
+              <p class="sc-rate"><strong data-k="rate">$0.40</strong> / 1,000 jobs</p>
+              <p class="sc-desc">One search, two job boards. Salary, skills, company rating and applicants in one clean table.</p>
+              <div class="sc-ctrl">
+                <span class="sc-lab" id="sc-l0">Output</span>
+                <div class="sc-chips" role="radiogroup" aria-labelledby="sc-l0"><button type="button" class="sc-chip" role="radio" data-j="0" aria-checked="true" tabindex="0">Job cards</button><button type="button" class="sc-chip" role="radio" data-j="1" aria-checked="false" tabindex="-1">With details</button></div>
+                <span class="sc-lab">How many</span>
+                <div class="sc-buy">
+                  <div class="sc-stepper">
+                    <button type="button" data-d="-1" aria-label="Fewer jobs">&minus;</button>
+                    <output data-k="qty" aria-live="polite">1,000 jobs</output>
+                    <button type="button" data-d="1" aria-label="More jobs">+</button>
+                  </div>
+                  <span class="sc-est">&asymp; <b data-k="cost">$0.40</b> per run</span>
+                </div>
+              </div>
+              <a class="sc-cta" href="https://apify.com/molded_mountainpass/linkedin-glassdoor-jobs-scraper?fpr=2untzw">Try it on Apify <span aria-hidden="true">&rarr;</span></a>
+              <p class="sc-fine">No login &middot; pay per result &middot; <a href="/blog/linkedin-jobs-scraper-with-glassdoor">Read the article</a></p>
+            </div>
+          </article>
+          <article class="sc-card" id="shop-glassdoor-jobs-scraper">
+            <div class="sc-visual">
+              <div class="sc-tile" style="--t:var(--sage)"><img class="sc-logo" src="images/glassdoor-jobs-scraper.webp" alt="Glassdoor Jobs logo" width="116" height="116" loading="lazy"></div>
+              <div class="sc-mini"><p>Real output <span>02</span></p><table><thead><tr><th>title</th><th>company</th><th>salaryMedian</th></tr></thead><tbody><tr><td title="Lead Data Analyst">Lead Data Analyst</td><td title="Disney Entertainment and ESPN Product &amp; Technology">Disney Entertainment and ESPN Product &amp; Technology</td><td title="175,150">175,150</td></tr><tr><td title="Product Analyst">Product Analyst</td><td title="Macy&#x27;s, Inc.">Macy&#x27;s, Inc.</td><td title="108,120">108,120</td></tr><tr><td title="Energy Analyst, Data Center Portfolio">Energy Analyst, Data Center Portfolio</td><td title="Meta">Meta</td><td title="160,000">160,000</td></tr></tbody></table></div>
+            </div>
+            <div class="sc-body">
+              <p class="sc-eyebrow"><b>Live</b>Jobs · Glassdoor</p>
+              <h3>Glassdoor Jobs</h3>
+              <p class="sc-rate"><strong data-k="rate">$0.40</strong> / 1,000 jobs</p>
+              <p class="sc-desc">Salary low / median / high, ratings and skills from all 20 Glassdoor countries.</p>
+              <div class="sc-ctrl">
+                <span class="sc-lab" id="sc-l1">Output</span>
+                <div class="sc-chips" role="radiogroup" aria-labelledby="sc-l1"><button type="button" class="sc-chip" role="radio" data-j="0" aria-checked="true" tabindex="0">Job cards</button><button type="button" class="sc-chip" role="radio" data-j="1" aria-checked="false" tabindex="-1">With company details</button></div>
+                <span class="sc-lab">How many</span>
+                <div class="sc-buy">
+                  <div class="sc-stepper">
+                    <button type="button" data-d="-1" aria-label="Fewer jobs">&minus;</button>
+                    <output data-k="qty" aria-live="polite">1,000 jobs</output>
+                    <button type="button" data-d="1" aria-label="More jobs">+</button>
+                  </div>
+                  <span class="sc-est">&asymp; <b data-k="cost">$0.40</b> per run</span>
+                </div>
+              </div>
+              <a class="sc-cta" href="https://apify.com/molded_mountainpass/glassdoor-jobs-scraper?fpr=2untzw">Try it on Apify <span aria-hidden="true">&rarr;</span></a>
+              <p class="sc-fine">No login &middot; pay per result &middot; <a href="/blog/glassdoor-jobs-scraper">Read the article</a></p>
+            </div>
+          </article>
+          <article class="sc-card" id="shop-amazon-search-scraper">
+            <div class="sc-visual">
+              <div class="sc-tile" style="--t:var(--butter)"><img class="sc-logo" src="images/amazon-search-scraper.webp" alt="Amazon Search Scraper logo" width="116" height="116" loading="lazy"></div>
+              <div class="sc-mini"><p>Real output <span>03</span></p><table><thead><tr><th>organicRank</th><th>title</th><th>reviewsCount</th></tr></thead><tbody><tr><td title="1">1</td><td title="Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（Black）">Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（Black）</td><td title="150">150</td></tr><tr><td title="2">2</td><td title="Bose QuietComfort Earbuds - True Wireless Bluetooth Earbuds with Active Noise Cancellation and Mic, USB-C Charging, IPX4 Rating, Up to 8.5 Hours of Playtime, Black">Bose QuietComfort Earbuds - True Wireless Bluetooth Earbuds with Active Noise Cancellation and Mic, USB-C Charging, IPX4 Rating, Up to 8.5 Hours of Playtime, Black</td><td title="4">4</td></tr><tr><td title="3">3</td><td title="Beats Solo Buds True Wireless Earbuds, 18H Battery - Matte Black">Beats Solo Buds True Wireless Earbuds, 18H Battery - Matte Black</td><td title="7,877">7,877</td></tr></tbody></table></div>
+            </div>
+            <div class="sc-body">
+              <p class="sc-eyebrow"><b>Live</b>Amazon · Search</p>
+              <h3>Amazon Search Scraper</h3>
+              <p class="sc-rate"><strong data-k="rate">$1.00</strong> / 1,000 results</p>
+              <p class="sc-desc">Every result on the search page, with organic rank, sponsored flags, stars and monthly sales.</p>
+              <div class="sc-ctrl">
+                <span class="sc-lab" id="sc-l2">Marketplace</span>
+                <div class="sc-chips" role="radiogroup" aria-labelledby="sc-l2"><button type="button" class="sc-chip" role="radio" data-j="0" aria-checked="true" tabindex="0">amazon.com</button><button type="button" class="sc-chip" role="radio" data-j="1" aria-checked="false" tabindex="-1">amazon.co.uk</button><button type="button" class="sc-chip" role="radio" data-j="2" aria-checked="false" tabindex="-1">amazon.de</button><button type="button" class="sc-chip" role="radio" data-j="3" aria-checked="false" tabindex="-1">amazon.in</button><button type="button" class="sc-chip" role="radio" data-j="4" aria-checked="false" tabindex="-1">amazon.co.jp</button><button type="button" class="sc-chip" role="radio" data-j="5" aria-checked="false" tabindex="-1">amazon.ca</button></div>
+                <span class="sc-lab">How many</span>
+                <div class="sc-buy">
+                  <div class="sc-stepper">
+                    <button type="button" data-d="-1" aria-label="Fewer results">&minus;</button>
+                    <output data-k="qty" aria-live="polite">1,000 results</output>
+                    <button type="button" data-d="1" aria-label="More results">+</button>
+                  </div>
+                  <span class="sc-est">&asymp; <b data-k="cost">$1.00</b> per run</span>
+                </div>
+              </div>
+              <a class="sc-cta" href="https://apify.com/molded_mountainpass/amazon-search-scraper?fpr=2untzw">Try it on Apify <span aria-hidden="true">&rarr;</span></a>
+              <p class="sc-fine">No login &middot; pay per result &middot; <a href="/blog/amazon-search-scraper">Read the article</a></p>
+            </div>
+          </article>
+          <article class="sc-card" id="shop-amazon-ads-scraper">
+            <div class="sc-visual">
+              <div class="sc-tile" style="--t:var(--peach)"><img class="sc-logo" src="images/amazon-ads-scraper.webp" alt="Amazon Ads Scraper logo" width="116" height="116" loading="lazy"></div>
+              <div class="sc-mini"><p>Real output <span>04</span></p><table><thead><tr><th>keyword</th><th>adPlacement</th><th>asin</th></tr></thead><tbody><tr><td title="wireless earbuds">wireless earbuds</td><td title="Headline Brand Banner">Headline Brand Banner</td><td title="Featured ASINs: B0HJB69GJL, B0HJB76H2V, B0GSS5TK8R, B0GSS72GZJ">Featured ASINs: B0HJB69GJL, B0HJB76H2V, B0GSS5TK8R, B0GSS72GZJ</td></tr><tr><td title="wireless earbuds">wireless earbuds</td><td title="Headline Brand Banner">Headline Brand Banner</td><td title="Brand Storefront: Google">Brand Storefront: Google</td></tr><tr><td title="wireless earbuds">wireless earbuds</td><td title="Headline Brand Banner">Headline Brand Banner</td><td title="Brand Storefront: TAGRY">Brand Storefront: TAGRY</td></tr></tbody></table></div>
+            </div>
+            <div class="sc-body">
+              <p class="sc-eyebrow"><b>Live</b>Amazon · Ads</p>
+              <h3>Amazon Ads Scraper</h3>
+              <p class="sc-rate"><strong data-k="rate">$3.00</strong> / 1,000 ads</p>
+              <p class="sc-desc">See who pays for your keyword: brand banners, video ads and sponsored products.</p>
+              <div class="sc-ctrl">
+                <span class="sc-lab" id="sc-l3">Marketplace</span>
+                <div class="sc-chips" role="radiogroup" aria-labelledby="sc-l3"><button type="button" class="sc-chip" role="radio" data-j="0" aria-checked="true" tabindex="0">amazon.com</button><button type="button" class="sc-chip" role="radio" data-j="1" aria-checked="false" tabindex="-1">amazon.co.uk</button><button type="button" class="sc-chip" role="radio" data-j="2" aria-checked="false" tabindex="-1">amazon.de</button><button type="button" class="sc-chip" role="radio" data-j="3" aria-checked="false" tabindex="-1">amazon.in</button><button type="button" class="sc-chip" role="radio" data-j="4" aria-checked="false" tabindex="-1">amazon.co.jp</button><button type="button" class="sc-chip" role="radio" data-j="5" aria-checked="false" tabindex="-1">amazon.ca</button></div>
+                <span class="sc-lab">How many</span>
+                <div class="sc-buy">
+                  <div class="sc-stepper">
+                    <button type="button" data-d="-1" aria-label="Fewer ads">&minus;</button>
+                    <output data-k="qty" aria-live="polite">1,000 ads</output>
+                    <button type="button" data-d="1" aria-label="More ads">+</button>
+                  </div>
+                  <span class="sc-est">&asymp; <b data-k="cost">$3.00</b> per run</span>
+                </div>
+              </div>
+              <a class="sc-cta" href="https://apify.com/molded_mountainpass/amazon-ads-scraper?fpr=2untzw">Try it on Apify <span aria-hidden="true">&rarr;</span></a>
+              <p class="sc-fine">No login &middot; pay per result &middot; <a href="/blog/amazon-ads-scraper">Read the article</a></p>
+            </div>
+          </article>
+          <article class="sc-card" id="shop-amazon-keyword-rank-tracker">
+            <div class="sc-visual">
+              <div class="sc-tile" style="--t:var(--lilac)"><img class="sc-logo" src="images/amazon-keyword-rank-tracker.webp" alt="Keyword Rank Tracker logo" width="116" height="116" loading="lazy"></div>
+              <div class="sc-mini"><p>Real output <span>05</span></p><table><thead><tr><th>organicRank</th><th>asin</th><th>title</th></tr></thead><tbody><tr><td title="1">1</td><td title="B0HPKHYNHK">B0HPKHYNHK</td><td title="Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（Black）">Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（Black）</td></tr><tr><td title="2">2</td><td title="B0BQPNMXQV">B0BQPNMXQV</td><td title="JBL Vibe Beam - True Wireless Earbuds - Black">JBL Vibe Beam - True Wireless Earbuds - Black</td></tr><tr><td title="3">3</td><td title="B0D9BC74WH">B0D9BC74WH</td><td title="MOZOTER Mini Wireless Earbuds Bluetooth 5.3 in Ear Headphones Headsets">MOZOTER Mini Wireless Earbuds Bluetooth 5.3 in Ear Headphones Headsets</td></tr></tbody></table></div>
+            </div>
+            <div class="sc-body">
+              <p class="sc-eyebrow"><b>Live</b>Amazon · Rank tracking</p>
+              <h3>Keyword Rank Tracker</h3>
+              <p class="sc-rate"><strong data-k="rate">$10.00</strong> / 1,000 ranks found</p>
+              <p class="sc-desc">Where does your ASIN rank for each keyword? Organic rank and ad position, run after run.</p>
+              <div class="sc-ctrl">
+                <span class="sc-lab" id="sc-l4">Marketplace</span>
+                <div class="sc-chips" role="radiogroup" aria-labelledby="sc-l4"><button type="button" class="sc-chip" role="radio" data-j="0" aria-checked="true" tabindex="0">amazon.com</button><button type="button" class="sc-chip" role="radio" data-j="1" aria-checked="false" tabindex="-1">amazon.co.uk</button><button type="button" class="sc-chip" role="radio" data-j="2" aria-checked="false" tabindex="-1">amazon.de</button><button type="button" class="sc-chip" role="radio" data-j="3" aria-checked="false" tabindex="-1">amazon.in</button><button type="button" class="sc-chip" role="radio" data-j="4" aria-checked="false" tabindex="-1">amazon.co.jp</button><button type="button" class="sc-chip" role="radio" data-j="5" aria-checked="false" tabindex="-1">amazon.ca</button></div>
+                <span class="sc-lab">How many</span>
+                <div class="sc-buy">
+                  <div class="sc-stepper">
+                    <button type="button" data-d="-1" aria-label="Fewer ranks found">&minus;</button>
+                    <output data-k="qty" aria-live="polite">100 ranks found</output>
+                    <button type="button" data-d="1" aria-label="More ranks found">+</button>
+                  </div>
+                  <span class="sc-est">&asymp; <b data-k="cost">$1.00</b> per run</span>
+                </div>
+              </div>
+              <a class="sc-cta" href="https://apify.com/molded_mountainpass/amazon-keyword-rank-tracker?fpr=2untzw">Try it on Apify <span aria-hidden="true">&rarr;</span></a>
+              <p class="sc-fine">No login &middot; pay per result &middot; <a href="/blog/amazon-keyword-rank-tracker">Read the article</a></p>
+            </div>
+          </article>
+          <article class="sc-card" id="shop-amazon-product-scraper">
+            <div class="sc-visual">
+              <div class="sc-tile" style="--t:var(--butter)"><img class="sc-logo" src="images/amazon-product-scraper.webp" alt="Amazon Product Scraper logo" width="116" height="116" loading="lazy"></div>
+              <div class="sc-mini"><p>Real output <span>06</span></p><table><thead><tr><th>brand</th><th>price</th><th>stars</th></tr></thead><tbody><tr><td title="AULA">AULA</td><td title="$68.99">$68.99</td><td title="4.6">4.6</td></tr><tr><td title="Redragon">Redragon</td><td title="$29.99">$29.99</td><td title="4.3">4.3</td></tr><tr><td title="Womier">Womier</td><td title="$56.99">$56.99</td><td title="4.6">4.6</td></tr></tbody></table></div>
+            </div>
+            <div class="sc-body">
+              <p class="sc-eyebrow"><b>Live</b>Amazon · Products</p>
+              <h3>Amazon Product Scraper</h3>
+              <p class="sc-rate"><strong data-k="rate">$4.50</strong> / 1,000 products</p>
+              <p class="sc-desc">Price, BSR, sellers, stock and the AI review summary for any ASIN in 24 marketplaces.</p>
+              <div class="sc-ctrl">
+                <span class="sc-lab" id="sc-l5">Output</span>
+                <div class="sc-chips" role="radiogroup" aria-labelledby="sc-l5"><button type="button" class="sc-chip" role="radio" data-j="0" aria-checked="true" tabindex="0">Full product</button><button type="button" class="sc-chip" role="radio" data-j="1" aria-checked="false" tabindex="-1">From listings</button></div>
+                <span class="sc-lab">How many</span>
+                <div class="sc-buy">
+                  <div class="sc-stepper">
+                    <button type="button" data-d="-1" aria-label="Fewer products">&minus;</button>
+                    <output data-k="qty" aria-live="polite">1,000 products</output>
+                    <button type="button" data-d="1" aria-label="More products">+</button>
+                  </div>
+                  <span class="sc-est">&asymp; <b data-k="cost">$4.50</b> per run</span>
+                </div>
+              </div>
+              <a class="sc-cta" href="https://apify.com/molded_mountainpass/amazon-product-scraper?fpr=2untzw">Try it on Apify <span aria-hidden="true">&rarr;</span></a>
+              <p class="sc-fine">No login &middot; pay per result &middot; <a href="/blog/amazon-product-scraper">Read the article</a></p>
+            </div>
+          </article>
+          <article class="sc-card" id="shop-zhihu-hot-list-scraper">
+            <div class="sc-visual">
+              <div class="sc-tile" style="--t:var(--sky)"><img class="sc-logo" src="images/zhihu-scraper.webp" alt="Zhihu Scraper logo" width="116" height="116" loading="lazy"></div>
+              <div class="sc-mini"><p>Real output <span>07</span></p><table><thead><tr><th>rank</th><th>title</th><th>heat_text</th></tr></thead><tbody><tr><td title="1">1</td><td title="怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？">怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？</td><td title="270 万热度">270 万热度</td></tr><tr><td title="2">2</td><td title="张水华破个人纪录夺冠后辞职专心跑步，一个多月奖金超 26 万，普通人效仿可行吗？">张水华破个人纪录夺冠后辞职专心跑步，一个多月奖金超 26 万，普通人效仿可行吗？</td><td title="253 万热度">253 万热度</td></tr><tr><td title="3">3</td><td title="如何评价Minimax 发布的模型 M4？">如何评价Minimax 发布的模型 M4？</td><td title="211 万热度">211 万热度</td></tr></tbody></table></div>
+            </div>
+            <div class="sc-body">
+              <p class="sc-eyebrow"><b>Live</b>China · Zhihu 知乎</p>
+              <h3>Zhihu Scraper</h3>
+              <p class="sc-rate"><strong data-k="rate">$2.00</strong> / 1,000 rows</p>
+              <p class="sc-desc">Hot list, search, answers and comments from China&#x27;s biggest Q&amp;A site, in plain JSON.</p>
+              <div class="sc-ctrl">
+                <span class="sc-lab" id="sc-l6">Board</span>
+                <div class="sc-chips" role="radiogroup" aria-labelledby="sc-l6"><button type="button" class="sc-chip" role="radio" data-j="0" aria-checked="true" tabindex="0">Hot list</button><button type="button" class="sc-chip" role="radio" data-j="1" aria-checked="false" tabindex="-1">Search</button><button type="button" class="sc-chip" role="radio" data-j="2" aria-checked="false" tabindex="-1">Answers</button><button type="button" class="sc-chip" role="radio" data-j="3" aria-checked="false" tabindex="-1">Comments</button></div>
+                <span class="sc-lab">How many</span>
+                <div class="sc-buy">
+                  <div class="sc-stepper">
+                    <button type="button" data-d="-1" aria-label="Fewer rows">&minus;</button>
+                    <output data-k="qty" aria-live="polite">1,000 rows</output>
+                    <button type="button" data-d="1" aria-label="More rows">+</button>
+                  </div>
+                  <span class="sc-est">&asymp; <b data-k="cost">$2.00</b> per run</span>
+                </div>
+              </div>
+              <a class="sc-cta" href="https://apify.com/molded_mountainpass/zhihu-hot-list-scraper?fpr=2untzw">Try it on Apify <span aria-hidden="true">&rarr;</span></a>
+              <p class="sc-fine">No login &middot; pay per result &middot; <a href="/blog/zhihu-scraper">Read the article</a></p>
+            </div>
+          </article>
+          <article class="sc-card" id="shop-china-trending-scraper">
+            <div class="sc-visual">
+              <div class="sc-tile" style="--t:var(--peach)"><img class="sc-logo" src="images/china-trending-scraper.webp" alt="China Trending Topics logo" width="116" height="116" loading="lazy"></div>
+              <div class="sc-mini"><p>Real output <span>08</span></p><table><thead><tr><th>platform</th><th>title</th><th>heat</th></tr></thead><tbody><tr><td title="baidu">baidu</td><td title="“五险一金”升级为“六险一金”">“五险一金”升级为“六险一金”</td><td title="7,808,687">7,808,687</td></tr><tr><td title="douyin">douyin</td><td title="王楚钦3:0郭勇">王楚钦3:0郭勇</td><td title="12,109,508">12,109,508</td></tr><tr><td title="zhihu">zhihu</td><td title="怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？">怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？</td><td title="2,700,000">2,700,000</td></tr><tr><td title="bilibili_hot_search">bilibili_hot_search</td><td title="60秒回顾金正恩对中国进行国事访问">60秒回顾金正恩对中国进行国事访问</td><td title="12,075,433">12,075,433</td></tr><tr><td title="toutiao">toutiao</td><td title="日本右翼在中使馆外闹事高喊辱华口号">日本右翼在中使馆外闹事高喊辱华口号</td><td title="21,741,034">21,741,034</td></tr></tbody></table></div>
+            </div>
+            <div class="sc-body">
+              <p class="sc-eyebrow"><b>Live</b>China · Trending 热搜</p>
+              <h3>China Trending Topics</h3>
+              <p class="sc-rate"><strong data-k="rate">$2.00</strong> / 1,000 topics</p>
+              <p class="sc-desc">What China is searching right now: hot lists from 7 platforms in one run.</p>
+              <div class="sc-ctrl">
+                <span class="sc-lab" id="sc-l7">Platform</span>
+                <div class="sc-chips" role="radiogroup" aria-labelledby="sc-l7"><button type="button" class="sc-chip" role="radio" data-j="0" aria-checked="true" tabindex="0">Baidu</button><button type="button" class="sc-chip" role="radio" data-j="1" aria-checked="false" tabindex="-1">Douyin</button><button type="button" class="sc-chip" role="radio" data-j="2" aria-checked="false" tabindex="-1">Zhihu</button><button type="button" class="sc-chip" role="radio" data-j="3" aria-checked="false" tabindex="-1">Bilibili</button><button type="button" class="sc-chip" role="radio" data-j="4" aria-checked="false" tabindex="-1">Toutiao</button></div>
+                <span class="sc-lab">How many</span>
+                <div class="sc-buy">
+                  <div class="sc-stepper">
+                    <button type="button" data-d="-1" aria-label="Fewer topics">&minus;</button>
+                    <output data-k="qty" aria-live="polite">1,000 topics</output>
+                    <button type="button" data-d="1" aria-label="More topics">+</button>
+                  </div>
+                  <span class="sc-est">&asymp; <b data-k="cost">$2.00</b> per run</span>
+                </div>
+              </div>
+              <a class="sc-cta" href="https://apify.com/molded_mountainpass/china-trending-scraper?fpr=2untzw">Try it on Apify <span aria-hidden="true">&rarr;</span></a>
+              <p class="sc-fine">No login &middot; pay per result &middot; <a href="/blog/china-trending-topics-api">Read the article</a></p>
+            </div>
+          </article>
+          <article class="sc-card" id="shop-bilibili-scraper">
+            <div class="sc-visual">
+              <div class="sc-tile" style="--t:var(--lilac)"><img class="sc-logo" src="images/bilibili-scraper.webp" alt="Bilibili Scraper logo" width="116" height="116" loading="lazy"></div>
+              <div class="sc-mini"><p>Real output <span>09</span></p><table><thead><tr><th>content</th><th>likes</th><th>reply_count</th></tr></thead><tbody><tr><td title="深夜刷到这个视频，感慨万千。去年今日，我和我女朋友也过着暗无天日的日子。两个人，一只猫，一间屋子，济南，辞职，租房，备考。除了吃饭那短暂的几十分钟会见面，其他大部分时间都是各自在桌子上备考。最后，我150天上211，她120天上311（山一医），目前我俩都是研一在读，校园生活很美好，老师同学都很好，感觉又重活一世。屏幕前正在备考的同学们，我想说的没有很多，愿你们的坚持终有美好结果，此战成硕，祝好。（考上了可以来我这里还愿）">深夜刷到这个视频，感慨万千。去年今日，我和我女朋友也过着暗无天日的日子。两个人，一只猫，一间屋子，济南，辞职，租房，备考。除了吃饭那短暂的几十分钟会见面，其他大部分时间都是各自在桌子上备考。最后，我150天上211，她120天上311（山一医），目前我俩都是研一在读，校园生活很美好，老师同学都很好，感觉又重活一世。屏幕前正在备考的同学们，我想说的没有很多，愿你们的坚持终有美好结果，此战成硕，祝好。（考上了可以来我这里还愿）</td><td title="7,532">7,532</td><td title="141">141</td></tr><tr><td title="刘老师说出这句话是因为她现在全网千万粉丝，追捧的人无数，可以说刘老师已经成为了一个ip，只要她还在，钱就会源源不断的产生出来
+如果刘老师你是一个现在22岁茫然无措的刚毕业大学生，没有亲人的支持，甚至会反过来嘲讽你骂你说你不成才，住在家里靠着家里等待着这人生仅有一次机会的考研，你还能有今天这么开朗的话语么？刘老师今天的坦然完全来自于她偶然的这个风口。世界上未必没有比刘老师幽默，教学更好的英语老师。但偏偏是刘老师成为了这个几千万粉丝的人
+所谓看开点，无非是世俗意义上的强者与优势者的一种对下位者的口头宽容罢了，这种宽容是傲慢的">刘老师说出这句话是因为她现在全网千万粉丝，追捧的人无数，可以说刘老师已经成为了一个ip，只要她还在，钱就会源源不断的产生出来
+如果刘老师你是一个现在22岁茫然无措的刚毕业大学生，没有亲人的支持，甚至会反过来嘲讽你骂你说你不成才，住在家里靠着家里等待着这人生仅有一次机会的考研，你还能有今天这么开朗的话语么？刘老师今天的坦然完全来自于她偶然的这个风口。世界上未必没有比刘老师幽默，教学更好的英语老师。但偏偏是刘老师成为了这个几千万粉丝的人
+所谓看开点，无非是世俗意义上的强者与优势者的一种对下位者的口头宽容罢了，这种宽容是傲慢的</td><td title="295">295</td><td title="56">56</td></tr><tr><td title="老师，能不能下次别穿一个橙色的衣服？[笑哭]配上这个阴间的打光和滤镜，还有这个极其应景的深色消音墙。看起来像是在录忏悔录。">老师，能不能下次别穿一个橙色的衣服？[笑哭]配上这个阴间的打光和滤镜，还有这个极其应景的深色消音墙。看起来像是在录忏悔录。</td><td title="56">56</td><td title="3">3</td></tr></tbody></table></div>
+            </div>
+            <div class="sc-body">
+              <p class="sc-eyebrow"><b>Live</b>China · Bilibili B站</p>
+              <h3>Bilibili Scraper</h3>
+              <p class="sc-rate"><strong data-k="rate">$1.00</strong> / 1,000 rows</p>
+              <p class="sc-desc">Videos, comments, danmaku and creator stats from Bilibili. No login, no cookies.</p>
+              <div class="sc-ctrl">
+                <span class="sc-lab" id="sc-l8">Mode</span>
+                <div class="sc-chips" role="radiogroup" aria-labelledby="sc-l8"><button type="button" class="sc-chip" role="radio" data-j="0" aria-checked="true" tabindex="0">Comments</button><button type="button" class="sc-chip" role="radio" data-j="1" aria-checked="false" tabindex="-1">Videos</button><button type="button" class="sc-chip" role="radio" data-j="2" aria-checked="false" tabindex="-1">Danmaku</button><button type="button" class="sc-chip" role="radio" data-j="3" aria-checked="false" tabindex="-1">Creators</button></div>
+                <span class="sc-lab">How many</span>
+                <div class="sc-buy">
+                  <div class="sc-stepper">
+                    <button type="button" data-d="-1" aria-label="Fewer rows">&minus;</button>
+                    <output data-k="qty" aria-live="polite">1,000 rows</output>
+                    <button type="button" data-d="1" aria-label="More rows">+</button>
+                  </div>
+                  <span class="sc-est">&asymp; <b data-k="cost">$1.00</b> per run</span>
+                </div>
+              </div>
+              <a class="sc-cta" href="https://apify.com/molded_mountainpass/bilibili-scraper?fpr=2untzw">Try it on Apify <span aria-hidden="true">&rarr;</span></a>
+              <p class="sc-fine">No login &middot; pay per result &middot; <a href="/blog/scrape-bilibili-comments-python">Read the article</a></p>
+            </div>
+          </article>
+          <article class="sc-card" id="shop-bilibili-danmaku-scraper">
+            <div class="sc-visual">
+              <div class="sc-tile" style="--t:var(--sage)"><img class="sc-logo" src="images/bilibili-danmaku-scraper.webp" alt="Bilibili Danmaku Scraper logo" width="116" height="116" loading="lazy"></div>
+              <div class="sc-mini"><p>Real output <span>10</span></p><table><thead><tr><th>time</th><th>content</th><th>ctime</th></tr></thead><tbody><tr><td title="0:00">0:00</td><td title="“今年我不祝你成功”，摆完那些没成的事反而都挺好">“今年我不祝你成功”，摆完那些没成的事反而都挺好</td><td title="2026-12-02">2026-12-02</td></tr><tr><td title="0:00">0:00</td><td title="想要的全没得到还过得很好 这话实在">想要的全没得到还过得很好 这话实在</td><td title="2026-12-02">2026-12-02</td></tr><tr><td title="0:00">0:00</td><td title="啥意思？">啥意思？</td><td title="2026-12-02">2026-12-02</td></tr></tbody></table></div>
+            </div>
+            <div class="sc-body">
+              <p class="sc-eyebrow"><b>Live</b>China · Danmaku 弹幕</p>
+              <h3>Bilibili Danmaku Scraper</h3>
+              <p class="sc-rate"><strong data-k="rate">$1.00</strong> / 1,000 danmaku</p>
+              <p class="sc-desc">Every bullet comment on a video, with its playback time, colour and send date.</p>
+              <div class="sc-ctrl">
+                <span class="sc-lab" id="sc-l9">Export</span>
+                <div class="sc-chips" role="radiogroup" aria-labelledby="sc-l9"><button type="button" class="sc-chip" role="radio" data-j="0" aria-checked="true" tabindex="0">JSON</button><button type="button" class="sc-chip" role="radio" data-j="1" aria-checked="false" tabindex="-1">CSV</button><button type="button" class="sc-chip" role="radio" data-j="2" aria-checked="false" tabindex="-1">Excel</button></div>
+                <span class="sc-lab">How many</span>
+                <div class="sc-buy">
+                  <div class="sc-stepper">
+                    <button type="button" data-d="-1" aria-label="Fewer danmaku">&minus;</button>
+                    <output data-k="qty" aria-live="polite">1,000 danmaku</output>
+                    <button type="button" data-d="1" aria-label="More danmaku">+</button>
+                  </div>
+                  <span class="sc-est">&asymp; <b data-k="cost">$1.00</b> per run</span>
+                </div>
+              </div>
+              <a class="sc-cta" href="https://apify.com/molded_mountainpass/bilibili-danmaku-scraper?fpr=2untzw">Try it on Apify <span aria-hidden="true">&rarr;</span></a>
+              <p class="sc-fine">No login &middot; pay per result &middot; <a href="/blog/what-is-danmaku">Read the article</a></p>
+            </div>
+          </article>
+          </div>
+        </div>
+        <p class="sc-note">Prices are Apify free-plan rates, checked 24 Dec 2026. Paid Apify plans pay less. The estimate includes the start fee for one run.</p>
+      </div>
+      <script type="application/json" id="sc-data">[{"id":"linkedin-glassdoor-jobs-scraper","logo":"linkedin-glassdoor-jobs-scraper","tint":"sky","title":"LinkedIn + Glassdoor Jobs","chipLabel":"Output","unit":"jobs","start":5e-05,"chips":[{"t":"Job cards","p":0.0004},{"t":"With details","p":0.0006}],"samples":{"*":{"cols":["source","title","salary"],"rows":[["glassdoor","Product Analyst","USD 81,120-135,120 / year"],["linkedin","Senior Data Analyst","USD 175,000-210,000 / year"],["glassdoor","Energy Analyst, Data Center Portfolio","USD 132,000-188,000 / year"]]}}},{"id":"glassdoor-jobs-scraper","logo":"glassdoor-jobs-scraper","tint":"sage","title":"Glassdoor Jobs","chipLabel":"Output","unit":"jobs","start":0,"chips":[{"t":"Job cards","p":0.0004},{"t":"With company details","p":0.0012}],"samples":{"*":{"cols":["title","company","salaryMedian"],"rows":[["Lead Data Analyst","Disney Entertainment and ESPN Product & Technology","175,150"],["Product Analyst","Macy's, Inc.","108,120"],["Energy Analyst, Data Center Portfolio","Meta","160,000"]]}}},{"id":"amazon-search-scraper","logo":"amazon-search-scraper","tint":"butter","title":"Amazon Search Scraper","chipLabel":"Marketplace","unit":"results","start":0.001,"price":0.001,"chips":[{"t":"amazon.com"},{"t":"amazon.co.uk"},{"t":"amazon.de"},{"t":"amazon.in"},{"t":"amazon.co.jp"},{"t":"amazon.ca"}],"samples":{"*":{"cols":["organicRank","title","reviewsCount"],"rows":[["1","Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（Black）","150"],["2","Bose QuietComfort Earbuds - True Wireless Bluetooth Earbuds with Active Noise Cancellation and Mic, USB-C Charging, IPX4 Rating, Up to 8.5 Hours of Playtime, Black","4"],["3","Beats Solo Buds True Wireless Earbuds, 18H Battery - Matte Black","7,877"]]}}},{"id":"amazon-ads-scraper","logo":"amazon-ads-scraper","tint":"peach","title":"Amazon Ads Scraper","chipLabel":"Marketplace","unit":"ads","start":0.005,"price":0.003,"chips":[{"t":"amazon.com"},{"t":"amazon.co.uk"},{"t":"amazon.de"},{"t":"amazon.in"},{"t":"amazon.co.jp"},{"t":"amazon.ca"}],"samples":{"*":{"cols":["keyword","adPlacement","asin"],"rows":[["wireless earbuds","Headline Brand Banner","Featured ASINs: B0HJB69GJL, B0HJB76H2V, B0GSS5TK8R, B0GSS72GZJ"],["wireless earbuds","Headline Brand Banner","Brand Storefront: Google"],["wireless earbuds","Headline Brand Banner","Brand Storefront: TAGRY"]]}}},{"id":"amazon-keyword-rank-tracker","logo":"amazon-keyword-rank-tracker","tint":"lilac","title":"Keyword Rank Tracker","chipLabel":"Marketplace","unit":"ranks found","start":0.005,"price":0.01,"qty":[10,50,100,500,1000],"q0":2,"chips":[{"t":"amazon.com"},{"t":"amazon.co.uk"},{"t":"amazon.de"},{"t":"amazon.in"},{"t":"amazon.co.jp"},{"t":"amazon.ca"}],"samples":{"*":{"cols":["organicRank","asin","title"],"rows":[["1","B0HPKHYNHK","Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（Black）"],["2","B0BQPNMXQV","JBL Vibe Beam - True Wireless Earbuds - Black"],["3","B0D9BC74WH","MOZOTER Mini Wireless Earbuds Bluetooth 5.3 in Ear Headphones Headsets"]]}}},{"id":"amazon-product-scraper","logo":"amazon-product-scraper","tint":"butter","title":"Amazon Product Scraper","chipLabel":"Output","unit":"products","start":5e-05,"chips":[{"t":"Full product","p":0.0045},{"t":"From listings","p":0.0005}],"samples":{"*":{"cols":["brand","price","stars"],"rows":[["AULA","$68.99","4.6"],["Redragon","$29.99","4.3"],["Womier","$56.99","4.6"]]}}},{"id":"zhihu-hot-list-scraper","logo":"zhihu-scraper","tint":"sky","title":"Zhihu Scraper","chipLabel":"Board","unit":"rows","start":0,"price":0.002,"chips":[{"t":"Hot list"},{"t":"Search"},{"t":"Answers"},{"t":"Comments"}],"samples":{"*":{"cols":["rank","title","heat_text"],"rows":[["1","怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？","270 万热度"],["2","张水华破个人纪录夺冠后辞职专心跑步，一个多月奖金超 26 万，普通人效仿可行吗？","253 万热度"],["3","如何评价Minimax 发布的模型 M4？","211 万热度"]]}}},{"id":"china-trending-scraper","logo":"china-trending-scraper","tint":"peach","title":"China Trending Topics","chipLabel":"Platform","unit":"topics","start":0,"price":0.002,"chips":[{"t":"Baidu"},{"t":"Douyin"},{"t":"Zhihu"},{"t":"Bilibili"},{"t":"Toutiao"}],"samples":{"*":{"cols":["platform","title","heat"],"rows":[["baidu","“五险一金”升级为“六险一金”","7,808,687"],["douyin","王楚钦3:0郭勇","12,109,508"],["zhihu","怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？","2,700,000"],["bilibili_hot_search","60秒回顾金正恩对中国进行国事访问","12,075,433"],["toutiao","日本右翼在中使馆外闹事高喊辱华口号","21,741,034"]]}}},{"id":"bilibili-scraper","logo":"bilibili-scraper","tint":"lilac","title":"Bilibili Scraper","chipLabel":"Mode","unit":"rows","start":0.001,"chips":[{"t":"Comments","p":0.001,"s":"c"},{"t":"Videos","p":0.002,"s":"v"},{"t":"Danmaku","p":5e-05,"s":"d"},{"t":"Creators","p":0.002,"s":"v"}],"samples":{"c":{"cols":["content","likes","reply_count"],"rows":[["深夜刷到这个视频，感慨万千。去年今日，我和我女朋友也过着暗无天日的日子。两个人，一只猫，一间屋子，济南，辞职，租房，备考。除了吃饭那短暂的几十分钟会见面，其他大部分时间都是各自在桌子上备考。最后，我150天上211，她120天上311（山一医），目前我俩都是研一在读，校园生活很美好，老师同学都很好，感觉又重活一世。屏幕前正在备考的同学们，我想说的没有很多，愿你们的坚持终有美好结果，此战成硕，祝好。（考上了可以来我这里还愿）","7,532","141"],["刘老师说出这句话是因为她现在全网千万粉丝，追捧的人无数，可以说刘老师已经成为了一个ip，只要她还在，钱就会源源不断的产生出来\n如果刘老师你是一个现在22岁茫然无措的刚毕业大学生，没有亲人的支持，甚至会反过来嘲讽你骂你说你不成才，住在家里靠着家里等待着这人生仅有一次机会的考研，你还能有今天这么开朗的话语么？刘老师今天的坦然完全来自于她偶然的这个风口。世界上未必没有比刘老师幽默，教学更好的英语老师。但偏偏是刘老师成为了这个几千万粉丝的人\n所谓看开点，无非是世俗意义上的强者与优势者的一种对下位者的口头宽容罢了，这种宽容是傲慢的","295","56"],["老师，能不能下次别穿一个橙色的衣服？[笑哭]配上这个阴间的打光和滤镜，还有这个极其应景的深色消音墙。看起来像是在录忏悔录。","56","3"]]},"v":{"cols":["title","views","likes"],"rows":[["此心已尽，此路无悔，此局皆好！","1,203,644","171,184"],["“粉粉嫩嫩的小玉，谁能不喜欢呢？”","291,077","33,219"],["探索女coser的家 作弊道具到底能有多离谱！","1,023,120","33,616"]]},"d":{"cols":["time","content","color"],"rows":[["0:00","“今年我不祝你成功”，摆完那些没成的事反而都挺好","#ffffff"],["0:00","想要的全没得到还过得很好 这话实在","#ffffff"],["0:00","啥意思？","#ffffff"]]}}},{"id":"bilibili-danmaku-scraper","logo":"bilibili-danmaku-scraper","tint":"sage","title":"Bilibili Danmaku Scraper","chipLabel":"Export","unit":"danmaku","start":0.001,"price":0.001,"chips":[{"t":"JSON"},{"t":"CSV"},{"t":"Excel"}],"samples":{"*":{"cols":["time","content","ctime"],"rows":[["0:00","“今年我不祝你成功”，摆完那些没成的事反而都挺好","2026-12-02"],["0:00","想要的全没得到还过得很好 这话实在","2026-12-02"],["0:00","啥意思？","2026-12-02"]]}}}]</script>
+    </section>
+    <!-- showcase:end -->
+
     <section id="scrapers">
       <div class="wrap">
         <p class="kicker">Apify actors</p>
@@ -215,7 +521,7 @@
               <img class="logo" src="images/amazon-ads-scraper.webp" alt="Amazon Ads Scraper logo" width="56" height="56" loading="lazy">
               <h4>Amazon Ads Scraper</h4>
             </div>
-            <p class="price">No per-result fee</p>
+            <p class="price">$3 per 1,000 ads</p>
             <p class="what">The sponsored ads on Amazon search pages, on 20 marketplaces.</p>
             <ul>
               <li>Brand banners with their featured ASINs</li>

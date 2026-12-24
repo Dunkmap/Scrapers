@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href]');
     if (!a) return;
-    const card = a.closest('.card');
+    const card = a.closest('.card, .sc-card');
     const href = a.getAttribute('href');
     const params = {
       link_type: href.includes('apify.com') ? 'apify' : href.includes('chromewebstore') ? 'chrome_store'
