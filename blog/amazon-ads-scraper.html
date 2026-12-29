@@ -24,12 +24,12 @@
 
     gtag('config', 'G-MH5BEL56V4');
   </script>
-  <title>Amazon Ads Scraper on Apify: Sponsored, Video &amp; Brand Ads</title>
-  <meta name="description" content="An Apify Actor that scrapes Amazon brand banners, video ads and sponsored products on 20 marketplaces with no per-result fee. Pay only for platform usage.">
+  <title>Amazon Product Ads Scraper: Sponsored, Video &amp; Brand Ads</title>
+  <meta name="description" content="An Amazon product ads scraper on Apify: sponsored products, video ads and brand banners with featured ASINs on 20 marketplaces. $3 per 1,000 ads.">
   <link rel="canonical" href="https://scrapers.practicemysql.com/blog/amazon-ads-scraper">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="See every ad on an Amazon search page, with no per-result fee">
-  <meta property="og:description" content="An Apify Actor that scrapes Amazon brand banners, video ads and sponsored products on 20 marketplaces with no per-result fee. Pay only for platform usage.">
+  <meta property="og:title" content="Amazon product ads scraper: every sponsored ad on a search page">
+  <meta property="og:description" content="An Amazon product ads scraper on Apify: sponsored products, video ads and brand banners with featured ASINs on 20 marketplaces. $3 per 1,000 ads.">
   <meta property="og:url" content="https://scrapers.practicemysql.com/blog/amazon-ads-scraper">
   <meta property="og:image" content="https://scrapers.practicemysql.com/images/amazon-ads-scraper.webp">
   <meta name="twitter:card" content="summary">
@@ -40,11 +40,11 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": "See every ad on an Amazon search page, with no per-result fee",
-      "description": "Scrape Amazon sponsored products, video ads and brand banners with featured ASINs on 20 marketplaces. No per-result fee, you pay only Apify usage.",
+      "headline": "Amazon product ads scraper: every sponsored ad on a search page",
+      "description": "An Amazon product ads scraper on Apify: sponsored products, video ads and brand banners with featured ASINs on 20 marketplaces. $3 per 1,000 ads.",
       "image": "https://scrapers.practicemysql.com/images/amazon-ads-scraper.webp",
       "datePublished": "2026-11-09",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-29",
       "mainEntityOfPage": "https://scrapers.practicemysql.com/blog/amazon-ads-scraper",
       "author": {
         "@type": "Person",
@@ -63,9 +63,9 @@
         "operatingSystem": "Web",
         "offers": {
           "@type": "Offer",
-          "price": "0",
+          "price": "3.00",
           "priceCurrency": "USD",
-          "description": "No per-result fee; you pay only Apify platform usage"
+          "description": "Per 1,000 ads, plus $0.005 per run, on the Apify free plan"
         }
       }
     },
@@ -97,10 +97,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is Amazon Ads Scraper free?",
+          "name": "How much does Amazon Ads Scraper cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It has no per-result fee. You pay only Apify platform usage for each run, which the Apify free plan's monthly credit covers for light use."
+            "text": "$3 per 1,000 ads (brand banners, video ads or sponsored products), plus $0.005 each time a run starts. Organic listings are never charged in ads-only mode. Apify's free plan includes $5 of monthly credit, enough for about 1,600 ads."
           }
         },
         {
@@ -162,8 +162,8 @@
         <img src="/images/amazon-ads-scraper.webp" alt="Amazon Ads Scraper logo" width="96" height="96">
         <div>
           <span class="eyebrow">Amazon · Apify actor</span>
-          <h1>See every ad on an Amazon search page on Apify, with <em>no per-result fee</em></h1>
-          <p class="byline">By Divya Raj · Updated 9 November 2026 · 4 min read</p>
+          <h1>Amazon product ads scraper: see <em>every sponsored ad</em> on a search page</h1>
+          <p class="byline">By Divya Raj · Updated 29 December 2026 · 4 min read</p>
         </div>
       </div>
     </div>
@@ -177,7 +177,7 @@
             <ol>
               <li><a href="#quick-answer">Quick answer</a></li>
               <li><a href="#why-choose-amazon-ads-scraper">Why choose Amazon Ads Scraper?</a></li>
-              <li><a href="#what-do-other-scrapers-charge-to-collect-amazon-ads">What do other scrapers charge to collect Amazon ads?</a></li>
+              <li><a href="#how-does-the-price-compare">How does the price compare with other scrapers?</a></li>
               <li><a href="#what-you-get-in-every-row">What you get in every row</a></li>
               <li><a href="#how-to-use-it">How to use it</a></li>
               <li><a href="#faq">Frequently asked questions</a></li>
@@ -191,7 +191,7 @@
         <article class="cmp-body">
       <section class="answer reveal" id="quick-answer" aria-label="Quick answer">
         <p class="kicker">Quick answer</p>
-        <p>Amazon Ads Scraper collects the ads on Amazon search pages: brand banners with their headline and featured ASINs, sponsored video ads and sponsored products, each with keyword, page, placement, price and rating. It works on about 20 Amazon marketplaces and has <strong>no per-result fee</strong>: you pay only for the Apify platform usage of each run.</p>
+        <p>Amazon Ads Scraper is an Amazon product ads scraper on Apify. It collects the ads on Amazon search pages: sponsored products, sponsored video ads and brand banners with their headline and featured ASINs, each with keyword, page, placement, price and rating. It works on about 20 Amazon marketplaces and costs <strong>$3 per 1,000 ads</strong>, plus $0.005 per run. You pay only for ad rows, never for organic listings.</p>
         <a class="btn big" href="https://apify.com/molded_mountainpass/amazon-ads-scraper?fpr=2untzw">Try Amazon Ads Scraper on Apify</a>
       </section>
 <!-- sample-output:start -->
@@ -292,61 +292,17 @@
 <!-- sample-output:end -->
 
       <h2 id="why-choose-amazon-ads-scraper">Why choose Amazon Ads Scraper?</h2>
-      <ol class="reasons"><li class="reveal"><b>Built only for ads</b><span>Every row is an ad, so you don't pay for, or filter out, organic listings.</span></li><li class="reveal"><b>All three ad formats</b><span>Brand banners (headline, brand and featured ASINs), sponsored video ads and sponsored products in one dataset.</span></li><li class="reveal"><b>No per-result fee</b><span>Search scrapers that flag sponsored listings charge $1 to $2 per 1,000 rows. This actor charges nothing per row; only Apify platform usage applies.</span></li><li class="reveal"><b>Placement detail</b><span>Each ad records its placement type, such as top-of-page brand banner, sponsored video row or inline sponsored product.</span></li><li class="reveal"><b>20 marketplaces</b><span>Compare who advertises on the same keyword in the US, UK, Germany, India, Japan and more.</span></li></ol>
+      <ol class="reasons"><li class="reveal"><b>Built only for ads</b><span>Every row is an ad, so there are no organic listings to filter out of the export.</span></li><li class="reveal"><b>All three ad formats</b><span>Brand banners (headline, brand and featured ASINs), sponsored video ads and sponsored products in one dataset.</span></li><li class="reveal"><b>You pay per ad, not per row</b><span>Search scrapers charge for every row on the page, organic or sponsored. Here you pay $3 per 1,000 ads and nothing for the organic results around them.</span></li><li class="reveal"><b>Placement detail</b><span>Each ad records its placement type, such as top-of-page brand banner, sponsored video row or inline sponsored product.</span></li><li class="reveal"><b>20 marketplaces</b><span>Compare who advertises on the same keyword in the US, UK, Germany, India, Japan and more.</span></li></ol>
 
-      <h2 id="what-do-other-scrapers-charge-to-collect-amazon-ads">What do other scrapers charge to collect Amazon ads?</h2>
-      <p>No other dedicated Amazon ads scraper turned up in the Apify Store. The closest alternatives are Amazon search scrapers that flag sponsored listings: <a href="https://apify.com/apt_marble/amazon-search-results-scraper">apt_marble</a>, <a href="https://apify.com/santamaria-automations/amazon-search-scraper">santamaria-automations</a> and <a href="https://apify.com/khadinakbar/amazon-product-search-scraper">khadinakbar</a>.</p>
-      <figure class="chart reveal" id="c1">
-<figcaption><strong>Per-result fee for 1,000 rows</strong><span>USD per 1,000 rows, free tier</span></figcaption>
-<svg viewBox="0 0 760 300" role="img" aria-labelledby="c1-t" class="bars" font-family="'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif">
-<title id="c1-t">Per-result fee for 1,000 rows. Amazon Ads Scraper (this): $0.00; apt_marble: $1.00; santamaria-automations: $1.00; khadinakbar: $2.00</title>
-<defs><linearGradient id="c1-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ddd3f7"/><stop offset="1" stop-color="#c7e0f2"/></linearGradient></defs>
-<rect x="0" y="0" width="236" height="300" rx="26" fill="url(#c1-g)"/>
-<circle cx="206" cy="34" r="54" fill="#ffffff" opacity=".28"/>
-<rect x="22" y="22" width="68" height="68" rx="20" fill="#ffffff"/>
-<image href="/images/amazon-ads-scraper.webp" x="28" y="28" width="56" height="56"/>
-<rect x="22" y="104" width="126" height="22" rx="11" fill="#2a2433"/><text x="85" y="119" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#fbf7f1">No per-result fee</text>
-<text x="22" y="176" font-family="Fraunces, Georgia, serif" font-size="44" font-weight="600" fill="#2a2433">$0.00</text>
-<text x="22" y="198" font-size="13" fill="#4d4556">per-result fee, Apify usage only</text>
-<circle cx="31" cy="226" r="9" fill="#bfdcc8"/><path d="M26.5 226 l3 3 l5.5 -6" stroke="#2f6b45" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="230" font-size="12.5" font-weight="600" fill="#2a2433">Brand banners + ASINs</text>
-<circle cx="31" cy="250" r="9" fill="#bfdcc8"/><path d="M26.5 250 l3 3 l5.5 -6" stroke="#2f6b45" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="254" font-size="12.5" font-weight="600" fill="#2a2433">Sponsored video ads</text>
-<circle cx="31" cy="274" r="9" fill="#bfdcc8"/><path d="M26.5 274 l3 3 l5.5 -6" stroke="#2f6b45" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="278" font-size="12.5" font-weight="600" fill="#2a2433">Sponsored products</text>
-<text x="266" y="22" font-size="11" font-weight="700" letter-spacing="1.3" fill="#7a5bb5">WHAT YOU PAY</text>
-<g><title>Amazon Ads Scraper (this): $0.00 (no per-result fee; Apify usage applies)</title>
-<text x="266" y="58" font-size="13" font-weight="700" fill="#2a2433">Amazon Ads Scraper (this)</text>
-<rect x="266" y="66" width="250" height="14" rx="7" fill="#ece5f4"/>
-
-<text x="526" y="78" font-size="14" font-weight="700" fill="#2a2433">$0.00</text>
-<rect x="588" y="62" width="80" height="22" rx="11" fill="#d2c6f1"/><text x="628" y="77" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#2a2433">This actor</text>
-</g>
-<g><title>apt_marble: $1.00 (search scraper with sponsored flag)</title>
-<text x="266" y="108" font-size="13" font-weight="500" fill="#6e6676">apt_marble</text>
-<rect x="266" y="116" width="250" height="14" rx="7" fill="#ece5f4"/>
-<path d="M266,116 h121.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-121.0 z" fill="#8a8297"/>
-<text x="526" y="128" font-size="14" font-weight="700" fill="#2a2433">$1.00</text>
-<rect x="588" y="112" width="100" height="22" rx="11" fill="#f4c3ad"/><text x="638" y="127" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#2a2433">+$1.00 per 1k</text>
-</g>
-<g><title>santamaria-automations: $1.00 (search scraper with sponsored flag)</title>
-<text x="266" y="158" font-size="13" font-weight="500" fill="#6e6676">santamaria-automations</text>
-<rect x="266" y="166" width="250" height="14" rx="7" fill="#ece5f4"/>
-<path d="M266,166 h121.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-121.0 z" fill="#8a8297"/>
-<text x="526" y="178" font-size="14" font-weight="700" fill="#2a2433">$1.00</text>
-<rect x="588" y="162" width="100" height="22" rx="11" fill="#f4c3ad"/><text x="638" y="177" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#2a2433">+$1.00 per 1k</text>
-</g>
-<g><title>khadinakbar: $2.00 (search scraper with sponsored flag)</title>
-<text x="266" y="208" font-size="13" font-weight="500" fill="#6e6676">khadinakbar</text>
-<rect x="266" y="216" width="250" height="14" rx="7" fill="#ece5f4"/>
-<path d="M266,216 h246.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-246.0 z" fill="#8a8297"/>
-<text x="526" y="228" font-size="14" font-weight="700" fill="#2a2433">$2.00</text>
-<rect x="588" y="212" width="100" height="22" rx="11" fill="#f4c3ad"/><text x="638" y="227" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#2a2433">+$2.00 per 1k</text>
-</g>
-</svg>
-<details class="table-view"><summary>Show as a table</summary><table><thead><tr><th>Scraper</th><th>USD per 1,000 rows, free tier</th><th>Note</th></tr></thead><tbody>
-<tr class=ours><td>Amazon Ads Scraper (this)</td><td>$0.00</td><td>no per-result fee; Apify usage applies</td></tr>
-<tr><td>apt_marble</td><td>$1.00</td><td>search scraper with sponsored flag</td></tr>
-<tr><td>santamaria-automations</td><td>$1.00</td><td>search scraper with sponsored flag</td></tr>
-<tr><td>khadinakbar</td><td>$2.00</td><td>search scraper with sponsored flag</td></tr>
-</tbody></table></details></figure>
+      <h2 id="how-does-the-price-compare">How does the price compare with other scrapers?</h2>
+      <p>No other dedicated Amazon product ads scraper turned up in the Apify Store. The closest alternatives are Amazon search scrapers that flag sponsored listings: <a href="https://apify.com/apt_marble/amazon-search-results-scraper">apt_marble</a>, <a href="https://apify.com/santamaria-automations/amazon-search-scraper">santamaria-automations</a> and <a href="https://apify.com/khadinakbar/amazon-product-search-scraper">khadinakbar</a>. They charge $1 to $2 per 1,000 rows, but every row on the page counts, and most rows on an Amazon search page are organic results. Amazon Ads Scraper charges $3 per 1,000 ads and returns only ads.</p>
+      <p>So compare the cost per ad you keep, not the price per row. If you also want the organic results, a search scraper is the cheaper choice. If you only want the ads, this one saves you paying for rows you would throw away.</p>
+      <table><thead><tr><th>Scraper</th><th>USD per 1,000 rows, free tier</th><th>What one row is</th></tr></thead><tbody>
+<tr><td><strong>Amazon Ads Scraper (this)</strong></td><td>$3.00 (+$0.005 per run)</td><td>one ad: brand banner, video ad or sponsored product</td></tr>
+<tr><td>apt_marble</td><td>$1.00</td><td>any search result, with a sponsored flag</td></tr>
+<tr><td>santamaria-automations</td><td>$1.00</td><td>any search result, with a sponsored flag</td></tr>
+<tr><td>khadinakbar</td><td>$2.00</td><td>any search result, with a sponsored flag</td></tr>
+</tbody></table>
       
 
       <h2 id="what-you-get-in-every-row">What you get in every row</h2>
@@ -357,7 +313,7 @@
       <ol class="steps"><li class="reveal"><b>1</b><span>Open the actor on Apify.</span></li><li class="reveal"><b>2</b><span>Enter the keywords you want to watch and pick a marketplace.</span></li><li class="reveal"><b>3</b><span>Use residential proxies for the most consistent ad detection.</span></li><li class="reveal"><b>4</b><span>Run it on a schedule to track ad activity over time.</span></li></ol>
 
       <h2 id="faq">Frequently asked questions</h2>
-      <div class="faq"><details class="reveal"><summary>Is Amazon Ads Scraper free?</summary><p>It has no per-result fee. You pay only Apify platform usage for each run, which the Apify free plan&#x27;s monthly credit covers for light use.</p></details><details class="reveal"><summary>Which ad types does it collect?</summary><p>Brand banners with their featured ASINs, sponsored video ads and sponsored products.</p></details><details class="reveal"><summary>Can I track competitors&#x27; ads over time?</summary><p>Yes. Schedule it daily or weekly on the same keywords and compare the datasets.</p></details><details class="reveal"><summary>Does it need an Amazon Ads account?</summary><p>No. It reads public search pages and needs no login.</p></details></div>
+      <div class="faq"><details class="reveal"><summary>How much does Amazon Ads Scraper cost?</summary><p>$3 per 1,000 ads (brand banners, video ads or sponsored products), plus $0.005 each time a run starts. Organic listings are never charged in ads-only mode. Apify&#x27;s free plan includes $5 of monthly credit, enough for about 1,600 ads.</p></details><details class="reveal"><summary>Which ad types does it collect?</summary><p>Brand banners with their featured ASINs, sponsored video ads and sponsored products.</p></details><details class="reveal"><summary>Can I track competitors&#x27; ads over time?</summary><p>Yes. Schedule it daily or weekly on the same keywords and compare the datasets.</p></details><details class="reveal"><summary>Does it need an Amazon Ads account?</summary><p>No. It reads public search pages and needs no login.</p></details></div>
 
       <div class="note reveal">Want organic results and ads together? <a href="/blog/amazon-search-scraper">Amazon Search Scraper</a> returns both in one run.</div>
       <div class="cta center reveal"><a class="btn big" href="https://apify.com/molded_mountainpass/amazon-ads-scraper?fpr=2untzw">Try Amazon Ads Scraper on Apify</a></div>
@@ -376,7 +332,7 @@
 
   <footer>
     <div class="wrap">
-      <p>Prices are Apify's free-tier prices, checked on 9 November 2026. They can change, so check each scraper's Apify page before you buy. Competitor names belong to their developers.</p>
+      <p>Prices are Apify's free-tier prices. Amazon Ads Scraper's price was checked on 29 December 2026; the other scrapers' prices on 9 November 2026. They can change, so check each scraper's Apify page before you buy. Competitor names belong to their developers.</p>
       <p>Apify links on this site are referral links: if you sign up and later choose a paid Apify plan, I may earn a reward, at no extra cost to you.</p>
       <p>© Divya Raj · <a href="/">scrapers.practicemysql.com</a> · <a href="mailto:divyaraj@practicemysql.com">divyaraj@practicemysql.com</a></p>
     </div>

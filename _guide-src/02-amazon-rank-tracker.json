@@ -5,23 +5,35 @@
   "actor": "rank",
   "cover_class": "amazon",
   "eyebrow": "Amazon SEO · Apify actor",
-  "seo_title": "Amazon Rank Tracker: Track ASIN Keyword Rank Daily",
+  "seo_title": "Amazon Rank Tracker: Daily ASIN Keyword Rank Tracking",
   "title": "Know where your ASIN really ranks, <em>every morning</em>",
-  "description": "Track where your ASINs rank for every keyword on 20 Amazon marketplaces, organic and sponsored, with the change since the last run. $0.01 per ranked ASIN.",
+  "description": "Amazon keyword rank tracking for your ASINs on 20 marketplaces: organic rank, sponsored position and the change since the last run. $0.01 per ranked ASIN.",
   "card_line": "$0.01 per ranked ASIN · 20 marketplaces",
   "read_min": 6,
   "date": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-29",
   "answer": "An Amazon rank tracker tells you which position your ASIN holds for each keyword, and whether that moved. Amazon Keyword Rank Tracker checks your ASINs against your keyword list on 20 marketplaces and returns the organic rank, the page, any sponsored position, and the change since the last run. You pay <strong>$0.01 for each ASIN it finds</strong>, so an ASIN tracked on ten keywords costs ten cents a day &mdash; and nothing for the keywords where it did not appear.",
   "howto": {
     "name": "How to track Amazon keyword rank for an ASIN",
     "anchor": "how-to-set-it-up",
     "time": "PT10M",
     "steps": [
-      {"name": "List the ASINs and keywords", "text": "Put in the ASINs you sell and the keywords you want to own. Every ASIN is checked against every keyword."},
-      {"name": "Choose how deep to look", "text": "Three pages covers roughly the top 48 organic results, which is where the sales are. Deeper costs more and matters less."},
-      {"name": "Turn on rank changes", "text": "Pick 'Every tracked ASIN, with change since the last run', and the Actor remembers the last ranks for you."},
-      {"name": "Schedule it", "text": "Save the run as a task and give it a daily schedule, then send the output to Google Sheets so the history builds itself."}
+      {
+        "name": "List the ASINs and keywords",
+        "text": "Put in the ASINs you sell and the keywords you want to own. Every ASIN is checked against every keyword."
+      },
+      {
+        "name": "Choose how deep to look",
+        "text": "Three pages covers roughly the top 48 organic results, which is where the sales are. Deeper costs more and matters less."
+      },
+      {
+        "name": "Turn on rank changes",
+        "text": "Pick 'Every tracked ASIN, with change since the last run', and the Actor remembers the last ranks for you."
+      },
+      {
+        "name": "Schedule it",
+        "text": "Save the run as a task and give it a daily schedule, then send the output to Google Sheets so the history builds itself."
+      }
     ]
   },
   "sections": [
@@ -57,12 +69,33 @@
     }
   ],
   "faq": [
-    ["Is there a free Amazon rank tracker?", "Apify's free plan includes monthly platform credit with no credit card, and this Actor charges $0.01 only for ranks it actually finds, so tracking one ASIN on ten keywords costs about ten cents a day. There is no subscription and no minimum."],
-    ["How often should I check Amazon keyword rank?", "Daily if you are actively changing a listing or running ads, weekly once a product is settled. Daily tracking of one ASIN on ten keywords is roughly $3 a month, so the cost is rarely the deciding factor."],
-    ["Does it show organic rank separately from ads?", "Yes. Each row carries the organic rank with ads excluded, and a separate sponsored position when your ASIN also appears as an ad for that keyword. That distinction is the point: paid placement is rented and organic rank is earned."],
-    ["What happens for keywords where my product does not rank?", "Nothing is returned and nothing is charged. You only pay for ranks found, which means the keywords you are losing cost you nothing to monitor."],
-    ["Can I track competitors' ASINs too?", "Yes. The Actor tracks whatever ASINs you give it, so you can watch a rival's product on the same keyword list and see your positions side by side in one sheet."],
-    ["Which marketplaces does it cover?", "Twenty, including amazon.com, amazon.co.uk, amazon.de, amazon.co.jp, amazon.in and amazon.ae. Run the same ASIN and keyword list against each marketplace you sell in."]
+    [
+      "Is there a free Amazon rank tracker?",
+      "Apify's free plan includes monthly platform credit with no credit card, and this Actor charges $0.01 only for ranks it actually finds, so tracking one ASIN on ten keywords costs about ten cents a day. There is no subscription and no minimum."
+    ],
+    [
+      "How often should I check Amazon keyword rank?",
+      "Daily if you are actively changing a listing or running ads, weekly once a product is settled. Daily tracking of one ASIN on ten keywords is roughly $3 a month, so the cost is rarely the deciding factor."
+    ],
+    [
+      "Does it show organic rank separately from ads?",
+      "Yes. Each row carries the organic rank with ads excluded, and a separate sponsored position when your ASIN also appears as an ad for that keyword. That distinction is the point: paid placement is rented and organic rank is earned."
+    ],
+    [
+      "What happens for keywords where my product does not rank?",
+      "Nothing is returned and nothing is charged. You only pay for ranks found, which means the keywords you are losing cost you nothing to monitor."
+    ],
+    [
+      "Can I track competitors' ASINs too?",
+      "Yes. The Actor tracks whatever ASINs you give it, so you can watch a rival's product on the same keyword list and see your positions side by side in one sheet."
+    ],
+    [
+      "Which marketplaces does it cover?",
+      "Twenty, including amazon.com, amazon.co.uk, amazon.de, amazon.co.jp, amazon.in and amazon.ae. Run the same ASIN and keyword list against each marketplace you sell in."
+    ]
   ],
-  "ext_card": { "page": "Amazon search", "tab": "E-commerce" }
+  "ext_card": {
+    "page": "Amazon search",
+    "tab": "E-commerce"
+  }
 }

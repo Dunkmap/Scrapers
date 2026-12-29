@@ -5,14 +5,14 @@
   "actor": "ads",
   "cover_class": "amazon",
   "eyebrow": "Amazon PPC · Apify actor",
-  "seo_title": "Amazon PPC Competitor Research: See Every Ad, Free",
+  "seo_title": "Amazon PPC Competitor Research: See Every Ad",
   "title": "See every brand bidding on <em>your keywords</em>",
   "description": "Find out who advertises on your Amazon keywords: sponsored products, video ads and brand banners with their featured ASINs, on 20 marketplaces.",
-  "card_line": "No per-result fee · 20 marketplaces",
+  "card_line": "$3 per 1,000 ads · 20 marketplaces",
   "read_min": 6,
   "date": "2026-12-01",
-  "updated": "2026-12-01",
-  "answer": "Amazon shows you your own ad spend and nothing about anyone else's. Amazon Ads Scraper reads the sponsored placements on any search page &mdash; sponsored products, sponsored video rows and headline brand banners with their featured ASINs &mdash; across 20 marketplaces, with the keyword, page and placement for each one. It has <strong>no per-result fee</strong>: you pay only for the Apify platform time a run uses, which for a keyword list is cents.",
+  "updated": "2026-12-29",
+  "answer": "Amazon shows you your own ad spend and nothing about anyone else's. Amazon Ads Scraper reads the sponsored placements on any search page &mdash; sponsored products, sponsored video rows and headline brand banners with their featured ASINs &mdash; across 20 marketplaces, with the keyword, page and placement for each one. It costs <strong>$3 per 1,000 ads</strong> plus $0.005 a run, and you pay only for ads, never for the organic results around them.",
   "howto": {
     "name": "How to research Amazon PPC competitors",
     "anchor": "how-to-run-it",
@@ -69,8 +69,8 @@
       "Yes, from the other direction: you give the keywords and the Actor returns every sponsored placement on them, with the advertised ASIN and brand. Run a broad keyword list and group by brand to see each competitor's paid footprint."
     ],
     [
-      "Does it cost anything per ad?",
-      "No. This Actor has no per-result fee. You pay Apify only for the platform time a run uses, so a keyword list costs cents rather than dollars."
+      "How much does it cost per ad?",
+      "$3 per 1,000 ads, so 0.3 cents an ad, plus $0.005 each time a run starts. In ads-only mode organic listings are never returned or charged. Apify's free plan includes $5 of monthly credit, enough for about 1,600 ads."
     ],
     [
       "Can I see a competitor's Amazon ad spend or bids?",
