@@ -6,7 +6,7 @@
   "seo_title": "Bilibili API in 2026: Official API? 5 Ways to Get Data",
   "description": "Bilibili has no official public API for comments, danmaku or video stats. Learn what -352 and -412 mean, how w_rid signing works, and 5 ways to get Bilibili data.",
   "date": "2026-11-09",
-  "updated": "2026-11-24",
+  "updated": "2026-12-29",
   "video": {
     "id": "mUK5Tn8sU5o",
     "poster": "bilibili-short-poster.webp",
@@ -31,7 +31,13 @@
   ]
 }
 -->
-**Short answer:** Bilibili (哔哩哔哩, B站) has **no official public API** for comments, danmaku, video stats or creator data. The endpoints that bilibili.com itself uses are undocumented, require **WBI signing** (`w_rid` and `wts` parameters), and block unsigned or fast requests with errors like `-352` and `-412`. To get Bilibili data in 2026 you either handle that yourself or use a scraper that already does.
+**Short answer:** No. Bilibili (哔哩哔哩, B站) has **no official public API** and no API key for comments, danmaku, video stats or creator data. What people call "the Bilibili API" is the set of undocumented endpoints under `api.bilibili.com` that the website itself uses. They need **WBI signing** (`w_rid` and `wts`) and block unsigned or fast requests with `-352` and `-412` errors.
+
+Three ways to get Bilibili data that work in 2026:
+
+- **No code:** run a hosted scraper such as [Bilibili Scraper](https://apify.com/molded_mountainpass/bilibili-scraper), from {{scraper.comment@1k}} per 1,000 comments, no login needed.
+- **Python:** use the open-source [Bilibili Scraper](https://github.com/Dunkmap/Bilibili-Scraper) library, which signs requests for you ([example below](#bilibili-api-in-python-a-working-example)).
+- **Do it yourself:** call the endpoints directly and implement WBI signing, delays and retries yourself ([how `w_rid` works](#how-do-you-get-the-w_rid-parameter)).
 
 [[card:scraper]]
 

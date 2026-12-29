@@ -36,7 +36,7 @@
   <meta property="og:url" content="https://scrapers.practicemysql.com/blog/bilibili-api">
   <meta property="og:image" content="https://scrapers.practicemysql.com/images/blog/bilibili-api.webp">
   <meta property="article:published_time" content="2026-11-09">
-  <meta property="article:modified_time" content="2026-11-24">
+  <meta property="article:modified_time" content="2026-12-29">
   <meta name="twitter:card" content="summary_large_image">
 
   <script type="application/ld+json">
@@ -49,7 +49,7 @@
       "description": "Bilibili has no official public API for comments, danmaku or video stats. Learn what -352 and -412 mean, how w_rid signing works, and 5 ways to get Bilibili data.",
       "image": "https://scrapers.practicemysql.com/images/blog/bilibili-api.webp",
       "datePublished": "2026-11-09",
-      "dateModified": "2026-11-24",
+      "dateModified": "2026-12-29",
       "inLanguage": "en",
       "author": {
         "@type": "Person",
@@ -190,7 +190,7 @@
       <p class="crumbs"><a href="/">Home</a> › <a href="/blog/">Blog</a></p>
       <div class="post-logos"><img src="/images/bilibili-scraper.webp" alt="" width="40" height="40"><img src="/images/bilibili-danmaku-scraper.webp" alt="" width="40" height="40"><span>Bilibili · 哔哩哔哩 · B站</span></div>
       <h1>Bilibili API in 2026: Is There an Official API? 5 Ways to Get Bilibili Data (Compared)</h1>
-      <p class="post-meta">Divya Raj · Updated <time datetime="2026-11-24">2026-11-24</time> · 4 min read</p>
+      <p class="post-meta">Divya Raj · Updated <time datetime="2026-12-29">2026-12-29</time> · 4 min read</p>
       <div class="cta">
         <a class="btn big" href="https://apify.com/molded_mountainpass/bilibili-scraper?fpr=2untzw">Try the Bilibili Scraper</a>
         <a class="btn ghost" href="https://apify.com/molded_mountainpass/bilibili-danmaku-scraper?fpr=2untzw">Danmaku-only scraper</a>
@@ -212,7 +212,13 @@
             <figcaption><strong>See it in action</strong><span>Plays right here — nothing is loaded from YouTube until you press play.</span></figcaption>
           </figure>
 
-<p><strong>Short answer:</strong> Bilibili (哔哩哔哩, B站) has <strong>no official public API</strong> for comments, danmaku, video stats or creator data. The endpoints that bilibili.com itself uses are undocumented, require <strong>WBI signing</strong> (<code>w_rid</code> and <code>wts</code> parameters), and block unsigned or fast requests with errors like <code>-352</code> and <code>-412</code>. To get Bilibili data in 2026 you either handle that yourself or use a scraper that already does.</p>
+<p><strong>Short answer:</strong> No. Bilibili (哔哩哔哩, B站) has <strong>no official public API</strong> and no API key for comments, danmaku, video stats or creator data. What people call "the Bilibili API" is the set of undocumented endpoints under <code>api.bilibili.com</code> that the website itself uses. They need <strong>WBI signing</strong> (<code>w_rid</code> and <code>wts</code>) and block unsigned or fast requests with <code>-352</code> and <code>-412</code> errors.</p>
+<p>Three ways to get Bilibili data that work in 2026:</p>
+<ul>
+<li><strong>No code:</strong> run a hosted scraper such as <a href="https://apify.com/molded_mountainpass/bilibili-scraper?fpr=2untzw" rel="noopener">Bilibili Scraper</a>, from $1 per 1,000 comments, no login needed.</li>
+<li><strong>Python:</strong> use the open-source <a href="https://github.com/Dunkmap/Bilibili-Scraper" rel="noopener">Bilibili Scraper</a> library, which signs requests for you (<a href="#bilibili-api-in-python-a-working-example">example below</a>).</li>
+<li><strong>Do it yourself:</strong> call the endpoints directly and implement WBI signing, delays and retries yourself (<a href="#how-do-you-get-the-w_rid-parameter">how <code>w_rid</code> works</a>).</li>
+</ul>
 <div class="actor-card"><img src="/images/bilibili-scraper.webp" alt="Bilibili Scraper logo" width="64" height="64" loading="lazy"><div class="actor-info"><strong>Bilibili Scraper</strong><span>Comments with replies, danmaku, videos, UP主 profiles and subtitles in one tool. No login.</span><span class="actor-price">Comments $1 / 1,000 · Danmaku $0.05 / 1,000 · Open source</span></div><a class="btn" href="https://apify.com/molded_mountainpass/bilibili-scraper?fpr=2untzw" rel="noopener">Try it free →</a></div>
 
 <h2 id="is-there-an-official-bilibili-api">Is there an official Bilibili API?</h2>

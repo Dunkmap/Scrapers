@@ -55,7 +55,7 @@
 -->
 Bilibili (哔哩哔哩, B站) is where China's Gen Z watches anime, gaming, tech and lifestyle videos, and **its comment sections are brutally honest**. Add **danmaku** (弹幕), the bullet comments that fly across the video at the exact second something happens, and you have one of the richest audience-reaction datasets on the internet.
 
-Getting it out is the hard part. Bilibili has **no official public API**, its endpoints now demand a **`w_rid` / `wts` signature (WBI signing)**, and it answers fast or unsigned requests with silent risk-control errors (`-352`, `-412`). Most tutorials from before 2023 simply don't work anymore.
+Getting it out is the hard part. Bilibili has **no official public API**, its endpoints now demand a **`w_rid` / `wts` signature (WBI signing)**, and it answers fast or unsigned requests with silent risk-control errors (`-352`, `-412`). Most tutorials from before 2023 simply don't work anymore. ([What those errors mean, and whether Bilibili has an official API.](/blog/bilibili-api))
 
 Here are two ways that do work in 2026, **without a Bilibili account**.
 

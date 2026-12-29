@@ -58,7 +58,7 @@ Unlike normal comments, **every danmaku has a timestamp**:
 
 ## How do you download Bilibili bullet comments without a login?
 
-Bilibili has no public API for danmaku, and there's a catch: logged out, Bilibili serves danmaku from **two different endpoints**. One gives a sample across the video's whole lifetime, the other the most recent few thousand. They barely overlap, so most simple scripts miss a lot.
+Bilibili has no public API for danmaku ([what that means, and what to use instead](/blog/bilibili-api)), and there's a catch: logged out, Bilibili serves danmaku from **two different endpoints**. One gives a sample across the video's whole lifetime, the other the most recent few thousand. They barely overlap, so most simple scripts miss a lot.
 
 Both of my scrapers merge the two sources. On a 34-minute video that gave **5,416 danmaku rows** without logging in.
 
